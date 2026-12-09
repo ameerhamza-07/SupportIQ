@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+
+# Private configuration
+.env
+.streamlit/secrets.toml
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Datasets
+data/raw/*
+data/processed/*
+
+# Trained models
+models/*.pkl
+models/*.joblib
+
+# Testing and logs
+.pytest_cache/
+*.log
+
+# IDE and OS files
+.vscode/
+.DS_Store
+Thumbs.db
