@@ -1,0 +1,136 @@
+instruction,intent
+"Could you confirm whether the amount on my bill is correct?",check_invoice
+"Why is there an extra charge on my invoice?",check_invoice
+"I want to verify the details mentioned in my bill.",check_invoice
+"Does my invoice include the delivery charges?",check_invoice
+"Something looks wrong with the tax on my invoice.",check_invoice
+"I am extremely disappointed with your service.",complaint
+"I want to report a terrible shopping experience.",complaint
+"This is the third time I have faced poor service.",complaint
+"Your service has been unacceptable and I want to complain.",complaint
+"Nobody has resolved my issue and I am very frustrated.",complaint
+"What is the phone number for customer support?",contact_customer_service
+"Where can I find your customer care email address?",contact_customer_service
+"How do I reach your support department?",contact_customer_service
+"Is there a helpline for customers?",contact_customer_service
+"Where can I submit a customer support request?",contact_customer_service
+"I need to update my registered mobile number.",edit_account
+"Can I change the email linked to my profile?",edit_account
+"My name is incorrect in my account settings.",edit_account
+"I want to modify my personal information.",edit_account
+"How can I update my profile details?",edit_account
+"I want to move from my personal account to a business account.",switch_account
+"Can I switch to another account without signing out?",switch_account
+"How do I change my account type?",switch_account
+"I accidentally logged into the wrong account.",switch_account
+"Help me switch between my two registered accounts.",switch_account
+"Do you accept UPI payments?",check_payment_methods
+"Can I purchase something using PayPal?",check_payment_methods
+"Is cash on delivery available as a payment method?",check_payment_methods
+"Which credit cards are supported?",check_payment_methods
+"Can I pay for my purchase through online banking?",check_payment_methods
+"Please connect me with a real person.",contact_human_agent
+"I don't want to talk to a chatbot anymore.",contact_human_agent
+"Can a human representative take over this conversation?",contact_human_agent
+"Let me speak directly with one of your employees.",contact_human_agent
+"I need assistance from a live support agent.",contact_human_agent
+"Will my package arrive before Friday?",delivery_period
+"How long does standard shipping usually take?",delivery_period
+"What is the estimated delivery time for a new purchase?",delivery_period
+"How many working days should I expect to wait for delivery?",delivery_period
+"If I buy something today when will it reach me?",delivery_period
+"Please send me the bill for my recent purchase.",get_invoice
+"Where can I download a PDF of my invoice?",get_invoice
+"I need a receipt for reimbursement purposes.",get_invoice
+"Could you provide a duplicate copy of my purchase invoice?",get_invoice
+"I never received my invoice and need a copy.",get_invoice
+"I no longer want promotional emails from your company.",newsletter_subscription
+"How can I sign up for your weekly newsletter?",newsletter_subscription
+"Please remove me from your mailing list.",newsletter_subscription
+"I would like to receive your latest offers by email.",newsletter_subscription
+"Where can I manage my newsletter preferences?",newsletter_subscription
+"My payment failed but the money was deducted.",payment_issue
+"The checkout page keeps rejecting my debit card.",payment_issue
+"I was charged twice for the same purchase.",payment_issue
+"The payment screen freezes whenever I try to pay.",payment_issue
+"My UPI transaction is not going through.",payment_issue
+"The verification code never arrives during signup.",registration_problems
+"I keep getting an error when creating my profile.",registration_problems
+"The registration page refuses to accept my email.",registration_problems
+"I cannot complete the account signup process.",registration_problems
+"Your website says my registration was unsuccessful.",registration_problems
+"I changed my mind and don't want this purchase anymore.",cancel_order
+"Please stop processing the order I placed this morning.",cancel_order
+"I accidentally bought two items and want to cancel one order.",cancel_order
+"Can you cancel my purchase before it gets dispatched?",cancel_order
+"I no longer need the product I ordered.",cancel_order
+"I would like to buy this product.",place_order
+"Can you help me purchase an item from your website?",place_order
+"I have selected everything and want to complete my order.",place_order
+"How do I order a new pair of headphones?",place_order
+"Please guide me through placing my first order.",place_order
+"You approved my refund last week but I haven't received it.",track_refund
+"Can you tell me the current status of my refund?",track_refund
+"Has my refund been transferred to my bank yet?",track_refund
+"I am still waiting for the refunded amount.",track_refund
+"Where can I check the progress of my refund request?",track_refund
+"I ordered a medium shirt but need a large instead.",change_order
+"Can I add another product to my existing purchase?",change_order
+"I selected the wrong color and want to change it.",change_order
+"Please update the quantity of items in my order.",change_order
+"Is it possible to modify my purchase before shipping?",change_order
+"How many days do I have to request a refund?",check_refund_policy
+"Are discounted products eligible for refunds?",check_refund_policy
+"What are the conditions for getting my money back?",check_refund_policy
+"Do you offer refunds on opened products?",check_refund_policy
+"Can you explain your refund rules?",check_refund_policy
+"I am a new customer and want to register.",create_account
+"How do I open a personal account on your website?",create_account
+"I would like to become a registered member.",create_account
+"Where is the option to sign up for a new profile?",create_account
+"Help me create my first account.",create_account
+"The product arrived damaged and I want my money back.",get_refund
+"I would like to request a full refund.",get_refund
+"Please return the amount I paid for this item.",get_refund
+"The service was not provided so I need a refund.",get_refund
+"I received a defective item and want to be reimbursed.",get_refund
+"Where can I leave a rating for my purchase?",review
+"I want to share feedback about the product I received.",review
+"How can I write a review for this item?",review
+"I loved the product and want to give it five stars.",review
+"Can I post my experience on the product page?",review
+"I want to add my home address for future deliveries.",set_up_shipping_address
+"Where can I enter a new shipping address?",set_up_shipping_address
+"Help me save my office address for deliveries.",set_up_shipping_address
+"I haven't added a delivery location to my profile yet.",set_up_shipping_address
+"How do I register my first delivery address?",set_up_shipping_address
+"I want to permanently remove my profile.",delete_account
+"Please close my account and erase my personal details.",delete_account
+"I no longer use your service and want to delete my account.",delete_account
+"How can I permanently deactivate my membership?",delete_account
+"Remove my registered account from your platform.",delete_account
+"Do you offer same-day shipping?",delivery_options
+"Can I choose express delivery for my purchase?",delivery_options
+"Is there an option to collect my package from a pickup point?",delivery_options
+"What shipping services are available?",delivery_options
+"Can I schedule a weekend delivery?",delivery_options
+"I forgot my login password.",recover_password
+"How can I reset my account password?",recover_password
+"I can't remember my credentials and need a password reset.",recover_password
+"Please help me regain access by changing my forgotten password.",recover_password
+"Where can I request a password recovery link?",recover_password
+"My parcel hasn't arrived and I want to know its location.",track_order
+"Has my package been dispatched yet?",track_order
+"Where is the item I purchased yesterday?",track_order
+"Can you check whether my order is out for delivery?",track_order
+"I need the latest tracking update for my shipment.",track_order
+"I entered the wrong delivery address for my order.",change_shipping_address
+"Can you send my existing order to my office instead?",change_shipping_address
+"Please update the destination of my current shipment.",change_shipping_address
+"I recently moved and need to change my order's delivery location.",change_shipping_address
+"The house number on my shipping address is incorrect.",change_shipping_address
+"Will I be charged if I cancel my purchase?",check_cancellation_fee
+"How much does it cost to cancel an order?",check_cancellation_fee
+"Is there a penalty for cancelling after confirmation?",check_cancellation_fee
+"Can I cancel my order without paying any extra charges?",check_cancellation_fee
+"Do you deduct a cancellation fee from the amount I paid?",check_cancellation_fee
