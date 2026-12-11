@@ -52,3 +52,53 @@ Currently under development as a project-based AI engineering learning initiativ
 - [ ] Docker containerization
 - [ ] Cloud deployment
 - [ ] Testing and monitoring
+
+## Stage 3 — Customer Ticket Intelligence
+
+SupportIQ implements a hybrid AI architecture combining traditional machine learning, pretrained transformers and deterministic business rules.
+
+### Implemented Features
+
+- Multiclass intent classification across 27 customer support intents.
+- Automatic mapping to 11 support categories.
+- Combined word and character TF-IDF feature extraction.
+- Tuned Logistic Regression classifier.
+- Confidence-based human escalation.
+- Rule-based ticket priority and risk detection.
+- Pretrained RoBERTa sentiment analysis.
+- Persistent model serialization and metadata.
+- Reusable backend inference services.
+- Automated unit and integration tests.
+
+### Reproduce the Model
+
+```bash
+python -m scripts.prepare_data
+python -m scripts.train_model
+```
+
+### Run the Local Application
+
+```bash
+python -m backend.main
+```
+
+### Run Tests
+
+```bash
+python -m pytest -v
+```
+
+### Model Performance
+
+| Metric | Result |
+|---|---:|
+| Synthetic validation Macro F1 | 99.89% |
+| Independent development Macro F1 | 57.05% |
+| Independent category accuracy | 75.56% |
+| Selective classification accuracy | 95.24% |
+| Selective classification coverage | 15.56% |
+
+The current classifier is a provisional baseline. Independent evaluation revealed a significant generalization gap, motivating future semantic embedding-based improvements.
+
+See `docs/model_card.md` for detailed evaluation results and limitations.

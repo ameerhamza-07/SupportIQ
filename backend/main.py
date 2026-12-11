@@ -1,20 +1,39 @@
-from backend.config import APP_NAME
-from backend.services.classifier import classify_ticket
-from backend.services.priority import determine_priority
+import json
+
+from backend.services.ticket_intelligence import (
+    analyze_ticket
+)
 
 
 def main():
 
-    print(f"Welcome to {APP_NAME}")
+    print("=" * 50)
 
-    ticket = input("Enter your complaint: ")
+    print("SupportIQ - AI Customer Support")
 
-    category = classify_ticket(ticket)
-    priority = determine_priority(ticket)
+    print("=" * 50)
 
-    print("\nTicket Analysis")
-    print(f"Category: {category}")
-    print(f"Priority: {priority}")
+    while True:
+
+        text = input(
+            "\nEnter customer request (or exit): "
+        ).strip()
+
+        if text.lower() == "exit":
+
+            print("SupportIQ stopped.")
+
+            break
+
+        result = analyze_ticket(text)
+
+        print(
+            json.dumps(
+                result,
+                indent=4,
+                ensure_ascii=False
+            )
+        )
 
 
 if __name__ == "__main__":

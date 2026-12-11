@@ -1,0 +1,32 @@
+{
+    "model_version": "1.0.0",
+    "algorithm": "Logistic Regression",
+    "feature_extraction": "Word and Character TF-IDF",
+    "hyperparameters": {
+        "C": 10.0,
+        "solver": "lbfgs",
+        "word_ngram_range": [
+            1,
+            2
+        ],
+        "char_ngram_range": [
+            3,
+            5
+        ]
+    },
+    "trained_at": "2026-12-11T18:57:22.306282+00:00",
+    "training_samples": 16879,
+    "validation_samples": 3617,
+    "number_of_intents": 27,
+    "number_of_categories": 11,
+    "validation_accuracy": 0.9988941111418302,
+    "validation_macro_f1": 0.9988804767131754,
+    "confidence_threshold": 0.9,
+    "margin_threshold": 0.15,
+    "training_time_seconds": 3.0188,
+    "training_data_sha256": "83cb7ca06c8109d561cf943555c2387e154e185bd71134e4f783e61815c23508",
+    "python_version": "3.12.10",
+    "sklearn_version": "1.9.1",
+    "numpy_version": "2.5.5",
+    "joblib_version": "1.6.0"
+}
