@@ -159,3 +159,27 @@ python -m pytest -v
 The system uses synthetic training data and manually authored evaluation examples. Near-domain unsupported requests and closely related intents remain challenging.
 
 Accepted intent predictions do not authorize autonomous refunds, payments, account modifications or other customer operations. High-priority requests and uncertain predictions require human review.
+
+### Stage 4 — Frozen Holdout Evaluation
+
+The semantic classifier and reliability policy were evaluated on a fresh manually authored holdout dataset containing 81 supported requests across 27 intents and 30 unsupported requests.
+
+| Metric | Holdout Result |
+|---|---:|
+| Intent Accuracy | 83.95% |
+| Macro F1 | 81.74% |
+| Supported Request Coverage | 49.38% |
+| Selective Accuracy | 100% (40/40) |
+| OOD False Acceptance Rate | 0% (0/30) |
+| OOD Rejection Rate | 100% |
+| Mean Semantic Inference Latency | 28.62 ms |
+| P95 Latency | 39.29 ms |
+| Sequential Throughput | 34.94 requests/sec |
+
+The evaluation used a frozen classifier and reliability policy without further threshold optimization.
+
+The semantic backend met all predefined project-level promotion criteria. Independent priority detection and human escalation mechanisms remain active.
+
+These results are based on a limited manually authored holdout and local CPU inference. They do not guarantee equivalent performance on real-world customer traffic.
+
+Known limitations include fine-grained intent confusion, near-domain unsupported operations and limited multilingual evaluation.

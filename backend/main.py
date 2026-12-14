@@ -19,7 +19,7 @@ def main():
 
         choices=["tfidf", "semantic"],
 
-        default="tfidf"
+        default="semantic"
     )
 
     args = parser.parse_args()

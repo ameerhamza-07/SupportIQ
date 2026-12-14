@@ -21,7 +21,7 @@ from backend.services.sentiment import (
 logger = logging.getLogger(__name__)
 
 
-def analyze_ticket(text, classifier_backend="tfidf"):
+def analyze_ticket(text, classifier_backend="semantic"):
 
     if classifier_backend not in {
         "semantic",
