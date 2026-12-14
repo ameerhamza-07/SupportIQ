@@ -1,0 +1,47 @@
+{
+    "stage": 4,
+    "evaluation_version": "1.0.0",
+    "evaluated_at": "2026-12-14T11:55:16.858142+00:00",
+    "evaluation_type": "manual_holdout",
+    "model": "MiniLM + Dense Logistic Regression",
+    "id_samples": 81,
+    "ood_samples": 30,
+    "model_sha256": "7a3cf3c22ea41ebbe1091a3714677d5b328ecde64bd69ca9e7f6fc7a57b9aa34",
+    "policy_sha256": "a666a491a9d1f612cdc15c3f2d6520ceb4ca4f1d1d6c4db3e8188125154a8a74",
+    "id_holdout_sha256": "47c5794812e70ccedae321c782f8f142e755d886b5d35626079d90cc9894a945",
+    "ood_holdout_sha256": "7dd68e435e28ef5156c3f1ebcea2e7e0ef82522cd87b7644afc17251f934a723",
+    "thresholds": {
+        "min_confidence": 0.8,
+        "min_margin": 0.0,
+        "max_entropy": 0.3,
+        "min_similarity": 0.5,
+        "require_agreement": false
+    },
+    "development_metrics": {
+        "Intent Accuracy": 0.8296296296296296,
+        "Macro F1": 0.8222,
+        "ID Coverage": 0.562962962962963,
+        "Selective Accuracy": 0.9605263157894737,
+        "OOD FAR": 0.04,
+        "OOD Rejection": 0.96
+    },
+    "holdout_metrics": {
+        "Intent Accuracy": 0.8395061728395061,
+        "Macro F1": 0.8173721340388006,
+        "ID Coverage": 0.49382716049382713,
+        "Selective Accuracy": 1.0,
+        "OOD FAR": 0.0,
+        "OOD Rejection": 1.0
+    },
+    "latency_metrics": {
+        "Requests": 111.0,
+        "Mean (ms)": 28.61864055162883,
+        "Minimum (ms)": 22.943200077861547,
+        "P50 (ms)": 26.781300082802773,
+        "P95 (ms)": 39.29455019533634,
+        "P99 (ms)": 48.5420398414135,
+        "Maximum (ms)": 49.48389995843172,
+        "Sequential Throughput (requests/sec)": 34.942260733733036
+    },
+    "promotion_status": "pending_review"
+}

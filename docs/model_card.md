@@ -88,3 +88,39 @@ The system must not independently execute financial transactions, refunds, accou
 - Representative customer support evaluation data
 - Fresh independent holdout evaluation
 - Production monitoring and feedback collection
+
+## Stage 4 — Semantic Classification and Reliability
+
+### Model
+
+MiniLM sentence embeddings combined with a multinomial Logistic Regression classifier. The model predicts one of 27 supported customer support intents.
+
+### Training Data
+
+16,879 training requests from the cleaned Bitext customer support dataset. Training requests are encoded into normalized 384-dimensional vectors.
+
+### Reliability Mechanism
+
+The classifier uses maximum predicted probability, normalized entropy and maximum cosine similarity to determine whether a prediction should be accepted or escalated.
+
+A secondary KNN classifier provides additional diagnostic information and supports human-agent escalation.
+
+### Known Failure Modes
+
+- Confusion between order tracking and expected delivery duration.
+- Confusion between inspecting invoice details and requesting an invoice copy.
+- Unsupported seller and marketplace operations classified as customer purchases.
+- High-confidence incorrect predictions.
+- Limited evidence for multilingual, mixed-intent and adversarial requests.
+
+### Evaluation Status
+
+The model achieved 82.96% intent accuracy and 82.22% Macro F1 on the manual development dataset.
+
+The provisional reliability policy achieved 96.05% selective accuracy, 56.30% supported-request coverage and 4.00% OOD false acceptance.
+
+Fresh holdout evaluation results are recorded in `docs/evaluation/stage4_evaluation.json`.
+
+### Deployment Status
+
+Backend integration candidate. Production promotion requires evaluation review, operational monitoring and additional representative customer support data.

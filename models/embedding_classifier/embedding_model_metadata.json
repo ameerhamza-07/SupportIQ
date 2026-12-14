@@ -1,0 +1,112 @@
+{
+    "model_version": "1.0.0",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "training_samples": 16879,
+    "development_samples": 135,
+    "number_of_intents": 27,
+    "semantic_index_sha256": "c7c92e97ab68f5282b3ffe3323abdfe1990b810326b06b6a7d2d03b4067f2023",
+    "dense_lr_hyperparameters": {
+        "C": 10.0,
+        "solver": "lbfgs",
+        "max_iter": 1000
+    },
+    "dense_lr_training_time_seconds": 7.4362,
+    "best_development_model": "Dense Logistic Regression",
+    "development_accuracy": 0.8296296296296296,
+    "development_macro_f1": 0.8222290055623389,
+    "evaluation_results": [
+        {
+            "Model": "Dense Logistic Regression",
+            "Accuracy": 0.8296296296,
+            "Macro Precision": 0.854218107,
+            "Macro Recall": 0.8296296296,
+            "Macro F1": 0.8222290056,
+            "Category Accuracy": 0.8888888889,
+            "Category Macro F1": 0.8698326951,
+            "Prediction Time (ms/query)": 0.0086822202
+        },
+        {
+            "Model": "KNN (K=10)",
+            "Accuracy": 0.8148148148,
+            "Macro Precision": 0.8266527711,
+            "Macro Recall": 0.8148148148,
+            "Macro F1": 0.8031572337,
+            "Category Accuracy": 0.9259259259,
+            "Category Macro F1": 0.9113441874,
+            "Prediction Time (ms/query)": 1.9129570367
+        },
+        {
+            "Model": "Weighted KNN (K=5)",
+            "Accuracy": 0.8074074074,
+            "Macro Precision": 0.8241034685,
+            "Macro Recall": 0.8074074074,
+            "Macro F1": 0.7969882454,
+            "Category Accuracy": 0.9111111111,
+            "Category Macro F1": 0.9013736688,
+            "Prediction Time (ms/query)": 2.0108237035
+        },
+        {
+            "Model": "KNN (K=5)",
+            "Accuracy": 0.8,
+            "Macro Precision": 0.8209288654,
+            "Macro Recall": 0.8,
+            "Macro F1": 0.7899923606,
+            "Category Accuracy": 0.9037037037,
+            "Category Macro F1": 0.8955038324,
+            "Prediction Time (ms/query)": 1.8913659267
+        },
+        {
+            "Model": "KNN (K=3)",
+            "Accuracy": 0.8,
+            "Macro Precision": 0.8143952755,
+            "Macro Recall": 0.8,
+            "Macro F1": 0.7892028753,
+            "Category Accuracy": 0.9111111111,
+            "Category Macro F1": 0.9022064865,
+            "Prediction Time (ms/query)": 2.0286518494
+        },
+        {
+            "Model": "Weighted KNN (K=10)",
+            "Accuracy": 0.8,
+            "Macro Precision": 0.8118379563,
+            "Macro Recall": 0.8,
+            "Macro F1": 0.7883424189,
+            "Category Accuracy": 0.9185185185,
+            "Category Macro F1": 0.9023154171,
+            "Prediction Time (ms/query)": 1.9679881494
+        },
+        {
+            "Model": "KNN (K=1)",
+            "Accuracy": 0.7925925926,
+            "Macro Precision": 0.8044011544,
+            "Macro Recall": 0.7925925926,
+            "Macro F1": 0.7817340067,
+            "Category Accuracy": 0.8962962963,
+            "Category Macro F1": 0.8887587983,
+            "Prediction Time (ms/query)": 2.153722966
+        },
+        {
+            "Model": "Weighted KNN (K=3)",
+            "Accuracy": 0.7851851852,
+            "Macro Precision": 0.7965020576,
+            "Macro Recall": 0.7851851852,
+            "Macro F1": 0.7712628935,
+            "Category Accuracy": 0.9037037037,
+            "Category Macro F1": 0.8964401638,
+            "Prediction Time (ms/query)": 1.9571266654
+        },
+        {
+            "Model": "Nearest Centroid",
+            "Accuracy": 0.7407407407,
+            "Macro Precision": 0.74218107,
+            "Macro Recall": 0.7407407407,
+            "Macro F1": 0.7137280415,
+            "Category Accuracy": 0.8814814815,
+            "Category Macro F1": 0.8571904992,
+            "Prediction Time (ms/query)": 0.0263599989
+        }
+    ],
+    "selection_status": "provisional",
+    "evaluation_dataset": "manual development dataset"
+}

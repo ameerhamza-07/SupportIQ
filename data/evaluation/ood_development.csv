@@ -1,0 +1,52 @@
+
+instruction,ood_type
+"Write a Python program to sort an array.",far_ood
+"Explain the difference between TCP and UDP.",far_ood
+"How do I train a neural network?",far_ood
+"Tell me a funny joke.",far_ood
+"Who invented the telephone?",far_ood
+"Explain the theory of relativity.",far_ood
+"Translate this sentence into French.",far_ood
+"Suggest a horror movie for tonight.",far_ood
+"What is the capital of Australia?",far_ood
+"How can I improve my programming skills?",far_ood
+"Explain binary search trees.",far_ood
+"Write a poem about mountains.",far_ood
+"How does photosynthesis work?",far_ood
+"Help me solve a quadratic equation.",far_ood
+"Suggest a workout routine.",far_ood
+"How can I learn to play guitar?",far_ood
+"Write an essay about climate change.",far_ood
+"Explain how airplanes fly.",far_ood
+"Suggest a recipe for chocolate cake.",far_ood
+"How do I create a database in MySQL?",far_ood
+"Can I become a seller on your platform?",near_ood
+"How do I apply for a job at your company?",near_ood
+"I want to become a supplier for your store.",near_ood
+"Can I invest in your company shares?",near_ood
+"How can I open a franchise of your store?",near_ood
+"I want to advertise my business on your website.",near_ood
+"Can you provide your company's annual financial report?",near_ood
+"How can I become an affiliate marketing partner?",near_ood
+"Can your company sponsor my college event?",near_ood
+"I want to register my delivery company as a logistics partner.",near_ood
+"How do I apply for a warehouse employment position?",near_ood
+"Can I list my handmade products for other customers to buy?",near_ood
+"Does your company offer internships for engineering students?",near_ood
+"I want to sell my old furniture through your platform.",near_ood
+"Can I purchase a dealership for your brand?",near_ood
+"How can I license your company logo?",near_ood
+"I want to acquire your company as a business investment.",near_ood
+"Can I rent your warehouse for my business?",near_ood
+"How do I register as a wholesale distributor?",near_ood
+"I want to become a paid influencer for your brand.",near_ood
+"asdf qwerty zxcv",noise
+"123456789",noise
+"!!! ??? ###",noise
+"xyz abc 123",noise
+"blablabla random text",noise
+"aaaaaaaaaaaa",noise
+"qzxwplm nvbtr",noise
+"000000000",noise
+"@#$% ^&*()",noise
+"test test test test",noise

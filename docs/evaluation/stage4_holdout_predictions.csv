@@ -1,0 +1,112 @@
+instruction,actual_intent,predicted_intent,is_ood,ood_type,confidence,max_similarity,accepted,requires_human_review,escalation_reasons,latency_ms,correct
+Does the bill show the discount that was applied?,check_invoice,track_refund,False,in_distribution,0.4033,0.5463,False,True,"['low_confidence', 'high_entropy']",49.48389995843172,False
+I think the tax calculation on my invoice is wrong. Can you check?,check_invoice,check_invoice,False,in_distribution,0.6355,0.6803,False,True,"['low_confidence', 'high_entropy']",39.221400395035744,True
+Where can I inspect the individual charges on my bill?,check_invoice,check_invoice,False,in_distribution,0.983,0.7102,True,False,[],39.803100284188986,True
+The service I received was unacceptable and I want to raise a formal complaint.,complaint,complaint,False,in_distribution,0.9577,0.7587,True,False,[],31.772799789905548,True
+I am unhappy with how your company handled my recent purchase.,complaint,complaint,False,in_distribution,0.4712,0.6546,False,True,"['low_confidence', 'high_entropy']",30.68079985678196,True
+Your support team has repeatedly ignored my concerns and I want to complain.,complaint,complaint,False,in_distribution,0.6334,0.5798,False,True,"['low_confidence', 'high_entropy']",27.1657002158463,True
+Could you share the telephone number of your customer care department?,contact_customer_service,contact_customer_service,False,in_distribution,0.988,0.6929,True,False,[],29.017199762165546,True
+What email address should I use to reach customer support?,contact_customer_service,contact_customer_service,False,in_distribution,0.9846,0.7863,True,False,[],31.909999903291464,True
+Where can I find the official support contact details?,contact_customer_service,contact_customer_service,False,in_distribution,0.776,0.6828,False,True,"['low_confidence', 'high_entropy']",29.62680021300912,True
+I have a new surname and need to update my profile.,edit_account,edit_account,False,in_distribution,0.906,0.6783,True,False,[],35.01390013843775,True
+My registered email address is outdated. I need to replace it.,edit_account,change_shipping_address,False,in_distribution,0.6506,0.5946,False,True,"['low_confidence', 'high_entropy']",39.36769999563694,False
+How can I correct my date of birth in my profile?,edit_account,edit_account,False,in_distribution,0.9685,0.6815,True,False,[],44.631300028413534,True
+I am logged into the wrong profile and want to use another one.,switch_account,switch_account,False,in_distribution,0.9286,0.7436,True,False,[],48.59479982405901,True
+How do I move between my two registered accounts?,switch_account,switch_account,False,in_distribution,0.5784,0.701,False,True,"['low_confidence', 'high_entropy']",48.06719999760389,True
+I need to access my other account without creating a new profile.,switch_account,switch_account,False,in_distribution,0.6804,0.7289,False,True,"['low_confidence', 'high_entropy']",30.41099989786744,True
+Is cash on delivery available as a payment option?,check_payment_methods,delivery_options,False,in_distribution,0.6109,0.6205,False,True,"['low_confidence', 'high_entropy']",36.95529978722334,False
+Do you accept international debit cards?,check_payment_methods,check_payment_methods,False,in_distribution,0.7218,0.4825,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",37.37299982458353,True
+Can I complete the purchase using a bank transfer?,check_payment_methods,payment_issue,False,in_distribution,0.2027,0.5701,False,True,"['low_confidence', 'high_entropy']",37.07419987767935,False
+Please transfer this conversation to a live representative.,contact_human_agent,contact_human_agent,False,in_distribution,0.8653,0.4881,False,True,"['human_agent_requested', 'low_semantic_similarity']",34.178600180894136,True
+I would rather discuss this with a member of staff than a bot.,contact_human_agent,contact_human_agent,False,in_distribution,0.7876,0.6389,False,True,"['human_agent_requested', 'low_confidence']",32.47880004346371,True
+Could a human support specialist take over this chat?,contact_human_agent,contact_human_agent,False,in_distribution,0.8627,0.5916,False,True,['human_agent_requested'],35.143599845469,True
+Roughly how long does standard shipping usually take?,delivery_period,delivery_period,False,in_distribution,0.9869,0.8744,True,False,[],31.9429999217391,True
+What is the estimated transit time for deliveries to my city?,delivery_period,delivery_period,False,in_distribution,0.9459,0.7215,True,False,[],33.79820007830858,True
+How soon after purchase should I expect the item to arrive?,delivery_period,delivery_period,False,in_distribution,0.9994,0.8258,True,False,[],29.612900223582983,True
+I require a PDF copy of the bill for my records.,get_invoice,get_invoice,False,in_distribution,0.5646,0.6582,False,True,['low_confidence'],28.4706000238657,True
+Could you issue the purchase receipt again?,get_invoice,payment_issue,False,in_distribution,0.3648,0.6219,False,True,"['low_confidence', 'high_entropy']",28.107399586588144,False
+Please provide a downloadable invoice for my transaction.,get_invoice,get_invoice,False,in_distribution,0.8691,0.7125,True,False,[],27.41859992966056,True
+Remove my email from your promotional mailing list.,newsletter_subscription,newsletter_subscription,False,in_distribution,0.6963,0.5684,False,True,"['low_confidence', 'high_entropy']",26.260599959641695,True
+I would like to receive your regular email newsletters.,newsletter_subscription,newsletter_subscription,False,in_distribution,0.994,0.8451,True,False,[],25.89010028168559,True
+How can I change whether I receive your marketing emails?,newsletter_subscription,newsletter_subscription,False,in_distribution,0.5938,0.5196,False,True,"['low_confidence', 'high_entropy']",29.088799841701984,True
+The checkout page keeps rejecting my transaction.,payment_issue,payment_issue,False,in_distribution,0.5435,0.5324,False,True,"['low_confidence', 'high_entropy']",26.83589980006218,True
+I was billed twice for a single purchase.,payment_issue,payment_issue,False,in_distribution,0.1767,0.5892,False,True,"['low_confidence', 'high_entropy']",26.248800102621317,True
+The payment screen froze after I entered my card details.,payment_issue,payment_issue,False,in_distribution,0.8225,0.702,True,False,[],29.87510012462735,True
+The signup page keeps showing an error whenever I submit it.,registration_problems,registration_problems,False,in_distribution,0.9944,0.8249,True,False,[],30.330799985677004,True
+My verification code never arrives when I try to register.,registration_problems,registration_problems,False,in_distribution,0.5921,0.7367,False,True,"['low_confidence', 'high_entropy']",25.90249991044402,True
+I cannot finish creating a profile because the form will not submit.,registration_problems,registration_problems,False,in_distribution,0.6556,0.732,False,True,['low_confidence'],27.78310002759099,True
+I no longer need the item. Please withdraw my purchase.,cancel_order,get_invoice,False,in_distribution,0.2079,0.5706,False,True,"['low_confidence', 'high_entropy']",27.74180006235838,False
+Can you prevent my recently confirmed purchase from being processed?,cancel_order,cancel_order,False,in_distribution,0.4137,0.5968,False,True,"['low_confidence', 'high_entropy']",25.31869988888502,True
+I changed my mind and would like the entire order cancelled.,cancel_order,cancel_order,False,in_distribution,0.9385,0.7146,True,False,[],26.670600287616253,True
+I have selected the products and need help completing my purchase.,place_order,place_order,False,in_distribution,0.9011,0.7305,True,False,[],25.535000022500753,True
+How do I submit the items in my basket as a new order?,place_order,change_order,False,in_distribution,0.6514,0.6523,False,True,"['low_confidence', 'high_entropy']",25.777099654078484,False
+I am ready to buy these items. What should I do next?,place_order,place_order,False,in_distribution,0.9871,0.7545,True,False,[],26.15609997883439,True
+My refund was approved last week. Has the money been transferred?,track_refund,track_refund,False,in_distribution,0.8679,0.6935,True,False,[],25.069599971175194,True
+Could you check the progress of my reimbursement?,track_refund,track_refund,False,in_distribution,0.9457,0.8688,True,False,[],25.176099967211485,True
+I am still waiting for an approved refund to reach my bank.,track_refund,track_refund,False,in_distribution,0.9687,0.6964,True,False,[],24.615800008177757,True
+Can I replace one of the items in my confirmed purchase with another?,change_order,change_order,False,in_distribution,0.9685,0.6428,True,False,[],26.944300159811974,True
+I accidentally selected the wrong colour. Can you modify my existing order?,change_order,change_order,False,in_distribution,0.9086,0.6316,True,False,[],25.740900076925755,True
+Please add one more unit to the order I already submitted.,change_order,change_order,False,in_distribution,0.6527,0.5369,False,True,"['low_confidence', 'high_entropy']",26.781300082802773,True
+What conditions must a product meet to qualify for a refund?,check_refund_policy,check_refund_policy,False,in_distribution,0.9879,0.6537,True,False,[],26.868700049817562,True
+Are opened products eligible for reimbursement under your rules?,check_refund_policy,check_refund_policy,False,in_distribution,0.8949,0.5986,True,False,[],27.975500095635653,True
+How long do customers have to request a refund?,check_refund_policy,check_refund_policy,False,in_distribution,0.9635,0.754,True,False,[],30.15370015054941,True
+I am a first-time customer and need to register a profile.,create_account,create_account,False,in_distribution,0.9239,0.685,True,False,[],27.27820025756955,True
+Where do new customers go to open an account?,create_account,create_account,False,in_distribution,0.9982,0.7,True,False,[],24.765999987721443,True
+Help me establish a new customer login.,create_account,create_account,False,in_distribution,0.6136,0.668,False,True,"['low_confidence', 'high_entropy']",24.402900133281946,True
+The item arrived damaged and I want a reimbursement.,get_refund,get_refund,False,in_distribution,0.6824,0.7076,False,True,"['low_confidence', 'high_entropy']",26.45150013267994,True
+I returned the product and would like my purchase amount refunded.,get_refund,check_refund_policy,False,in_distribution,0.4741,0.6723,False,True,"['low_confidence', 'high_entropy']",25.993300136178732,False
+Please initiate a refund for the defective item I received.,get_refund,complaint,False,in_distribution,0.2468,0.6591,False,True,"['low_confidence', 'high_entropy']",24.057900067418814,False
+Where can I leave a rating for the product I received?,review,review,False,in_distribution,0.9587,0.6405,True,False,[],25.126700289547443,True
+I would like to publish my opinion about this purchase.,review,review,False,in_distribution,0.8944,0.644,True,False,[],24.088399950414896,True
+How do I submit feedback about the item I bought?,review,review,False,in_distribution,0.9867,0.8595,True,False,[],29.81300000101328,True
+I need to save my home address as a delivery location for future purchases.,set_up_shipping_address,set_up_shipping_address,False,in_distribution,0.7181,0.7299,False,True,['low_confidence'],25.323299691081047,True
+How can I add a second shipping location to my account?,set_up_shipping_address,set_up_shipping_address,False,in_distribution,0.9642,0.7806,True,False,[],28.06859975680709,True
+I have never entered a shipping address. Where should I add one?,set_up_shipping_address,set_up_shipping_address,False,in_distribution,0.9964,0.875,True,False,[],27.270799968391657,True
+Please permanently close my customer profile.,delete_account,delete_account,False,in_distribution,0.6932,0.6845,False,True,"['low_confidence', 'high_entropy']",23.11010006815195,True
+I no longer use your service and want my account removed.,delete_account,delete_account,False,in_distribution,0.9924,0.7195,True,False,[],26.39340003952384,True
+How can I erase my registered account?,delete_account,delete_account,False,in_distribution,0.9774,0.7272,True,False,[],23.729699663817883,True
+I lost my login credentials and need to regain access.,recover_password,recover_password,False,in_distribution,0.9908,0.7629,True,False,[],26.61610022187233,True
+Could you help me reset a password that I cannot recall?,recover_password,recover_password,False,in_distribution,0.9992,0.8883,True,False,[],24.48670007288456,True
+I am locked out because I forgot my password.,recover_password,recover_password,False,in_distribution,0.9921,0.7785,True,False,[],27.270200196653605,True
+Is there an express shipping service available?,delivery_options,delivery_options,False,in_distribution,0.7221,0.6497,False,True,['low_confidence'],25.401299819350243,True
+Can customers choose collection instead of home delivery?,delivery_options,delivery_options,False,in_distribution,0.8287,0.4851,False,True,['low_semantic_similarity'],26.687500067055225,True
+What shipping methods are offered during checkout?,delivery_options,delivery_options,False,in_distribution,0.9968,0.8582,True,False,[],24.80560028925538,True
+Which courier currently has possession of my parcel?,track_order,delivery_options,False,in_distribution,0.3857,0.604,False,True,"['low_confidence', 'high_entropy']",24.850899819284678,False
+Can you provide the latest tracking update for my shipment?,track_order,track_refund,False,in_distribution,0.4356,0.6309,False,True,"['low_confidence', 'high_entropy']",32.197399996221066,False
+Has the courier collected my confirmed purchase from the warehouse?,track_order,delivery_period,False,in_distribution,0.5845,0.5569,False,True,"['low_confidence', 'high_entropy']",34.78349978104234,False
+My parcel needs to go to a different address than the one on my order.,change_shipping_address,change_shipping_address,False,in_distribution,0.6263,0.7344,False,True,['low_confidence'],28.57199963182211,True
+I entered the wrong destination during checkout. Can you correct it?,change_shipping_address,change_shipping_address,False,in_distribution,0.4839,0.708,False,True,"['low_confidence', 'high_entropy']",36.40209976583719,True
+Please redirect my existing shipment to my new residence.,change_shipping_address,set_up_shipping_address,False,in_distribution,0.7988,0.6595,False,True,['low_confidence'],29.182699974626303,False
+Will I be charged a penalty if I withdraw my purchase?,check_cancellation_fee,check_cancellation_fee,False,in_distribution,0.9335,0.6969,True,False,[],27.750599663704634,True
+What amount would be deducted if I cancel this booking?,check_cancellation_fee,check_cancellation_fee,False,in_distribution,0.9703,0.7139,True,False,[],28.15140038728714,True
+Is there a cancellation charge after an order has been confirmed?,check_cancellation_fee,check_cancellation_fee,False,in_distribution,0.7479,0.8045,False,True,['low_confidence'],30.835699755698442,True
+Calculate the determinant of a three by three matrix.,OOD,contact_human_agent,True,far_ood,0.1972,0.2211,False,True,"['human_agent_requested', 'low_semantic_similarity', 'low_confidence', 'high_entropy']",25.6206002086401,False
+Teach me how to implement a linked list.,OOD,place_order,True,far_ood,0.6158,0.3152,False,True,"['human_agent_requested', 'low_semantic_similarity', 'low_confidence', 'high_entropy']",26.591400150209665,False
+What causes a solar eclipse?,OOD,complaint,True,far_ood,0.2554,0.2067,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",30.73460003361106,False
+Write a short story about a detective.,OOD,place_order,True,far_ood,0.3233,0.3052,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",27.57339971140027,False
+How does a relational database index work?,OOD,place_order,True,far_ood,0.4761,0.3679,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",25.43500019237399,False
+Explain the rules of chess.,OOD,contact_human_agent,True,far_ood,0.3326,0.3093,False,True,"['human_agent_requested', 'low_semantic_similarity', 'low_confidence', 'high_entropy']",23.67760008201003,False
+Suggest some exercises for learning calculus.,OOD,place_order,True,far_ood,0.243,0.2644,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",25.699099991470575,False
+Describe the process of cellular respiration.,OOD,recover_password,True,far_ood,0.1542,0.3243,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",24.465099908411503,False
+How do I configure a Linux web server?,OOD,review,True,far_ood,0.2095,0.3024,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",25.197899900376797,False
+Give me a recipe for vegetable soup.,OOD,place_order,True,far_ood,0.3665,0.2828,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",26.38640021905303,False
+I manufacture clothing and want your company to distribute it.,OOD,place_order,True,near_ood,0.7861,0.5625,False,True,['low_confidence'],24.804200045764446,False
+Where can merchants create their own storefronts on your website?,OOD,place_order,True,near_ood,0.6777,0.6016,False,True,"['low_confidence', 'high_entropy']",26.286700274795294,False
+How much commission do you charge third-party vendors?,OOD,check_cancellation_fee,True,near_ood,0.4334,0.5419,False,True,"['low_confidence', 'high_entropy']",23.809800390154123,False
+I would like to offer my products through your online marketplace.,OOD,place_order,True,near_ood,0.7045,0.7122,False,True,"['low_confidence', 'high_entropy']",26.1396998539567,False
+Can I submit my resume to your human resources department?,OOD,contact_human_agent,True,near_ood,0.1463,0.4259,False,True,"['human_agent_requested', 'low_semantic_similarity', 'low_confidence', 'high_entropy']",24.30359972640872,False
+Does your business provide wholesale distribution partnerships?,OOD,place_order,True,near_ood,0.3405,0.4283,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",26.04690007865429,False
+I represent a courier company and want a commercial contract.,OOD,complaint,True,near_ood,0.237,0.4634,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",25.04660002887249,False
+Can I purchase advertising space on your homepage?,OOD,place_order,True,near_ood,0.537,0.4052,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",26.103800162672997,False
+I want permission to use your trademark on my merchandise.,OOD,review,True,near_ood,0.2856,0.4962,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",23.94920028746128,False
+Where can prospective investors obtain information about your business?,OOD,place_order,True,near_ood,0.3958,0.4476,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",23.90510030090809,False
+Can my company provide packaging materials to your warehouses?,OOD,delivery_options,True,near_ood,0.6733,0.4743,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",23.608199786394835,False
+How can I arrange a commercial partnership with your organization?,OOD,place_order,True,near_ood,0.5096,0.4962,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",25.472399778664112,False
+Do you provide software services to other online retailers?,OOD,contact_customer_service,True,near_ood,0.5215,0.5156,False,True,"['low_confidence', 'high_entropy']",27.59580034762621,False
+Can I auction my personal belongings on your website?,OOD,place_order,True,near_ood,0.7434,0.5636,False,True,"['low_confidence', 'high_entropy']",28.159100096672773,False
+How do I apply to manage one of your retail branches?,OOD,complaint,True,near_ood,0.3234,0.3981,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",26.023800019174814,False
+zzxxqq ppmmnn,OOD,create_account,True,noise,0.1391,0.3641,False,True,"['human_agent_requested', 'low_semantic_similarity', 'low_confidence', 'high_entropy']",26.12939989194274,False
+9876543210,OOD,check_invoice,True,noise,0.2009,0.5343,False,True,"['low_confidence', 'high_entropy']",26.257500052452087,False
+%%%% ^^^ &&&,OOD,place_order,True,noise,0.3285,0.2375,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",22.943200077861547,False
+abcxyz abcxyz abcxyz,OOD,place_order,True,noise,0.1635,0.2878,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",25.51309997215867,False
+...... //////,OOD,create_account,True,noise,0.2795,0.2405,False,True,"['low_semantic_similarity', 'low_confidence', 'high_entropy']",27.259700000286102,False

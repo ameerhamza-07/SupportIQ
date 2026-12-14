@@ -1,3 +1,5 @@
+
+import argparse
 import json
 
 from backend.services.ticket_intelligence import (
@@ -7,25 +9,55 @@ from backend.services.ticket_intelligence import (
 
 def main():
 
-    print("=" * 50)
+    parser = argparse.ArgumentParser(
+        description="SupportIQ Ticket Intelligence"
+    )
 
-    print("SupportIQ - AI Customer Support")
+    parser.add_argument(
 
-    print("=" * 50)
+        "--classifier",
+
+        choices=["tfidf", "semantic"],
+
+        default="tfidf"
+    )
+
+    args = parser.parse_args()
+
+    print("=" * 55)
+
+    print("SupportIQ - AI Customer Support System")
+
+    print("Classifier:", args.classifier)
+
+    print("Type 'exit' to stop.")
+
+    print("=" * 55)
 
     while True:
 
-        text = input(
-            "\nEnter customer request (or exit): "
-        ).strip()
+        try:
 
-        if text.lower() == "exit":
+            text = input(
+                "\nCustomer request: "
+            )
 
-            print("SupportIQ stopped.")
+        except (KeyboardInterrupt, EOFError):
+
+            print("\nExiting SupportIQ.")
 
             break
 
-        result = analyze_ticket(text)
+        if text.strip().lower() == "exit":
+
+            break
+
+        result = analyze_ticket(
+
+            text,
+
+            classifier_backend=args.classifier
+        )
 
         print(
             json.dumps(
@@ -37,4 +69,5 @@ def main():
 
 
 if __name__ == "__main__":
+
     main()

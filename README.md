@@ -102,3 +102,60 @@ python -m pytest -v
 The current classifier is a provisional baseline. Independent evaluation revealed a significant generalization gap, motivating future semantic embedding-based improvements.
 
 See `docs/model_card.md` for detailed evaluation results and limitations.
+
+
+## Semantic Ticket Intelligence
+
+SupportIQ uses pretrained sentence embeddings and supervised intent classification to understand customer support requests.
+
+### Architecture
+
+- Sentence encoder: `sentence-transformers/all-MiniLM-L6-v2`
+- Embedding dimension: 384
+- Primary semantic classifier: Dense Logistic Regression
+- Secondary classifier: KNN (K=10)
+- Semantic retrieval: Exact cosine similarity search
+- Supported intents: 27
+- Supported categories: 11
+- Indexed training requests: 16,879
+- Reliability policy: Confidence, predictive entropy, semantic similarity and human escalation
+
+### Development Evaluation
+
+| Metric | TF-IDF Baseline | Semantic Pipeline |
+|---|---:|---:|
+| Intent Accuracy | 59.26% | 82.96% |
+| Macro F1 | 57.05% | 82.22% |
+| ID Coverage | 15.56% | 56.30% |
+| Selective Accuracy | 95.24% | 96.05% |
+| OOD False Acceptance Rate | Not evaluated | 4.00% |
+
+These results were obtained using 135 manually authored supported development requests and, for OOD evaluation, 50 unsupported development requests.
+
+The semantic model and reliability policy are provisional. Development metrics should not be interpreted as independently validated production performance.
+
+### Reliability Thresholds
+
+- Minimum classifier confidence: 0.80
+- Maximum normalized predictive entropy: 0.30
+- Minimum cosine similarity: 0.50
+- Mandatory model agreement: Disabled
+- Human-agent escalation: Enabled
+
+### Run Semantic Ticket Intelligence
+
+```bash
+python -m backend.main --classifier semantic
+```
+
+### Run Automated Tests
+
+```bash
+python -m pytest -v
+```
+
+### Limitations
+
+The system uses synthetic training data and manually authored evaluation examples. Near-domain unsupported requests and closely related intents remain challenging.
+
+Accepted intent predictions do not authorize autonomous refunds, payments, account modifications or other customer operations. High-priority requests and uncertain predictions require human review.

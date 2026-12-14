@@ -1,0 +1,29 @@
+{
+    "policy_version": "1.0.0",
+    "primary_classifier": "Dense Logistic Regression",
+    "secondary_classifier": {
+        "method": "KNN",
+        "k": 10,
+        "weighted": false
+    },
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "semantic_index_sha256": "c7c92e97ab68f5282b3ffe3323abdfe1990b810326b06b6a7d2d03b4067f2023",
+    "thresholds": {
+        "min_confidence": 0.8,
+        "min_margin": 0.0,
+        "max_entropy": 0.3,
+        "min_similarity": 0.5,
+        "require_agreement": false
+    },
+    "development_metrics": {
+        "id_samples": 135,
+        "ood_samples": 50,
+        "accepted_id": 76,
+        "accepted_ood": 2,
+        "id_coverage": 0.562962962962963,
+        "selective_accuracy": 0.9605263157894737,
+        "ood_false_acceptance_rate": 0.04
+    },
+    "selection_status": "provisional",
+    "classifier_sha256": "7a3cf3c22ea41ebbe1091a3714677d5b328ecde64bd69ca9e7f6fc7a57b9aa34"
+}

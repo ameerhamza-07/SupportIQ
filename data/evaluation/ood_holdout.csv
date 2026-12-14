@@ -1,0 +1,32 @@
+
+instruction,ood_type
+"Calculate the determinant of a three by three matrix.",far_ood
+"Teach me how to implement a linked list.",far_ood
+"What causes a solar eclipse?",far_ood
+"Write a short story about a detective.",far_ood
+"How does a relational database index work?",far_ood
+"Explain the rules of chess.",far_ood
+"Suggest some exercises for learning calculus.",far_ood
+"Describe the process of cellular respiration.",far_ood
+"How do I configure a Linux web server?",far_ood
+"Give me a recipe for vegetable soup.",far_ood
+"I manufacture clothing and want your company to distribute it.",near_ood
+"Where can merchants create their own storefronts on your website?",near_ood
+"How much commission do you charge third-party vendors?",near_ood
+"I would like to offer my products through your online marketplace.",near_ood
+"Can I submit my resume to your human resources department?",near_ood
+"Does your business provide wholesale distribution partnerships?",near_ood
+"I represent a courier company and want a commercial contract.",near_ood
+"Can I purchase advertising space on your homepage?",near_ood
+"I want permission to use your trademark on my merchandise.",near_ood
+"Where can prospective investors obtain information about your business?",near_ood
+"Can my company provide packaging materials to your warehouses?",near_ood
+"How can I arrange a commercial partnership with your organization?",near_ood
+"Do you provide software services to other online retailers?",near_ood
+"Can I auction my personal belongings on your website?",near_ood
+"How do I apply to manage one of your retail branches?",near_ood
+"zzxxqq ppmmnn",noise
+"9876543210",noise
+"%%%% ^^^ &&&",noise
+"abcxyz abcxyz abcxyz",noise
+"...... //////",noise

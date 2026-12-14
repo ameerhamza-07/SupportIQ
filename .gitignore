@@ -29,3 +29,22 @@ models/*.joblib
 .vscode/
 .DS_Store
 Thumbs.db
+models/semantic_index/
+models/embedding_classifier/
+# Generated semantic index
+models/semantic_index/
+
+# Generated model binaries
+models/**/*.joblib
+models/**/*.npz
+
+# Generated candidate metadata
+models/embedding_classifier/candidate_metadata.json
+
+# Python cache
+__pycache__/
+.pytest_cache/
+
+# Environment
+.venv/
+.env
