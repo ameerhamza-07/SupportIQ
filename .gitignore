@@ -50,3 +50,14 @@ __pycache__/
 .env
 # Generated retrieval benchmark artifacts
 models/retrieval_benchmark/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local vector database storage
+qdrant_storage/
+
+# Generated retrieval benchmarks
+models/retrieval_benchmark/

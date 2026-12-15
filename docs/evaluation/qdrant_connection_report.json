@@ -1,0 +1,26 @@
+{
+    "report_version": "1.0.0",
+    "created_at": "2026-12-15T18:44:29.191799+00:00",
+    "database": "Qdrant",
+    "deployment_mode": "cloud",
+    "transport": "REST",
+    "client_version": "1.20.1",
+    "connected": true,
+    "collection_count": 0,
+    "timeout_seconds": 30,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "request_benchmark": {
+        "operation": "get_collections",
+        "latency_metrics": {
+            "requests": 20,
+            "mean_ms": 276.71559499999995,
+            "minimum_ms": 221.8325,
+            "p50_ms": 272.76255000000003,
+            "p95_ms": 321.02598000000006,
+            "p99_ms": 397.72943599999985,
+            "maximum_ms": 416.9053,
+            "sequential_throughput": 3.6138187296599606
+        }
+    }
+}

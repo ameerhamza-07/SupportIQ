@@ -183,3 +183,58 @@ The semantic backend met all predefined project-level promotion criteria. Indepe
 These results are based on a limited manually authored holdout and local CPU inference. They do not guarantee equivalent performance on real-world customer traffic.
 
 Known limitations include fine-grained intent confusion, near-domain unsupported operations and limited multilingual evaluation.
+
+
+## Vector Database Infrastructure
+
+SupportIQ uses Qdrant Cloud as its dedicated vector retrieval infrastructure.
+
+### Configuration
+
+- Embedding model: `sentence-transformers/all-MiniLM-L6-v2`
+- Vector dimension: 384
+- Distance metric: Cosine
+- Deployment: Qdrant Managed Cloud
+- Initial transport: REST over HTTPS
+- Python SDK: `qdrant-client`
+
+### Database Connection
+
+The reusable Qdrant client service provides:
+
+- Environment-based credential management
+- Configuration validation
+- Lazy client initialization and caching
+- Authenticated connectivity checks
+- Request latency measurement
+- Exception handling
+- Explicit resource cleanup
+
+### Environment Variables
+
+Configure the following variables in the local `.env` file:
+
+```dotenv
+QDRANT_URL=
+QDRANT_API_KEY=
+QDRANT_TIMEOUT=30
+QDRANT_PREFER_GRPC=false
+```
+
+Never commit real API credentials to version control.
+
+### Health Check
+
+```bash
+python -m scripts.check_qdrant
+```
+
+### Testing
+
+```bash
+python -m pytest tests/test_qdrant_client.py -v
+```
+
+Automated tests use mocked clients and embedded in-memory Qdrant instances to avoid requiring cloud credentials.
+
+The existing exact semantic search and classification reliability policy remain unchanged until cloud retrieval has been evaluated.
