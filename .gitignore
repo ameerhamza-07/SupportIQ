@@ -48,3 +48,5 @@ __pycache__/
 # Environment
 .venv/
 .env
+# Generated retrieval benchmark artifacts
+models/retrieval_benchmark/
