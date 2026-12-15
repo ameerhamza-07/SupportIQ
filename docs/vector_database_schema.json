@@ -1,0 +1,54 @@
+{
+    "schema_version": "1.0.0",
+    "database": "Qdrant",
+    "collections": {
+        "supportiq_tickets": {
+            "name": "supportiq_tickets",
+            "vector_size": 384,
+            "distance": "Cosine",
+            "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+            "schema_version": "1.0.0",
+            "required_payload_fields": [
+                "instruction",
+                "intent",
+                "category",
+                "source"
+            ],
+            "indexed_payload_fields": [
+                "intent",
+                "category"
+            ]
+        },
+        "supportiq_knowledge_base": {
+            "name": "supportiq_knowledge_base",
+            "vector_size": 384,
+            "distance": "Cosine",
+            "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+            "schema_version": "1.0.0",
+            "required_payload_fields": [
+                "document_id",
+                "chunk_id",
+                "title",
+                "text",
+                "category",
+                "document_version",
+                "source"
+            ],
+            "indexed_payload_fields": [
+                "document_id",
+                "category",
+                "document_version"
+            ]
+        }
+    },
+    "ticket_index": {
+        "number_of_points": 16879,
+        "embedding_dimension": 384,
+        "normalized": true,
+        "embeddings_sha256": "c7c92e97ab68f5282b3ffe3323abdfe1990b810326b06b6a7d2d03b4067f2023",
+        "metadata_sha256": "313ec06d7d37edf58c34c5b7be215fb3da158d7e493f14b00bb676632c14a459"
+    },
+    "ingestion": {
+        "batch_size": 128
+    }
+}
