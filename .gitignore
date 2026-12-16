@@ -61,3 +61,5 @@ qdrant_storage/
 
 # Generated retrieval benchmarks
 models/retrieval_benchmark/
+
+notebooks/*_backup.ipynb

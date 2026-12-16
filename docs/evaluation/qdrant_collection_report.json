@@ -1,0 +1,65 @@
+{
+    "report_version": "1.0.0",
+    "created_at": "2026-12-16T19:42:36.042599+00:00",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "configuration": {
+        "vector_size": 384,
+        "distance": "Cosine",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "hnsw_m": 16,
+        "hnsw_ef_construct": 100,
+        "hnsw_search_ef": 128,
+        "full_scan_threshold": 10000,
+        "indexing_threshold": 10000,
+        "on_disk_vectors": false,
+        "on_disk_hnsw": false
+    },
+    "collections": [
+        {
+            "Collection": "supportiq_tickets",
+            "Status": "green",
+            "Exact Point Count": 89,
+            "Reported Points": 89,
+            "Indexed Vectors": 0,
+            "Segments": 2,
+            "Payload Indexes": 2
+        },
+        {
+            "Collection": "supportiq_knowledge_base",
+            "Status": "green",
+            "Exact Point Count": 0,
+            "Reported Points": 0,
+            "Indexed Vectors": 0,
+            "Segments": 2,
+            "Payload Indexes": 3
+        }
+    ],
+    "sample_ingestion": {
+        "sample_points": 81,
+        "samples_per_intent": 3,
+        "upload_time_seconds": 1.7780854003503919,
+        "total_collection_points": 89,
+        "additional_existing_points": 8,
+        "verified_points": 89,
+        "missing_sample_points": 0
+    },
+    "exact_retrieval_validation": {
+        "recall_at_5": 1.0,
+        "maximum_score_difference": 7.934580359414412e-08,
+        "retrieval_latency_ms": 261.710699647665,
+        "reference_corpus_size": 89
+    },
+    "validation": {
+        "collection_compatibility": true,
+        "payload_indexes": true,
+        "idempotent_initialization": true,
+        "idempotent_upsert": true,
+        "vector_integrity": true,
+        "metadata_filtering": true,
+        "crud_operations": true,
+        "all_stored_points_verified": true,
+        "all_sample_points_present": true,
+        "point_count_validation": true
+    }
+}
