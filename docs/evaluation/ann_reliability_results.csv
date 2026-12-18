@@ -1,0 +1,6 @@
+Configuration,KNN Agreement,Similarity Gate Agreement,Acceptance Agreement,New Acceptances,Unsafe New Acceptances,Accepted OOD
+cloud_exact,1.0,1.0,1.0,0,0,2
+ann_ef_32,0.9351351351351351,1.0,1.0,0,0,2
+ann_ef_64,0.9675675675675676,1.0,1.0,0,0,2
+ann_ef_128,0.972972972972973,1.0,1.0,0,0,2
+ann_ef_256,0.9945945945945946,1.0,1.0,0,0,2

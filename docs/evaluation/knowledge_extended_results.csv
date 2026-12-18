@@ -1,0 +1,406 @@
+query,dataset,mode,k,precision,recall,hit,reciprocal_rank,ndcg,complete_evidence,latency_ms,top1_section
+I forgot my login password.,original_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,780.2853000030154,Password Recovery
+I forgot my login password.,original_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,780.2853000030154,Password Recovery
+I forgot my login password.,original_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,780.2853000030154,Password Recovery
+I forgot my login password.,original_development,lexical,1,1.0,1.0,1.0,1.0,1.0,True,0.4368999943835661,Password Recovery
+I forgot my login password.,original_development,lexical,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,0.4368999943835661,Password Recovery
+I forgot my login password.,original_development,lexical,5,0.2,1.0,1.0,1.0,1.0,True,0.4368999943835661,Password Recovery
+I forgot my login password.,original_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,780.8229000002029,Password Recovery
+I forgot my login password.,original_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,780.8229000002029,Password Recovery
+I forgot my login password.,original_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,780.8229000002029,Password Recovery
+Can I stop an order before it is shipped?,original_development,dense,1,0.0,0.0,0.0,0.0,0.0,False,227.54799999529496,Order Cancellation
+Can I stop an order before it is shipped?,original_development,dense,3,0.3333333333333333,1.0,1.0,0.3333333333333333,0.5,True,227.54799999529496,Order Cancellation
+Can I stop an order before it is shipped?,original_development,dense,5,0.2,1.0,1.0,0.3333333333333333,0.5,True,227.54799999529496,Order Cancellation
+Can I stop an order before it is shipped?,original_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,1.5525999988312833,Placing an Order
+Can I stop an order before it is shipped?,original_development,lexical,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,1.5525999988312833,Placing an Order
+Can I stop an order before it is shipped?,original_development,lexical,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,1.5525999988312833,Placing an Order
+Can I stop an order before it is shipped?,original_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,229.25009999016766,Cancellation Eligibility
+Can I stop an order before it is shipped?,original_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,229.25009999016766,Cancellation Eligibility
+Can I stop an order before it is shipped?,original_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,229.25009999016766,Cancellation Eligibility
+Please connect me with a real person.,original_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,239.46230000001378,Requesting a Human Agent
+Please connect me with a real person.,original_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,239.46230000001378,Requesting a Human Agent
+Please connect me with a real person.,original_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,239.46230000001378,Requesting a Human Agent
+Please connect me with a real person.,original_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.501599999552127,Managing Saved Addresses
+Please connect me with a real person.,original_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.501599999552127,Managing Saved Addresses
+Please connect me with a real person.,original_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.501599999552127,Managing Saved Addresses
+Please connect me with a real person.,original_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,240.06579999695532,Creating an Account
+Please connect me with a real person.,original_development,hybrid,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,240.06579999695532,Creating an Account
+Please connect me with a real person.,original_development,hybrid,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,240.06579999695532,Creating an Account
+How quickly does normal shipping arrive?,original_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,242.3454000017955,Standard Delivery
+How quickly does normal shipping arrive?,original_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,242.3454000017955,Standard Delivery
+How quickly does normal shipping arrive?,original_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,242.3454000017955,Standard Delivery
+How quickly does normal shipping arrive?,original_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.41479999345028773,Managing Saved Addresses
+How quickly does normal shipping arrive?,original_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.41479999345028773,Managing Saved Addresses
+How quickly does normal shipping arrive?,original_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.41479999345028773,Managing Saved Addresses
+How quickly does normal shipping arrive?,original_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,242.81199999677483,Shipping Charges
+How quickly does normal shipping arrive?,original_development,hybrid,3,0.3333333333333333,1.0,1.0,0.3333333333333333,0.5,True,242.81199999677483,Shipping Charges
+How quickly does normal shipping arrive?,original_development,hybrid,5,0.2,1.0,1.0,0.3333333333333333,0.5,True,242.81199999677483,Shipping Charges
+How can I leave feedback about my purchase?,original_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,242.32670000492362,Submitting Product Reviews
+How can I leave feedback about my purchase?,original_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,242.32670000492362,Submitting Product Reviews
+How can I leave feedback about my purchase?,original_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,242.32670000492362,Submitting Product Reviews
+How can I leave feedback about my purchase?,original_development,lexical,1,1.0,1.0,1.0,1.0,1.0,True,0.39989999640965834,Submitting Product Reviews
+How can I leave feedback about my purchase?,original_development,lexical,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,0.39989999640965834,Submitting Product Reviews
+How can I leave feedback about my purchase?,original_development,lexical,5,0.2,1.0,1.0,1.0,1.0,True,0.39989999640965834,Submitting Product Reviews
+How can I leave feedback about my purchase?,original_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,242.77680000523105,Submitting Product Reviews
+How can I leave feedback about my purchase?,original_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,242.77680000523105,Submitting Product Reviews
+How can I leave feedback about my purchase?,original_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,242.77680000523105,Submitting Product Reviews
+Where can I download the bill for my purchase?,original_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,239.17120000260184,Downloading Invoices
+Where can I download the bill for my purchase?,original_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,239.17120000260184,Downloading Invoices
+Where can I download the bill for my purchase?,original_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,239.17120000260184,Downloading Invoices
+Where can I download the bill for my purchase?,original_development,lexical,1,1.0,1.0,1.0,1.0,1.0,True,0.36920000275131315,Downloading Invoices
+Where can I download the bill for my purchase?,original_development,lexical,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,0.36920000275131315,Downloading Invoices
+Where can I download the bill for my purchase?,original_development,lexical,5,0.2,1.0,1.0,1.0,1.0,True,0.36920000275131315,Downloading Invoices
+Where can I download the bill for my purchase?,original_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,239.59430000832072,Downloading Invoices
+Where can I download the bill for my purchase?,original_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,239.59430000832072,Downloading Invoices
+Where can I download the bill for my purchase?,original_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,239.59430000832072,Downloading Invoices
+Where is my parcel right now?,original_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,230.0976000042283,Tracking an Order
+Where is my parcel right now?,original_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,230.0976000042283,Tracking an Order
+Where is my parcel right now?,original_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,230.0976000042283,Tracking an Order
+Where is my parcel right now?,original_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.5067000020062551,Cancellation Eligibility
+Where is my parcel right now?,original_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.5067000020062551,Cancellation Eligibility
+Where is my parcel right now?,original_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.5067000020062551,Cancellation Eligibility
+Where is my parcel right now?,original_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,230.7042000029469,Tracking an Order
+Where is my parcel right now?,original_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,230.7042000029469,Tracking an Order
+Where is my parcel right now?,original_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,230.7042000029469,Tracking an Order
+What forms of payment do you accept?,original_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,229.40400000516092,Accepted Payment Methods
+What forms of payment do you accept?,original_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,229.40400000516092,Accepted Payment Methods
+What forms of payment do you accept?,original_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,229.40400000516092,Accepted Payment Methods
+What forms of payment do you accept?,original_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.6987000015215017,Contacting Customer Support
+What forms of payment do you accept?,original_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.6987000015215017,Contacting Customer Support
+What forms of payment do you accept?,original_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.6987000015215017,Contacting Customer Support
+What forms of payment do you accept?,original_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,230.1700000098208,Accepted Payment Methods
+What forms of payment do you accept?,original_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,230.1700000098208,Accepted Payment Methods
+What forms of payment do you accept?,original_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,230.1700000098208,Accepted Payment Methods
+When will my approved refund arrive?,original_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,235.6669000000693,Refund Processing Time
+When will my approved refund arrive?,original_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,235.6669000000693,Refund Processing Time
+When will my approved refund arrive?,original_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,235.6669000000693,Refund Processing Time
+When will my approved refund arrive?,original_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.34419999428791925,Tracking a Refund
+When will my approved refund arrive?,original_development,lexical,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,0.34419999428791925,Tracking a Refund
+When will my approved refund arrive?,original_development,lexical,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,0.34419999428791925,Tracking a Refund
+When will my approved refund arrive?,original_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,236.05969999334775,Tracking a Refund
+When will my approved refund arrive?,original_development,hybrid,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,236.05969999334775,Tracking a Refund
+When will my approved refund arrive?,original_development,hybrid,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,236.05969999334775,Tracking a Refund
+Can I modify the address of an existing order?,original_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,228.08780000195839,Changing an Existing Order Address
+Can I modify the address of an existing order?,original_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,228.08780000195839,Changing an Existing Order Address
+Can I modify the address of an existing order?,original_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,228.08780000195839,Changing an Existing Order Address
+Can I modify the address of an existing order?,original_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.7258999976329505,Updating Account Information
+Can I modify the address of an existing order?,original_development,lexical,3,0.3333333333333333,1.0,1.0,0.3333333333333333,0.5,True,0.7258999976329505,Updating Account Information
+Can I modify the address of an existing order?,original_development,lexical,5,0.2,1.0,1.0,0.3333333333333333,0.5,True,0.7258999976329505,Updating Account Information
+Can I modify the address of an existing order?,original_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,228.89450000366196,Changing an Existing Order Address
+Can I modify the address of an existing order?,original_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,228.89450000366196,Changing an Existing Order Address
+Can I modify the address of an existing order?,original_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,228.89450000366196,Changing an Existing Order Address
+How can I stop receiving promotional emails?,original_development,dense,1,0.0,0.0,0.0,0.0,0.0,False,237.0424999971874,Transactional Notifications
+How can I stop receiving promotional emails?,original_development,dense,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,237.0424999971874,Transactional Notifications
+How can I stop receiving promotional emails?,original_development,dense,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,237.0424999971874,Transactional Notifications
+How can I stop receiving promotional emails?,original_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.3763999993680045,Submitting Product Reviews
+How can I stop receiving promotional emails?,original_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.3763999993680045,Submitting Product Reviews
+How can I stop receiving promotional emails?,original_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.3763999993680045,Submitting Product Reviews
+How can I stop receiving promotional emails?,original_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,237.49099999986356,Transactional Notifications
+How can I stop receiving promotional emails?,original_development,hybrid,3,0.3333333333333333,1.0,1.0,0.3333333333333333,0.5,True,237.49099999986356,Transactional Notifications
+How can I stop receiving promotional emails?,original_development,hybrid,5,0.2,1.0,1.0,0.3333333333333333,0.5,True,237.49099999986356,Transactional Notifications
+The item arrived broken. What should I do?,original_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,234.92550000082701,Damaged or Incorrect Products
+The item arrived broken. What should I do?,original_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,234.92550000082701,Damaged or Incorrect Products
+The item arrived broken. What should I do?,original_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,234.92550000082701,Damaged or Incorrect Products
+The item arrived broken. What should I do?,original_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.6273999970289879,Contacting Customer Support
+The item arrived broken. What should I do?,original_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.6273999970289879,Contacting Customer Support
+The item arrived broken. What should I do?,original_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.6273999970289879,Contacting Customer Support
+The item arrived broken. What should I do?,original_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,235.65010000311304,Contacting Customer Support
+The item arrived broken. What should I do?,original_development,hybrid,3,0.3333333333333333,1.0,1.0,0.3333333333333333,0.5,True,235.65010000311304,Contacting Customer Support
+The item arrived broken. What should I do?,original_development,hybrid,5,0.2,1.0,1.0,0.3333333333333333,0.5,True,235.65010000311304,Contacting Customer Support
+My money was deducted but there is no order.,original_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,257.30270000349265,Money Deducted Without Order Confirmation
+My money was deducted but there is no order.,original_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,257.30270000349265,Money Deducted Without Order Confirmation
+My money was deducted but there is no order.,original_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,257.30270000349265,Money Deducted Without Order Confirmation
+My money was deducted but there is no order.,original_development,lexical,1,1.0,1.0,1.0,1.0,1.0,True,0.7363999975495972,Money Deducted Without Order Confirmation
+My money was deducted but there is no order.,original_development,lexical,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,0.7363999975495972,Money Deducted Without Order Confirmation
+My money was deducted but there is no order.,original_development,lexical,5,0.2,1.0,1.0,1.0,1.0,True,0.7363999975495972,Money Deducted Without Order Confirmation
+My money was deducted but there is no order.,original_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,258.11000000248896,Money Deducted Without Order Confirmation
+My money was deducted but there is no order.,original_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,258.11000000248896,Money Deducted Without Order Confirmation
+My money was deducted but there is no order.,original_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,258.11000000248896,Money Deducted Without Order Confirmation
+Will I be charged for cancelling before dispatch?,original_development,dense,1,0.0,0.0,0.0,0.0,0.0,False,239.4687999985763,Order Cancellation
+Will I be charged for cancelling before dispatch?,original_development,dense,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,239.4687999985763,Order Cancellation
+Will I be charged for cancelling before dispatch?,original_development,dense,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,239.4687999985763,Order Cancellation
+Will I be charged for cancelling before dispatch?,original_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.6898999999975786,Order Cancellation
+Will I be charged for cancelling before dispatch?,original_development,lexical,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,0.6898999999975786,Order Cancellation
+Will I be charged for cancelling before dispatch?,original_development,lexical,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,0.6898999999975786,Order Cancellation
+Will I be charged for cancelling before dispatch?,original_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,240.2421999940998,Order Cancellation
+Will I be charged for cancelling before dispatch?,original_development,hybrid,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,240.2421999940998,Order Cancellation
+Will I be charged for cancelling before dispatch?,original_development,hybrid,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,240.2421999940998,Order Cancellation
+I think somebody has hacked my account.,original_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,241.3955999945756,Account Security
+I think somebody has hacked my account.,original_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,241.3955999945756,Account Security
+I think somebody has hacked my account.,original_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,241.3955999945756,Account Security
+I think somebody has hacked my account.,original_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.41429999691899866,Missing Invoices
+I think somebody has hacked my account.,original_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.41429999691899866,Missing Invoices
+I think somebody has hacked my account.,original_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.41429999691899866,Missing Invoices
+I think somebody has hacked my account.,original_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,241.85949999082368,Password Recovery
+I think somebody has hacked my account.,original_development,hybrid,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,241.85949999082368,Password Recovery
+I think somebody has hacked my account.,original_development,hybrid,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,241.85949999082368,Password Recovery
+My old phone number is gone and I cannot reset my password.,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,250.73340000380995,Password Recovery
+My old phone number is gone and I cannot reset my password.,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,250.73340000380995,Password Recovery
+My old phone number is gone and I cannot reset my password.,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,250.73340000380995,Password Recovery
+My old phone number is gone and I cannot reset my password.,challenge_development,lexical,1,1.0,1.0,1.0,1.0,1.0,True,0.938299999688752,Password Recovery
+My old phone number is gone and I cannot reset my password.,challenge_development,lexical,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,0.938299999688752,Password Recovery
+My old phone number is gone and I cannot reset my password.,challenge_development,lexical,5,0.2,1.0,1.0,1.0,1.0,True,0.938299999688752,Password Recovery
+My old phone number is gone and I cannot reset my password.,challenge_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,251.76890000875574,Password Recovery
+My old phone number is gone and I cannot reset my password.,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,251.76890000875574,Password Recovery
+My old phone number is gone and I cannot reset my password.,challenge_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,251.76890000875574,Password Recovery
+Someone else seems to have logged into my profile.,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,232.69060000166064,Account Security
+Someone else seems to have logged into my profile.,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,232.69060000166064,Account Security
+Someone else seems to have logged into my profile.,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,232.69060000166064,Account Security
+Someone else seems to have logged into my profile.,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.5792000010842457,Refund for Cancelled Orders
+Someone else seems to have logged into my profile.,challenge_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.5792000010842457,Refund for Cancelled Orders
+Someone else seems to have logged into my profile.,challenge_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.5792000010842457,Refund for Cancelled Orders
+Someone else seems to have logged into my profile.,challenge_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,233.3641000004718,Tracking an Order
+Someone else seems to have logged into my profile.,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,233.3641000004718,Tracking an Order
+Someone else seems to have logged into my profile.,challenge_development,hybrid,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,233.3641000004718,Tracking an Order
+I want my personal profile permanently removed.,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,243.72589999984484,Account Deletion
+I want my personal profile permanently removed.,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,243.72589999984484,Account Deletion
+I want my personal profile permanently removed.,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,243.72589999984484,Account Deletion
+I want my personal profile permanently removed.,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.9142999988398515,Submitting Product Reviews
+I want my personal profile permanently removed.,challenge_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.9142999988398515,Submitting Product Reviews
+I want my personal profile permanently removed.,challenge_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.9142999988398515,Submitting Product Reviews
+I want my personal profile permanently removed.,challenge_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,244.7494000007282,Account Deletion
+I want my personal profile permanently removed.,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,244.7494000007282,Account Deletion
+I want my personal profile permanently removed.,challenge_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,244.7494000007282,Account Deletion
+Why does the signup verification keep failing?,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,242.32430000120075,Registration Problems
+Why does the signup verification keep failing?,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,242.32430000120075,Registration Problems
+Why does the signup verification keep failing?,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,242.32430000120075,Registration Problems
+Why does the signup verification keep failing?,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.6959999955142848,Cancellation Fees
+Why does the signup verification keep failing?,challenge_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.6959999955142848,Cancellation Fees
+Why does the signup verification keep failing?,challenge_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.6959999955142848,Cancellation Fees
+Why does the signup verification keep failing?,challenge_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,243.21889999555424,Password Recovery
+Why does the signup verification keep failing?,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,0.3333333333333333,0.5,True,243.21889999555424,Password Recovery
+Why does the signup verification keep failing?,challenge_development,hybrid,5,0.2,1.0,1.0,0.3333333333333333,0.5,True,243.21889999555424,Password Recovery
+My parcel has already left the warehouse. Can I cancel it?,challenge_development,dense,1,0.0,0.0,0.0,0.0,0.0,False,242.0602999991388,Order Cancellation
+My parcel has already left the warehouse. Can I cancel it?,challenge_development,dense,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,242.0602999991388,Order Cancellation
+My parcel has already left the warehouse. Can I cancel it?,challenge_development,dense,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,242.0602999991388,Order Cancellation
+My parcel has already left the warehouse. Can I cancel it?,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.6945999994059093,Cancellation Eligibility
+My parcel has already left the warehouse. Can I cancel it?,challenge_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.6945999994059093,Cancellation Eligibility
+My parcel has already left the warehouse. Can I cancel it?,challenge_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.6945999994059093,Cancellation Eligibility
+My parcel has already left the warehouse. Can I cancel it?,challenge_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,242.92289999721106,Cancellation Eligibility
+My parcel has already left the warehouse. Can I cancel it?,challenge_development,hybrid,3,0.0,0.0,0.0,0.0,0.0,False,242.92289999721106,Cancellation Eligibility
+My parcel has already left the warehouse. Can I cancel it?,challenge_development,hybrid,5,0.2,1.0,1.0,0.2,0.38685280723454163,True,242.92289999721106,Cancellation Eligibility
+Do I lose any money if I cancel an unshipped purchase?,challenge_development,dense,1,0.0,0.0,0.0,0.0,0.0,False,243.97659999522148,Refund for Cancelled Orders
+Do I lose any money if I cancel an unshipped purchase?,challenge_development,dense,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,243.97659999522148,Refund for Cancelled Orders
+Do I lose any money if I cancel an unshipped purchase?,challenge_development,dense,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,243.97659999522148,Refund for Cancelled Orders
+Do I lose any money if I cancel an unshipped purchase?,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.7631999978912063,Money Deducted Without Order Confirmation
+Do I lose any money if I cancel an unshipped purchase?,challenge_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.7631999978912063,Money Deducted Without Order Confirmation
+Do I lose any money if I cancel an unshipped purchase?,challenge_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.7631999978912063,Money Deducted Without Order Confirmation
+Do I lose any money if I cancel an unshipped purchase?,challenge_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,244.84069999743951,Money Deducted Without Order Confirmation
+Do I lose any money if I cancel an unshipped purchase?,challenge_development,hybrid,3,0.0,0.0,0.0,0.0,0.0,False,244.84069999743951,Money Deducted Without Order Confirmation
+Do I lose any money if I cancel an unshipped purchase?,challenge_development,hybrid,5,0.2,1.0,1.0,0.2,0.38685280723454163,True,244.84069999743951,Money Deducted Without Order Confirmation
+Is there anyone available to help me at 11 PM?,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,249.03210000047693,Support Availability
+Is there anyone available to help me at 11 PM?,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,249.03210000047693,Support Availability
+Is there anyone available to help me at 11 PM?,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,249.03210000047693,Support Availability
+Is there anyone available to help me at 11 PM?,challenge_development,lexical,1,1.0,1.0,1.0,1.0,1.0,True,0.7358000002568588,Support Availability
+Is there anyone available to help me at 11 PM?,challenge_development,lexical,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,0.7358000002568588,Support Availability
+Is there anyone available to help me at 11 PM?,challenge_development,lexical,5,0.2,1.0,1.0,1.0,1.0,True,0.7358000002568588,Support Availability
+Is there anyone available to help me at 11 PM?,challenge_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,249.8600999970222,Support Availability
+Is there anyone available to help me at 11 PM?,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,249.8600999970222,Support Availability
+Is there anyone available to help me at 11 PM?,challenge_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,249.8600999970222,Support Availability
+Stop the automated replies and let me talk to a person.,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,251.33229999482865,Requesting a Human Agent
+Stop the automated replies and let me talk to a person.,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,251.33229999482865,Requesting a Human Agent
+Stop the automated replies and let me talk to a person.,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,251.33229999482865,Requesting a Human Agent
+Stop the automated replies and let me talk to a person.,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.7922000004327856,Transactional Notifications
+Stop the automated replies and let me talk to a person.,challenge_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.7922000004327856,Transactional Notifications
+Stop the automated replies and let me talk to a person.,challenge_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.7922000004327856,Transactional Notifications
+Stop the automated replies and let me talk to a person.,challenge_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,252.21139999484876,Requesting a Human Agent
+Stop the automated replies and let me talk to a person.,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,252.21139999484876,Requesting a Human Agent
+Stop the automated replies and let me talk to a person.,challenge_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,252.21139999484876,Requesting a Human Agent
+What is the fastest way to get my purchase delivered?,challenge_development,dense,1,0.0,0.0,0.0,0.0,0.0,False,260.282900002494,Standard Delivery
+What is the fastest way to get my purchase delivered?,challenge_development,dense,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,260.282900002494,Standard Delivery
+What is the fastest way to get my purchase delivered?,challenge_development,dense,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,260.282900002494,Standard Delivery
+What is the fastest way to get my purchase delivered?,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,1.317499998549465,Tracking an Order
+What is the fastest way to get my purchase delivered?,challenge_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,1.317499998549465,Tracking an Order
+What is the fastest way to get my purchase delivered?,challenge_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,1.317499998549465,Tracking an Order
+What is the fastest way to get my purchase delivered?,challenge_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,261.7666000005556,Tracking an Order
+What is the fastest way to get my purchase delivered?,challenge_development,hybrid,3,0.0,0.0,0.0,0.0,0.0,False,261.7666000005556,Tracking an Order
+What is the fastest way to get my purchase delivered?,challenge_development,hybrid,5,0.2,1.0,1.0,0.25,0.43067655807339306,True,261.7666000005556,Tracking an Order
+How much shipping will I pay on an eligible 700 rupee order?,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,234.92589999659685,Shipping Charges
+How much shipping will I pay on an eligible 700 rupee order?,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,234.92589999659685,Shipping Charges
+How much shipping will I pay on an eligible 700 rupee order?,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,234.92589999659685,Shipping Charges
+How much shipping will I pay on an eligible 700 rupee order?,challenge_development,lexical,1,1.0,1.0,1.0,1.0,1.0,True,0.6283000038820319,Shipping Charges
+How much shipping will I pay on an eligible 700 rupee order?,challenge_development,lexical,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,0.6283000038820319,Shipping Charges
+How much shipping will I pay on an eligible 700 rupee order?,challenge_development,lexical,5,0.2,1.0,1.0,1.0,1.0,True,0.6283000038820319,Shipping Charges
+How much shipping will I pay on an eligible 700 rupee order?,challenge_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,235.65050000615884,Shipping Charges
+How much shipping will I pay on an eligible 700 rupee order?,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,235.65050000615884,Shipping Charges
+How much shipping will I pay on an eligible 700 rupee order?,challenge_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,235.65050000615884,Shipping Charges
+The expected arrival date has passed and nothing came.,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,242.29080000077374,Delayed Delivery
+The expected arrival date has passed and nothing came.,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,242.29080000077374,Delayed Delivery
+The expected arrival date has passed and nothing came.,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,242.29080000077374,Delayed Delivery
+The expected arrival date has passed and nothing came.,challenge_development,lexical,1,1.0,1.0,1.0,1.0,1.0,True,1.2892999948235229,Delayed Delivery
+The expected arrival date has passed and nothing came.,challenge_development,lexical,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,1.2892999948235229,Delayed Delivery
+The expected arrival date has passed and nothing came.,challenge_development,lexical,5,0.2,1.0,1.0,1.0,1.0,True,1.2892999948235229,Delayed Delivery
+The expected arrival date has passed and nothing came.,challenge_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,243.69129999831785,Delayed Delivery
+The expected arrival date has passed and nothing came.,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,243.69129999831785,Delayed Delivery
+The expected arrival date has passed and nothing came.,challenge_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,243.69129999831785,Delayed Delivery
+I was not at home when the courier arrived.,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,248.98279999615625,Failed Delivery Attempts
+I was not at home when the courier arrived.,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,248.98279999615625,Failed Delivery Attempts
+I was not at home when the courier arrived.,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,248.98279999615625,Failed Delivery Attempts
+I was not at home when the courier arrived.,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.7316999981412664,Changing an Existing Order Address
+I was not at home when the courier arrived.,challenge_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.7316999981412664,Changing an Existing Order Address
+I was not at home when the courier arrived.,challenge_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.7316999981412664,Changing an Existing Order Address
+I was not at home when the courier arrived.,challenge_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,249.9612999963574,Standard Delivery
+I was not at home when the courier arrived.,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,249.9612999963574,Standard Delivery
+I was not at home when the courier arrived.,challenge_development,hybrid,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,249.9612999963574,Standard Delivery
+I want to correct a review I posted earlier.,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,238.57749999297084,Editing Reviews
+I want to correct a review I posted earlier.,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,238.57749999297084,Editing Reviews
+I want to correct a review I posted earlier.,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,238.57749999297084,Editing Reviews
+I want to correct a review I posted earlier.,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.6929000010131858,Failed Payments
+I want to correct a review I posted earlier.,challenge_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.6929000010131858,Failed Payments
+I want to correct a review I posted earlier.,challenge_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.6929000010131858,Failed Payments
+I want to correct a review I posted earlier.,challenge_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,239.37809999188175,Money Deducted Without Order Confirmation
+I want to correct a review I posted earlier.,challenge_development,hybrid,3,0.0,0.0,0.0,0.0,0.0,False,239.37809999188175,Money Deducted Without Order Confirmation
+I want to correct a review I posted earlier.,challenge_development,hybrid,5,0.2,1.0,1.0,0.25,0.43067655807339306,True,239.37809999188175,Money Deducted Without Order Confirmation
+How do I report a bad experience with your service?,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,240.13530000229366,Submitting Complaints
+How do I report a bad experience with your service?,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,240.13530000229366,Submitting Complaints
+How do I report a bad experience with your service?,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,240.13530000229366,Submitting Complaints
+How do I report a bad experience with your service?,challenge_development,lexical,1,1.0,1.0,1.0,1.0,1.0,True,1.0514000023249537,Submitting Complaints
+How do I report a bad experience with your service?,challenge_development,lexical,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,1.0514000023249537,Submitting Complaints
+How do I report a bad experience with your service?,challenge_development,lexical,5,0.2,1.0,1.0,1.0,1.0,True,1.0514000023249537,Submitting Complaints
+How do I report a bad experience with your service?,challenge_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,241.30910000531003,Submitting Complaints
+How do I report a bad experience with your service?,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,241.30910000531003,Submitting Complaints
+How do I report a bad experience with your service?,challenge_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,241.30910000531003,Submitting Complaints
+The amount shown on my bill is incorrect.,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,239.3355000021984,Incorrect Invoice Information
+The amount shown on my bill is incorrect.,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,239.3355000021984,Incorrect Invoice Information
+The amount shown on my bill is incorrect.,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,239.3355000021984,Incorrect Invoice Information
+The amount shown on my bill is incorrect.,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.8568000048398972,Damaged or Incorrect Products
+The amount shown on my bill is incorrect.,challenge_development,lexical,3,0.3333333333333333,1.0,1.0,0.3333333333333333,0.5,True,0.8568000048398972,Damaged or Incorrect Products
+The amount shown on my bill is incorrect.,challenge_development,lexical,5,0.2,1.0,1.0,0.3333333333333333,0.5,True,0.8568000048398972,Damaged or Incorrect Products
+The amount shown on my bill is incorrect.,challenge_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,240.28970001381822,Incorrect Invoice Information
+The amount shown on my bill is incorrect.,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,240.28970001381822,Incorrect Invoice Information
+The amount shown on my bill is incorrect.,challenge_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,240.28970001381822,Incorrect Invoice Information
+There is no downloadable receipt in my order history.,challenge_development,dense,1,0.0,0.0,0.0,0.0,0.0,False,235.83179999695858,Downloading Invoices
+There is no downloadable receipt in my order history.,challenge_development,dense,3,0.0,0.0,0.0,0.0,0.0,False,235.83179999695858,Downloading Invoices
+There is no downloadable receipt in my order history.,challenge_development,dense,5,0.0,0.0,0.0,0.0,0.0,False,235.83179999695858,Downloading Invoices
+There is no downloadable receipt in my order history.,challenge_development,lexical,1,1.0,1.0,1.0,1.0,1.0,True,1.4322999995783903,Missing Invoices
+There is no downloadable receipt in my order history.,challenge_development,lexical,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,1.4322999995783903,Missing Invoices
+There is no downloadable receipt in my order history.,challenge_development,lexical,5,0.2,1.0,1.0,1.0,1.0,True,1.4322999995783903,Missing Invoices
+There is no downloadable receipt in my order history.,challenge_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,237.44139999325853,Missing Order Confirmation
+There is no downloadable receipt in my order history.,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,237.44139999325853,Missing Order Confirmation
+There is no downloadable receipt in my order history.,challenge_development,hybrid,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,237.44139999325853,Missing Order Confirmation
+Can I add another item to a confirmed purchase?,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,233.32440000376664,Changing an Order
+Can I add another item to a confirmed purchase?,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,233.32440000376664,Changing an Order
+Can I add another item to a confirmed purchase?,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,233.32440000376664,Changing an Order
+Can I add another item to a confirmed purchase?,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.6110000031185336,Placing an Order
+Can I add another item to a confirmed purchase?,challenge_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.6110000031185336,Placing an Order
+Can I add another item to a confirmed purchase?,challenge_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.6110000031185336,Placing an Order
+Can I add another item to a confirmed purchase?,challenge_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,234.00880000554025,Placing an Order
+Can I add another item to a confirmed purchase?,challenge_development,hybrid,3,0.0,0.0,0.0,0.0,0.0,False,234.00880000554025,Placing an Order
+Can I add another item to a confirmed purchase?,challenge_development,hybrid,5,0.2,1.0,1.0,0.25,0.43067655807339306,True,234.00880000554025,Placing an Order
+How do I find the courier status of my package?,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,236.5734999984852,Tracking an Order
+How do I find the courier status of my package?,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,236.5734999984852,Tracking an Order
+How do I find the courier status of my package?,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,236.5734999984852,Tracking an Order
+How do I find the courier status of my package?,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.378400000045076,Missing Order Confirmation
+How do I find the courier status of my package?,challenge_development,lexical,3,0.3333333333333333,1.0,1.0,0.3333333333333333,0.5,True,0.378400000045076,Missing Order Confirmation
+How do I find the courier status of my package?,challenge_development,lexical,5,0.2,1.0,1.0,0.3333333333333333,0.5,True,0.378400000045076,Missing Order Confirmation
+How do I find the courier status of my package?,challenge_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,237.00020000251243,Tracking an Order
+How do I find the courier status of my package?,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,237.00020000251243,Tracking an Order
+How do I find the courier status of my package?,challenge_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,237.00020000251243,Tracking an Order
+Can I pay when the courier brings the product?,challenge_development,dense,1,0.0,0.0,0.0,0.0,0.0,False,232.7798000042094,Shipping Charges
+Can I pay when the courier brings the product?,challenge_development,dense,3,0.0,0.0,0.0,0.0,0.0,False,232.7798000042094,Shipping Charges
+Can I pay when the courier brings the product?,challenge_development,dense,5,0.0,0.0,0.0,0.0,0.0,False,232.7798000042094,Shipping Charges
+Can I pay when the courier brings the product?,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.6800999981351197,Standard Delivery
+Can I pay when the courier brings the product?,challenge_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,0.6800999981351197,Standard Delivery
+Can I pay when the courier brings the product?,challenge_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,0.6800999981351197,Standard Delivery
+Can I pay when the courier brings the product?,challenge_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,233.55970000557136,Placing an Order
+Can I pay when the courier brings the product?,challenge_development,hybrid,3,0.0,0.0,0.0,0.0,0.0,False,233.55970000557136,Placing an Order
+Can I pay when the courier brings the product?,challenge_development,hybrid,5,0.0,0.0,0.0,0.0,0.0,False,233.55970000557136,Placing an Order
+The same transaction appears twice on my bank statement.,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,241.27329999464564,Duplicate or Unauthorized Charges
+The same transaction appears twice on my bank statement.,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,241.27329999464564,Duplicate or Unauthorized Charges
+The same transaction appears twice on my bank statement.,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,241.27329999464564,Duplicate or Unauthorized Charges
+The same transaction appears twice on my bank statement.,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,1.0516000038478523,Missing Order Confirmation
+The same transaction appears twice on my bank statement.,challenge_development,lexical,3,0.0,0.0,0.0,0.0,0.0,False,1.0516000038478523,Missing Order Confirmation
+The same transaction appears twice on my bank statement.,challenge_development,lexical,5,0.0,0.0,0.0,0.0,0.0,False,1.0516000038478523,Missing Order Confirmation
+The same transaction appears twice on my bank statement.,challenge_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,242.4721999996109,Missing Order Confirmation
+The same transaction appears twice on my bank statement.,challenge_development,hybrid,3,0.0,0.0,0.0,0.0,0.0,False,242.4721999996109,Missing Order Confirmation
+The same transaction appears twice on my bank statement.,challenge_development,hybrid,5,0.2,1.0,1.0,0.25,0.43067655807339306,True,242.4721999996109,Missing Order Confirmation
+Should I tell the support agent my UPI PIN?,challenge_development,dense,1,0.0,0.0,0.0,0.0,0.0,False,234.10639999929117,Requesting a Human Agent
+Should I tell the support agent my UPI PIN?,challenge_development,dense,3,0.0,0.0,0.0,0.0,0.0,False,234.10639999929117,Requesting a Human Agent
+Should I tell the support agent my UPI PIN?,challenge_development,dense,5,0.2,1.0,1.0,0.25,0.43067655807339306,True,234.10639999929117,Requesting a Human Agent
+Should I tell the support agent my UPI PIN?,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.5871000030310825,Requesting a Human Agent
+Should I tell the support agent my UPI PIN?,challenge_development,lexical,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,0.5871000030310825,Requesting a Human Agent
+Should I tell the support agent my UPI PIN?,challenge_development,lexical,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,0.5871000030310825,Requesting a Human Agent
+Should I tell the support agent my UPI PIN?,challenge_development,hybrid,1,0.0,0.0,0.0,0.0,0.0,False,234.77440000715433,Requesting a Human Agent
+Should I tell the support agent my UPI PIN?,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575,True,234.77440000715433,Requesting a Human Agent
+Should I tell the support agent my UPI PIN?,challenge_development,hybrid,5,0.2,1.0,1.0,0.5,0.6309297535714575,True,234.77440000715433,Requesting a Human Agent
+Can I send back an unopened customized item?,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,233.46589999709977,Non-Returnable Products
+Can I send back an unopened customized item?,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,233.46589999709977,Non-Returnable Products
+Can I send back an unopened customized item?,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,233.46589999709977,Non-Returnable Products
+Can I send back an unopened customized item?,challenge_development,lexical,1,1.0,1.0,1.0,1.0,1.0,True,0.31179999496089295,Non-Returnable Products
+Can I send back an unopened customized item?,challenge_development,lexical,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,0.31179999496089295,Non-Returnable Products
+Can I send back an unopened customized item?,challenge_development,lexical,5,0.2,1.0,1.0,1.0,1.0,True,0.31179999496089295,Non-Returnable Products
+Can I send back an unopened customized item?,challenge_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,233.82489998766687,Non-Returnable Products
+Can I send back an unopened customized item?,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,233.82489998766687,Non-Returnable Products
+Can I send back an unopened customized item?,challenge_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,233.82489998766687,Non-Returnable Products
+The delivered product is cracked and unusable.,challenge_development,dense,1,1.0,1.0,1.0,1.0,1.0,True,238.9575999986846,Damaged or Incorrect Products
+The delivered product is cracked and unusable.,challenge_development,dense,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,238.9575999986846,Damaged or Incorrect Products
+The delivered product is cracked and unusable.,challenge_development,dense,5,0.2,1.0,1.0,1.0,1.0,True,238.9575999986846,Damaged or Incorrect Products
+The delivered product is cracked and unusable.,challenge_development,lexical,1,0.0,0.0,0.0,0.0,0.0,False,0.7522999949287623,Tracking an Order
+The delivered product is cracked and unusable.,challenge_development,lexical,3,0.3333333333333333,1.0,1.0,0.3333333333333333,0.5,True,0.7522999949287623,Tracking an Order
+The delivered product is cracked and unusable.,challenge_development,lexical,5,0.2,1.0,1.0,0.3333333333333333,0.5,True,0.7522999949287623,Tracking an Order
+The delivered product is cracked and unusable.,challenge_development,hybrid,1,1.0,1.0,1.0,1.0,1.0,True,239.80869999650167,Damaged or Incorrect Products
+The delivered product is cracked and unusable.,challenge_development,hybrid,3,0.3333333333333333,1.0,1.0,1.0,1.0,True,239.80869999650167,Damaged or Incorrect Products
+The delivered product is cracked and unusable.,challenge_development,hybrid,5,0.2,1.0,1.0,1.0,1.0,True,239.80869999650167,Damaged or Incorrect Products
+My approved refund has not been processed after eight business days.,challenge_development,dense,1,1.0,0.5,1.0,1.0,1.0,False,243.8901999994414,Refund Processing Time
+My approved refund has not been processed after eight business days.,challenge_development,dense,3,0.6666666666666666,1.0,1.0,1.0,0.9197207891481876,True,243.8901999994414,Refund Processing Time
+My approved refund has not been processed after eight business days.,challenge_development,dense,5,0.4,1.0,1.0,1.0,0.9197207891481876,True,243.8901999994414,Refund Processing Time
+My approved refund has not been processed after eight business days.,challenge_development,lexical,1,1.0,0.5,1.0,1.0,1.0,False,0.8766999962972477,Tracking a Refund
+My approved refund has not been processed after eight business days.,challenge_development,lexical,3,0.6666666666666666,1.0,1.0,1.0,0.9197207891481876,True,0.8766999962972477,Tracking a Refund
+My approved refund has not been processed after eight business days.,challenge_development,lexical,5,0.4,1.0,1.0,1.0,0.9197207891481876,True,0.8766999962972477,Tracking a Refund
+My approved refund has not been processed after eight business days.,challenge_development,hybrid,1,1.0,0.5,1.0,1.0,1.0,False,244.85509999794886,Tracking a Refund
+My approved refund has not been processed after eight business days.,challenge_development,hybrid,3,0.6666666666666666,1.0,1.0,1.0,1.0,True,244.85509999794886,Tracking a Refund
+My approved refund has not been processed after eight business days.,challenge_development,hybrid,5,0.4,1.0,1.0,1.0,1.0,True,244.85509999794886,Tracking a Refund
+I updated my saved address but my current order still shows the old one.,challenge_development,dense,1,1.0,0.5,1.0,1.0,1.0,False,226.62639999907697,Managing Saved Addresses
+I updated my saved address but my current order still shows the old one.,challenge_development,dense,3,0.6666666666666666,1.0,1.0,1.0,0.9197207891481876,True,226.62639999907697,Managing Saved Addresses
+I updated my saved address but my current order still shows the old one.,challenge_development,dense,5,0.4,1.0,1.0,1.0,0.9197207891481876,True,226.62639999907697,Managing Saved Addresses
+I updated my saved address but my current order still shows the old one.,challenge_development,lexical,1,1.0,0.5,1.0,1.0,1.0,False,0.9002000006148592,Managing Saved Addresses
+I updated my saved address but my current order still shows the old one.,challenge_development,lexical,3,0.3333333333333333,0.5,1.0,1.0,0.6131471927654584,False,0.9002000006148592,Managing Saved Addresses
+I updated my saved address but my current order still shows the old one.,challenge_development,lexical,5,0.2,0.5,1.0,1.0,0.6131471927654584,False,0.9002000006148592,Managing Saved Addresses
+I updated my saved address but my current order still shows the old one.,challenge_development,hybrid,1,1.0,0.5,1.0,1.0,1.0,False,227.62470000452595,Managing Saved Addresses
+I updated my saved address but my current order still shows the old one.,challenge_development,hybrid,3,0.6666666666666666,1.0,1.0,1.0,1.0,True,227.62470000452595,Managing Saved Addresses
+I updated my saved address but my current order still shows the old one.,challenge_development,hybrid,5,0.4,1.0,1.0,1.0,1.0,True,227.62470000452595,Managing Saved Addresses
+Will unsubscribing stop my order confirmation emails too?,challenge_development,dense,1,1.0,0.5,1.0,1.0,1.0,False,240.49250000098255,Transactional Notifications
+Will unsubscribing stop my order confirmation emails too?,challenge_development,dense,3,0.6666666666666666,1.0,1.0,1.0,1.0,True,240.49250000098255,Transactional Notifications
+Will unsubscribing stop my order confirmation emails too?,challenge_development,dense,5,0.4,1.0,1.0,1.0,1.0,True,240.49250000098255,Transactional Notifications
+Will unsubscribing stop my order confirmation emails too?,challenge_development,lexical,1,1.0,0.5,1.0,1.0,1.0,False,0.7064000019454397,Transactional Notifications
+Will unsubscribing stop my order confirmation emails too?,challenge_development,lexical,3,0.3333333333333333,0.5,1.0,1.0,0.6131471927654584,False,0.7064000019454397,Transactional Notifications
+Will unsubscribing stop my order confirmation emails too?,challenge_development,lexical,5,0.2,0.5,1.0,1.0,0.6131471927654584,False,0.7064000019454397,Transactional Notifications
+Will unsubscribing stop my order confirmation emails too?,challenge_development,hybrid,1,1.0,0.5,1.0,1.0,1.0,False,241.3169999999809,Transactional Notifications
+Will unsubscribing stop my order confirmation emails too?,challenge_development,hybrid,3,0.6666666666666666,1.0,1.0,1.0,0.9197207891481876,True,241.3169999999809,Transactional Notifications
+Will unsubscribing stop my order confirmation emails too?,challenge_development,hybrid,5,0.4,1.0,1.0,1.0,0.9197207891481876,True,241.3169999999809,Transactional Notifications
+"I paid online but have no confirmed order, and the payment is still pending.",challenge_development,dense,1,1.0,0.5,1.0,1.0,1.0,False,252.19900000229245,Missing Order Confirmation
+"I paid online but have no confirmed order, and the payment is still pending.",challenge_development,dense,3,0.6666666666666666,1.0,1.0,1.0,1.0,True,252.19900000229245,Missing Order Confirmation
+"I paid online but have no confirmed order, and the payment is still pending.",challenge_development,dense,5,0.4,1.0,1.0,1.0,1.0,True,252.19900000229245,Missing Order Confirmation
+"I paid online but have no confirmed order, and the payment is still pending.",challenge_development,lexical,1,1.0,0.5,1.0,1.0,1.0,False,1.2284999975236133,Money Deducted Without Order Confirmation
+"I paid online but have no confirmed order, and the payment is still pending.",challenge_development,lexical,3,0.6666666666666666,1.0,1.0,1.0,1.0,True,1.2284999975236133,Money Deducted Without Order Confirmation
+"I paid online but have no confirmed order, and the payment is still pending.",challenge_development,lexical,5,0.4,1.0,1.0,1.0,1.0,True,1.2284999975236133,Money Deducted Without Order Confirmation
+"I paid online but have no confirmed order, and the payment is still pending.",challenge_development,hybrid,1,1.0,0.5,1.0,1.0,1.0,False,253.54610000067623,Money Deducted Without Order Confirmation
+"I paid online but have no confirmed order, and the payment is still pending.",challenge_development,hybrid,3,0.6666666666666666,1.0,1.0,1.0,1.0,True,253.54610000067623,Money Deducted Without Order Confirmation
+"I paid online but have no confirmed order, and the payment is still pending.",challenge_development,hybrid,5,0.4,1.0,1.0,1.0,1.0,True,253.54610000067623,Money Deducted Without Order Confirmation
+Can I cancel before dispatch and how long will the refund take?,challenge_development,dense,1,1.0,0.5,1.0,1.0,1.0,False,242.54890000156593,Refund for Cancelled Orders
+Can I cancel before dispatch and how long will the refund take?,challenge_development,dense,3,0.3333333333333333,0.5,1.0,1.0,0.6131471927654584,False,242.54890000156593,Refund for Cancelled Orders
+Can I cancel before dispatch and how long will the refund take?,challenge_development,dense,5,0.4,1.0,1.0,1.0,0.8772153153380493,True,242.54890000156593,Refund for Cancelled Orders
+Can I cancel before dispatch and how long will the refund take?,challenge_development,lexical,1,1.0,0.5,1.0,1.0,1.0,False,0.8181000011973083,Cancellation Eligibility
+Can I cancel before dispatch and how long will the refund take?,challenge_development,lexical,3,0.3333333333333333,0.5,1.0,1.0,0.6131471927654584,False,0.8181000011973083,Cancellation Eligibility
+Can I cancel before dispatch and how long will the refund take?,challenge_development,lexical,5,0.2,0.5,1.0,1.0,0.6131471927654584,False,0.8181000011973083,Cancellation Eligibility
+Can I cancel before dispatch and how long will the refund take?,challenge_development,hybrid,1,1.0,0.5,1.0,1.0,1.0,False,243.48029999964638,Cancellation Eligibility
+Can I cancel before dispatch and how long will the refund take?,challenge_development,hybrid,3,0.3333333333333333,0.5,1.0,1.0,0.6131471927654584,False,243.48029999964638,Cancellation Eligibility
+Can I cancel before dispatch and how long will the refund take?,challenge_development,hybrid,5,0.2,0.5,1.0,1.0,0.6131471927654584,False,243.48029999964638,Cancellation Eligibility
+The product is dangerous and I want a human agent.,challenge_development,dense,1,1.0,0.5,1.0,1.0,1.0,False,242.70029999752296,Requesting a Human Agent
+The product is dangerous and I want a human agent.,challenge_development,dense,3,0.6666666666666666,1.0,1.0,1.0,1.0,True,242.70029999752296,Requesting a Human Agent
+The product is dangerous and I want a human agent.,challenge_development,dense,5,0.4,1.0,1.0,1.0,1.0,True,242.70029999752296,Requesting a Human Agent
+The product is dangerous and I want a human agent.,challenge_development,lexical,1,1.0,0.5,1.0,1.0,1.0,False,0.8451000030618161,Requesting a Human Agent
+The product is dangerous and I want a human agent.,challenge_development,lexical,3,0.3333333333333333,0.5,1.0,1.0,0.6131471927654584,False,0.8451000030618161,Requesting a Human Agent
+The product is dangerous and I want a human agent.,challenge_development,lexical,5,0.4,1.0,1.0,1.0,0.8772153153380493,True,0.8451000030618161,Requesting a Human Agent
+The product is dangerous and I want a human agent.,challenge_development,hybrid,1,1.0,0.5,1.0,1.0,1.0,False,243.63610000000335,Requesting a Human Agent
+The product is dangerous and I want a human agent.,challenge_development,hybrid,3,0.6666666666666666,1.0,1.0,1.0,1.0,True,243.63610000000335,Requesting a Human Agent
+The product is dangerous and I want a human agent.,challenge_development,hybrid,5,0.4,1.0,1.0,1.0,1.0,True,243.63610000000335,Requesting a Human Agent
+I need faster delivery and want to know the shipping charges.,challenge_development,dense,1,1.0,0.5,1.0,1.0,1.0,False,244.99060000380268,Shipping Charges
+I need faster delivery and want to know the shipping charges.,challenge_development,dense,3,0.6666666666666666,1.0,1.0,1.0,1.0,True,244.99060000380268,Shipping Charges
+I need faster delivery and want to know the shipping charges.,challenge_development,dense,5,0.4,1.0,1.0,1.0,1.0,True,244.99060000380268,Shipping Charges
+I need faster delivery and want to know the shipping charges.,challenge_development,lexical,1,1.0,0.5,1.0,1.0,1.0,False,1.1745000010705553,Shipping Charges
+I need faster delivery and want to know the shipping charges.,challenge_development,lexical,3,0.6666666666666666,1.0,1.0,1.0,1.0,True,1.1745000010705553,Shipping Charges
+I need faster delivery and want to know the shipping charges.,challenge_development,lexical,5,0.4,1.0,1.0,1.0,1.0,True,1.1745000010705553,Shipping Charges
+I need faster delivery and want to know the shipping charges.,challenge_development,hybrid,1,1.0,0.5,1.0,1.0,1.0,False,246.25810000725323,Shipping Charges
+I need faster delivery and want to know the shipping charges.,challenge_development,hybrid,3,0.6666666666666666,1.0,1.0,1.0,1.0,True,246.25810000725323,Shipping Charges
+I need faster delivery and want to know the shipping charges.,challenge_development,hybrid,5,0.4,1.0,1.0,1.0,1.0,True,246.25810000725323,Shipping Charges

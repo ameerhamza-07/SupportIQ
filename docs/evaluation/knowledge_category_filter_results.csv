@@ -1,0 +1,46 @@
+query,predicted_intent,predicted_category,eligible_relevant_fraction,all_evidence_eligible,precision,recall,hit,reciprocal_rank,ndcg
+I forgot my login password.,recover_password,ACCOUNT,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+Can I stop an order before it is shipped?,cancel_order,ORDER,0.0,False,0.0,0.0,0.0,0.0,0.0
+Please connect me with a real person.,contact_human_agent,CONTACT,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+How quickly does normal shipping arrive?,delivery_period,DELIVERY,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+How can I leave feedback about my purchase?,review,FEEDBACK,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+Where can I download the bill for my purchase?,get_invoice,INVOICE,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+Where is my parcel right now?,delivery_period,DELIVERY,0.0,False,0.0,0.0,0.0,0.0,0.0
+What forms of payment do you accept?,check_payment_methods,PAYMENT,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+When will my approved refund arrive?,track_refund,REFUND,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+Can I modify the address of an existing order?,change_shipping_address,SHIPPING,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+How can I stop receiving promotional emails?,newsletter_subscription,SUBSCRIPTION,1.0,True,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575
+The item arrived broken. What should I do?,place_order,ORDER,0.0,False,0.0,0.0,0.0,0.0,0.0
+My money was deducted but there is no order.,get_refund,REFUND,0.0,False,0.0,0.0,0.0,0.0,0.0
+Will I be charged for cancelling before dispatch?,check_cancellation_fee,CANCEL,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+I think somebody has hacked my account.,recover_password,ACCOUNT,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+My old phone number is gone and I cannot reset my password.,recover_password,ACCOUNT,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+Someone else seems to have logged into my profile.,registration_problems,ACCOUNT,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+I want my personal profile permanently removed.,delete_account,ACCOUNT,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+Why does the signup verification keep failing?,registration_problems,ACCOUNT,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+My parcel has already left the warehouse. Can I cancel it?,cancel_order,ORDER,0.0,False,0.0,0.0,0.0,0.0,0.0
+Do I lose any money if I cancel an unshipped purchase?,cancel_order,ORDER,0.0,False,0.0,0.0,0.0,0.0,0.0
+Is there anyone available to help me at 11 PM?,contact_human_agent,CONTACT,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+Stop the automated replies and let me talk to a person.,contact_human_agent,CONTACT,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+What is the fastest way to get my purchase delivered?,delivery_period,DELIVERY,1.0,True,0.3333333333333333,1.0,1.0,0.5,0.6309297535714575
+How much shipping will I pay on an eligible 700 rupee order?,delivery_options,DELIVERY,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+The expected arrival date has passed and nothing came.,delivery_period,DELIVERY,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+I was not at home when the courier arrived.,delivery_period,DELIVERY,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+I want to correct a review I posted earlier.,review,FEEDBACK,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+How do I report a bad experience with your service?,complaint,FEEDBACK,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+The amount shown on my bill is incorrect.,check_invoice,INVOICE,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+There is no downloadable receipt in my order history.,track_order,ORDER,0.0,False,0.0,0.0,0.0,0.0,0.0
+Can I add another item to a confirmed purchase?,change_order,ORDER,1.0,True,0.3333333333333333,1.0,1.0,1.0,1.0
+How do I find the courier status of my package?,delivery_period,DELIVERY,0.0,False,0.0,0.0,0.0,0.0,0.0
+Can I pay when the courier brings the product?,delivery_options,DELIVERY,0.0,False,0.0,0.0,0.0,0.0,0.0
+The same transaction appears twice on my bank statement.,check_invoice,INVOICE,0.0,False,0.0,0.0,0.0,0.0,0.0
+Should I tell the support agent my UPI PIN?,contact_customer_service,CONTACT,0.0,False,0.0,0.0,0.0,0.0,0.0
+Can I send back an unopened customized item?,change_order,ORDER,0.0,False,0.0,0.0,0.0,0.0,0.0
+The delivered product is cracked and unusable.,complaint,FEEDBACK,0.0,False,0.0,0.0,0.0,0.0,0.0
+My approved refund has not been processed after eight business days.,check_refund_policy,REFUND,1.0,True,0.6666666666666666,1.0,1.0,1.0,0.9197207891481876
+I updated my saved address but my current order still shows the old one.,change_shipping_address,SHIPPING,1.0,True,0.6666666666666666,1.0,1.0,1.0,1.0
+Will unsubscribing stop my order confirmation emails too?,newsletter_subscription,SUBSCRIPTION,1.0,True,0.6666666666666666,1.0,1.0,1.0,1.0
+"I paid online but have no confirmed order, and the payment is still pending.",payment_issue,PAYMENT,0.5,False,0.3333333333333333,0.5,1.0,1.0,0.6131471927654584
+Can I cancel before dispatch and how long will the refund take?,check_refund_policy,REFUND,0.0,False,0.0,0.0,0.0,0.0,0.0
+The product is dangerous and I want a human agent.,contact_human_agent,CONTACT,1.0,True,0.6666666666666666,1.0,1.0,1.0,1.0
+I need faster delivery and want to know the shipping charges.,delivery_options,DELIVERY,1.0,True,0.6666666666666666,1.0,1.0,1.0,1.0

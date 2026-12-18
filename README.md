@@ -369,3 +369,18 @@ python -m pytest -v
 All knowledge base integrity checks and automated tests passed. The initial retrieval evaluation uses 15 manually authored development queries and does not establish production-level retrieval reliability.
 
 The knowledge base is ready for extended retrieval evaluation and subsequent RAG integration.
+
+
+### Stage 5.7 — Retrieval Evaluation and Optimization
+
+- Benchmarked exact and approximate vector retrieval using 185 evaluation queries and 925 cloud requests.
+- Evaluated HNSW search configurations with ef values of 32, 64, 128 and 256.
+- Achieved 100% Recall@10 using Qdrant exact search.
+- Achieved 98.76% Recall@10 using HNSW with ef=256.
+- Retained local exact retrieval for classification reliability because no ANN configuration satisfied every predefined acceptance criterion.
+- Evaluated dense, BM25 lexical and hybrid knowledge retrieval across 45 queries.
+- Selected dense retrieval with Recall@3 of 92.22%, MRR@3 of 86.30% and complete evidence coverage of 91.11%.
+- Identified evidence exclusion caused by predicted category filtering.
+- Evaluated unsupported queries and documented the limitations of similarity-based evidence detection.
+- Preserved all existing ticket and knowledge collection data.
+- Passed all automated tests.

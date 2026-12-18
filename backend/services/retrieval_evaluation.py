@@ -297,3 +297,87 @@ def summarize_latency(latencies_ms):
             1000.0 / mean_latency
         )
     }
+
+
+def evaluate_relevance(
+    retrieved_ids,
+    relevant_ids,
+    k=5
+):
+
+    if type(k) is not int or k <= 0:
+        raise ValueError("Invalid k.")
+
+    relevant_ids = set(relevant_ids)
+
+    if not relevant_ids:
+        raise ValueError(
+            "Relevant document set cannot be empty."
+        )
+
+    retrieved_ids = list(retrieved_ids)[:k]
+
+    if len(retrieved_ids) != len(set(retrieved_ids)):
+        raise ValueError("Duplicate retrieved IDs.")
+
+    relevance = np.asarray(
+
+        [
+            int(point_id in relevant_ids)
+            for point_id in retrieved_ids
+        ],
+
+        dtype=np.float64
+    )
+
+    hits = int(relevance.sum())
+
+    relevant_positions = np.flatnonzero(
+        relevance
+    )
+
+    reciprocal_rank = (
+
+        1 / (int(relevant_positions[0]) + 1)
+
+        if len(relevant_positions)
+
+        else 0.0
+    )
+
+    discounts = np.log2(
+
+        np.arange(2, len(relevance) + 2)
+    )
+
+    dcg = float(
+        np.sum(relevance / discounts)
+    )
+
+    ideal_hits = min(
+        len(relevant_ids),
+        k
+    )
+
+    idcg = float(
+
+        np.sum(
+
+            1 / np.log2(
+                np.arange(2, ideal_hits + 2)
+            )
+        )
+    )
+
+    return {
+
+        "precision": hits / k,
+
+        "recall": hits / len(relevant_ids),
+
+        "hit": float(hits > 0),
+
+        "reciprocal_rank": reciprocal_rank,
+
+        "ndcg": dcg / idcg
+    }

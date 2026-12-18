@@ -1,0 +1,412 @@
+{
+    "report_version": "1.0.0",
+    "created_at": "2026-12-18T17:51:12.840377+00:00",
+    "stage": "5.7",
+    "evaluation_type": "development",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "ticket_points": 16879,
+    "knowledge_points": 51,
+    "ticket_benchmark_queries": 185,
+    "knowledge_evaluation_queries": 45,
+    "unsupported_knowledge_queries": 15,
+    "benchmark_reference_sha256": "9f8b5f58eced345087d79787c53c327ead0233111249bae2652963c7a73e04a2",
+    "knowledge_manifest_sha256": "e2ee28be657bd8d86e60b472070084c9ea112d7eb132e6044017367f91cf6a78",
+    "collection_index_state": {
+        "reference_manifest_sha256": "9f8b5f58eced345087d79787c53c327ead0233111249bae2652963c7a73e04a2",
+        "collection": "supportiq_tickets",
+        "points": 16879,
+        "indexed_vectors": 13440,
+        "segments": 2,
+        "top_k": 10
+    },
+    "ann_results": [
+        {
+            "Configuration": "cloud_exact",
+            "Recall@1": 1.0,
+            "Recall@5": 0.9989189189,
+            "Recall@10": 1.0,
+            "Minimum Recall@10": 1.0,
+            "Exact Set Match": 1.0,
+            "Mean Score Error": 6.2e-08,
+            "Maximum Score Error": 4.055e-07,
+            "Mean Latency (ms)": 243.0733016214,
+            "P50 (ms)": 239.9746999945,
+            "P95 (ms)": 258.3130599989,
+            "P99 (ms)": 267.5942760007
+        },
+        {
+            "Configuration": "ann_ef_32",
+            "Recall@1": 0.8756756757,
+            "Recall@5": 0.9081081081,
+            "Recall@10": 0.9102702703,
+            "Minimum Recall@10": 0.1,
+            "Exact Set Match": 0.7189189189,
+            "Mean Score Error": 0.0049947866,
+            "Maximum Score Error": 0.2674723869,
+            "Mean Latency (ms)": 239.033444865,
+            "P50 (ms)": 238.7194000039,
+            "P95 (ms)": 251.6443,
+            "P99 (ms)": 256.366452004
+        },
+        {
+            "Configuration": "ann_ef_64",
+            "Recall@1": 0.9405405405,
+            "Recall@5": 0.9578378378,
+            "Recall@10": 0.9594594595,
+            "Minimum Recall@10": 0.4,
+            "Exact Set Match": 0.827027027,
+            "Mean Score Error": 0.002225576,
+            "Maximum Score Error": 0.1039317798,
+            "Mean Latency (ms)": 244.2116654054,
+            "P50 (ms)": 238.4967000035,
+            "P95 (ms)": 264.1027799953,
+            "P99 (ms)": 303.3744719997
+        },
+        {
+            "Configuration": "ann_ef_128",
+            "Recall@1": 0.9621621622,
+            "Recall@5": 0.9718918919,
+            "Recall@10": 0.9751351351,
+            "Minimum Recall@10": 0.6,
+            "Exact Set Match": 0.8702702703,
+            "Mean Score Error": 0.0010623338,
+            "Maximum Score Error": 0.0530098954,
+            "Mean Latency (ms)": 253.1366913515,
+            "P50 (ms)": 240.9575000056,
+            "P95 (ms)": 290.742860001,
+            "P99 (ms)": 513.059743999
+        },
+        {
+            "Configuration": "ann_ef_256",
+            "Recall@1": 0.9783783784,
+            "Recall@5": 0.9848648649,
+            "Recall@10": 0.9875675676,
+            "Minimum Recall@10": 0.7,
+            "Exact Set Match": 0.9189189189,
+            "Mean Score Error": 0.0006039219,
+            "Maximum Score Error": 0.0530098954,
+            "Mean Latency (ms)": 243.4314394593,
+            "P50 (ms)": 241.5662999992,
+            "P95 (ms)": 267.4231999947,
+            "P99 (ms)": 288.5106080011
+        }
+    ],
+    "reliability_results": [
+        {
+            "Configuration": "cloud_exact",
+            "KNN Agreement": 1.0,
+            "Similarity Gate Agreement": 1.0,
+            "Acceptance Agreement": 1.0,
+            "New Acceptances": 0,
+            "Unsafe New Acceptances": 0,
+            "Accepted OOD": 2
+        },
+        {
+            "Configuration": "ann_ef_32",
+            "KNN Agreement": 0.9351351351,
+            "Similarity Gate Agreement": 1.0,
+            "Acceptance Agreement": 1.0,
+            "New Acceptances": 0,
+            "Unsafe New Acceptances": 0,
+            "Accepted OOD": 2
+        },
+        {
+            "Configuration": "ann_ef_64",
+            "KNN Agreement": 0.9675675676,
+            "Similarity Gate Agreement": 1.0,
+            "Acceptance Agreement": 1.0,
+            "New Acceptances": 0,
+            "Unsafe New Acceptances": 0,
+            "Accepted OOD": 2
+        },
+        {
+            "Configuration": "ann_ef_128",
+            "KNN Agreement": 0.972972973,
+            "Similarity Gate Agreement": 1.0,
+            "Acceptance Agreement": 1.0,
+            "New Acceptances": 0,
+            "Unsafe New Acceptances": 0,
+            "Accepted OOD": 2
+        },
+        {
+            "Configuration": "ann_ef_256",
+            "KNN Agreement": 0.9945945946,
+            "Similarity Gate Agreement": 1.0,
+            "Acceptance Agreement": 1.0,
+            "New Acceptances": 0,
+            "Unsafe New Acceptances": 0,
+            "Accepted OOD": 2
+        }
+    ],
+    "metadata_filter_results": [
+        {
+            "Category": "INVOICE",
+            "Candidates": 1239,
+            "Recall@10": 1.0,
+            "Filtered Latency (ms)": 1055.7642999993,
+            "Unfiltered Exact Latency (ms)": 520.8669999993
+        },
+        {
+            "Category": "FEEDBACK",
+            "Candidates": 1390,
+            "Recall@10": 1.0,
+            "Filtered Latency (ms)": 353.998300001,
+            "Unfiltered Exact Latency (ms)": 244.448999998
+        },
+        {
+            "Category": "CONTACT",
+            "Candidates": 1365,
+            "Recall@10": 1.0,
+            "Filtered Latency (ms)": 335.7417000007,
+            "Unfiltered Exact Latency (ms)": 233.4485000029
+        },
+        {
+            "Category": "ACCOUNT",
+            "Candidates": 3721,
+            "Recall@10": 1.0,
+            "Filtered Latency (ms)": 343.6719000019,
+            "Unfiltered Exact Latency (ms)": 240.7858000006
+        },
+        {
+            "Category": "PAYMENT",
+            "Candidates": 1385,
+            "Recall@10": 1.0,
+            "Filtered Latency (ms)": 349.3117999969,
+            "Unfiltered Exact Latency (ms)": 245.1803000004
+        },
+        {
+            "Category": "DELIVERY",
+            "Candidates": 1147,
+            "Recall@10": 1.0,
+            "Filtered Latency (ms)": 232.4049999952,
+            "Unfiltered Exact Latency (ms)": 236.7496000006
+        },
+        {
+            "Category": "SUBSCRIPTION",
+            "Candidates": 688,
+            "Recall@10": 1.0,
+            "Filtered Latency (ms)": 232.1359999987,
+            "Unfiltered Exact Latency (ms)": 264.2215000014
+        },
+        {
+            "Category": "ORDER",
+            "Candidates": 2129,
+            "Recall@10": 1.0,
+            "Filtered Latency (ms)": 242.1324999959,
+            "Unfiltered Exact Latency (ms)": 238.1327999974
+        },
+        {
+            "Category": "REFUND",
+            "Candidates": 1798,
+            "Recall@10": 1.0,
+            "Filtered Latency (ms)": 244.0748999943,
+            "Unfiltered Exact Latency (ms)": 240.8935999993
+        },
+        {
+            "Category": "SHIPPING",
+            "Candidates": 1364,
+            "Recall@10": 1.0,
+            "Filtered Latency (ms)": 245.7648999989,
+            "Unfiltered Exact Latency (ms)": 238.8770000034
+        },
+        {
+            "Category": "CANCEL",
+            "Candidates": 653,
+            "Recall@10": 1.0,
+            "Filtered Latency (ms)": 244.0450000067,
+            "Unfiltered Exact Latency (ms)": 232.5780000028
+        }
+    ],
+    "knowledge_results": [
+        {
+            "mode": "dense",
+            "k": 1,
+            "Precision": 0.8,
+            "Recall": 0.7222222222,
+            "HitRate": 0.8,
+            "MRR": 0.8,
+            "NDCG": 0.8,
+            "CompleteEvidence": 0.6444444444,
+            "MeanLatencyMs": 252.10438
+        },
+        {
+            "mode": "dense",
+            "k": 3,
+            "Precision": 0.3555555556,
+            "Recall": 0.9222222222,
+            "HitRate": 0.9333333333,
+            "MRR": 0.862962963,
+            "NDCG": 0.8690497231,
+            "CompleteEvidence": 0.9111111111,
+            "MeanLatencyMs": 252.10438
+        },
+        {
+            "mode": "dense",
+            "k": 5,
+            "Precision": 0.2222222222,
+            "Recall": 0.9555555556,
+            "HitRate": 0.9555555556,
+            "MRR": 0.8685185185,
+            "NDCG": 0.8844884938,
+            "CompleteEvidence": 0.9555555556,
+            "MeanLatencyMs": 252.10438
+        },
+        {
+            "mode": "hybrid",
+            "k": 1,
+            "Precision": 0.5777777778,
+            "Recall": 0.5,
+            "HitRate": 0.5777777778,
+            "MRR": 0.5777777778,
+            "NDCG": 0.5777777778,
+            "CompleteEvidence": 0.4222222222,
+            "MeanLatencyMs": 252.9576400002
+        },
+        {
+            "mode": "hybrid",
+            "k": 3,
+            "Precision": 0.3259259259,
+            "Recall": 0.8333333333,
+            "HitRate": 0.8444444444,
+            "MRR": 0.6962962963,
+            "NDCG": 0.7240068002,
+            "CompleteEvidence": 0.8222222222,
+            "MeanLatencyMs": 252.9576400002
+        },
+        {
+            "mode": "hybrid",
+            "k": 5,
+            "Precision": 0.2222222222,
+            "Recall": 0.9666666667,
+            "HitRate": 0.9777777778,
+            "MRR": 0.7274074074,
+            "NDCG": 0.779482619,
+            "CompleteEvidence": 0.9555555556,
+            "MeanLatencyMs": 252.9576400002
+        },
+        {
+            "mode": "lexical",
+            "k": 1,
+            "Precision": 0.4,
+            "Recall": 0.3222222222,
+            "HitRate": 0.4,
+            "MRR": 0.4,
+            "NDCG": 0.4,
+            "CompleteEvidence": 0.2444444444,
+            "MeanLatencyMs": 0.7517888882
+        },
+        {
+            "mode": "lexical",
+            "k": 3,
+            "Precision": 0.2148148148,
+            "Recall": 0.5333333333,
+            "HitRate": 0.5777777778,
+            "MRR": 0.4740740741,
+            "NDCG": 0.4643561905,
+            "CompleteEvidence": 0.4888888889,
+            "MeanLatencyMs": 0.7517888882
+        },
+        {
+            "mode": "lexical",
+            "k": 5,
+            "Precision": 0.1333333333,
+            "Recall": 0.5444444444,
+            "HitRate": 0.5777777778,
+            "MRR": 0.4740740741,
+            "NDCG": 0.470224371,
+            "CompleteEvidence": 0.5111111111,
+            "MeanLatencyMs": 0.7517888882
+        }
+    ],
+    "challenge_results": [
+        {
+            "mode": "dense",
+            "Recall": 0.8833333333,
+            "HitRate": 0.9,
+            "MRR": 0.85,
+            "NDCG": 0.8448459344,
+            "CompleteEvidence": 0.8666666667
+        },
+        {
+            "mode": "hybrid",
+            "Recall": 0.75,
+            "HitRate": 0.7666666667,
+            "MRR": 0.6777777778,
+            "NDCG": 0.6852195665,
+            "CompleteEvidence": 0.7333333333
+        },
+        {
+            "mode": "lexical",
+            "Recall": 0.5333333333,
+            "HitRate": 0.6,
+            "MRR": 0.5166666667,
+            "NDCG": 0.4834413105,
+            "CompleteEvidence": 0.4666666667
+        }
+    ],
+    "category_filter_comparison": [
+        {
+            "Strategy": "Global dense",
+            "Recall@3": 0.9222222222,
+            "Hit@3": 0.9333333333,
+            "MRR@3": 0.862962963,
+            "Complete Evidence": 0.9111111111
+        },
+        {
+            "Strategy": "Predicted category filter",
+            "Recall@3": 0.6777777778,
+            "Hit@3": 0.6888888889,
+            "MRR@3": 0.6666666667,
+            "Complete Evidence": 0.6666666667
+        }
+    ],
+    "unsupported_threshold_diagnostics": [
+        {
+            "Threshold": 0.3,
+            "Unsupported Queries Passing": 5,
+            "Unsupported Pass Rate": 0.3333333333
+        },
+        {
+            "Threshold": 0.4,
+            "Unsupported Queries Passing": 4,
+            "Unsupported Pass Rate": 0.2666666667
+        },
+        {
+            "Threshold": 0.5,
+            "Unsupported Queries Passing": 4,
+            "Unsupported Pass Rate": 0.2666666667
+        },
+        {
+            "Threshold": 0.6,
+            "Unsupported Queries Passing": 1,
+            "Unsupported Pass Rate": 0.0666666667
+        },
+        {
+            "Threshold": 0.7,
+            "Unsupported Queries Passing": 0,
+            "Unsupported Pass Rate": 0.0
+        }
+    ],
+    "selected_configuration": {
+        "ann_candidate": null,
+        "ticket_reliability_backend": "existing_exact",
+        "knowledge_mode": "dense",
+        "knowledge_exact_search": true,
+        "knowledge_top_k": 3,
+        "knowledge_candidate_k": 10,
+        "rrf_constant": 60,
+        "strict_category_filter": false,
+        "document_version": "1.0.0",
+        "knowledge_answerability_threshold": null,
+        "selection_status": "provisional"
+    },
+    "limitations": [
+        "Manually authored development datasets.",
+        "Cloud search may combine indexed and unindexed segments.",
+        "Sequential latency is not concurrent throughput.",
+        "Hybrid latency estimated from component timings.",
+        "Knowledge relevance labels may not be exhaustive.",
+        "Knowledge answerability policy not finalized.",
+        "Independent validation required before backend promotion."
+    ]
+}
