@@ -1,0 +1,40 @@
+{
+    "report_version": "1.0.0",
+    "created_at": "2026-12-18T09:28:48.494933+00:00",
+    "migration_fingerprint": "9618357812333f13d30c1f1365506e17157c2e4a07bed5b3782c7810e2e3f3a5",
+    "identity": {
+        "collection": "supportiq_tickets",
+        "cluster_fingerprint": "e0c6e74ab366dd230e1f7ced359d279c6c42dd5aeb84a24cf73aace5e5810585",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "embeddings_sha256": "c7c92e97ab68f5282b3ffe3323abdfe1990b810326b06b6a7d2d03b4067f2023",
+        "metadata_sha256": "313ec06d7d37edf58c34c5b7be215fb3da158d7e493f14b00bb676632c14a459",
+        "total_points": 16879,
+        "batch_size": 128
+    },
+    "initial_count": 89,
+    "final_count": 16879,
+    "total_batches": 132,
+    "completed_batches": 132,
+    "resumed_points": 0,
+    "session_submitted_points": 16879,
+    "session_duration_seconds": 300.545411699999,
+    "session_throughput": 56.16123002685672,
+    "status": "integrity_verified",
+    "verification": {
+        "verified_at": "2026-12-18T11:06:10.731779+00:00",
+        "verified_points": 16879,
+        "expected_points": 16879,
+        "all_ids_match": true,
+        "maximum_vector_error": 1.2654495229469376e-08,
+        "minimum_cosine_similarity": 0.9999999999999993,
+        "verification_duration_seconds": 161.31508009999925,
+        "intent_distribution_match": true,
+        "category_distribution_match": true,
+        "exact_recall_at_10": 1.0
+    },
+    "indexing": {
+        "status": "green",
+        "indexed_vectors": 13440,
+        "segments": 2
+    }
+}

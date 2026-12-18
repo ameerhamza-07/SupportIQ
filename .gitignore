@@ -63,3 +63,14 @@ qdrant_storage/
 models/retrieval_benchmark/
 
 notebooks/*_backup.ipynb
+# Vector migration checkpoints
+models/migration/
+
+# Migration checkpoints
+models/migration/
+
+# Backup notebooks
+notebooks/*_backup.ipynb
+
+# Environment credentials
+.env
