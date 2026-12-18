@@ -1,0 +1,98 @@
+{
+    "stage": 5,
+    "stage_name": "Vector Databases and Knowledge Base",
+    "report_version": "1.0.0",
+    "created_at": "2026-12-18T18:58:44.927080+00:00",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "embedding_dimension": 384,
+    "ticket_collection_points": 16879,
+    "knowledge_collection_points": 51,
+    "knowledge_documents": 11,
+    "covered_intents": 27,
+    "retrieval_configuration": {
+        "mode": "dense",
+        "context_size": 3,
+        "candidate_pool_size": 10,
+        "similar_ticket_count": 5,
+        "document_version": "1.0.0",
+        "exact_search": true,
+        "category_filtering": false,
+        "max_attempts": 2,
+        "base_retry_delay": 0.5,
+        "max_retry_delay": 2.0,
+        "max_query_characters": 10000
+    },
+    "previous_benchmark_results": {
+        "evaluation_queries": 185,
+        "cloud_requests": 925,
+        "cloud_exact_recall_at_10": 1.0,
+        "ann_ef_256_recall_at_10": 0.987568,
+        "ann_ef_256_recall_at_1": 0.978378,
+        "ann_promoted": false,
+        "local_exact_mean_latency_ms": 6.8992,
+        "cloud_exact_mean_latency_ms": 243.073302,
+        "knowledge_evaluation_queries": 45,
+        "dense_recall_at_3": 0.922222,
+        "dense_mrr_at_3": 0.862963,
+        "dense_ndcg_at_3": 0.86905,
+        "complete_evidence_at_3": 0.911111,
+        "category_filtered_recall_at_3": 0.677778
+    },
+    "production_validation": {
+        "queries": 10,
+        "latency_metrics": {
+            "requests": 10.0,
+            "mean_ms": 434.1663500000001,
+            "minimum_ms": 311.7842,
+            "p50_ms": 398.35569999999996,
+            "p95_ms": 667.3208299999997,
+            "p99_ms": 803.4053660000001,
+            "maximum_ms": 837.4265,
+            "sequential_throughput": 2.3032646357784285
+        },
+        "checks": {
+            "ticket_collection_unchanged": true,
+            "knowledge_collection_unchanged": true,
+            "production_queries_completed": true,
+            "all_retrieval_requests_successful": true,
+            "context_size_valid": true,
+            "automatic_responses_disabled": true,
+            "exact_search_preserved": true,
+            "category_filtering_disabled": true,
+            "existing_artifacts_unchanged": true
+        }
+    },
+    "artifact_fingerprints": {
+        "semantic_index": {
+            "path": "models/semantic_index/index_manifest.json",
+            "sha256": "e4cee5bce24d18905dc86ea12d0fb0ce276470fc75df262618dfcb4d3ccbe5c2"
+        },
+        "retrieval_benchmark": {
+            "path": "models/retrieval_benchmark/benchmark_manifest.json",
+            "sha256": "9f8b5f58eced345087d79787c53c327ead0233111249bae2652963c7a73e04a2"
+        },
+        "knowledge_index": {
+            "path": "models/knowledge_index/index_manifest.json",
+            "sha256": "e2ee28be657bd8d86e60b472070084c9ea112d7eb132e6044017367f91cf6a78"
+        },
+        "ticket_migration": {
+            "path": "docs/evaluation/ticket_migration_report.json",
+            "sha256": "59bfda768b4e3e0ecf50d08c1585408e3d09a8eba55e2d3a1557cb401e4d33eb"
+        },
+        "knowledge_base": {
+            "path": "docs/evaluation/knowledge_base_report.json",
+            "sha256": "4df9efba57a08541f42079b0d2946eaf11e0d044c25e2968b1a60f8c8c7b0a30"
+        }
+    },
+    "automated_tests_passed": true,
+    "limitations": [
+        "Retrieval configuration remains provisional.",
+        "Knowledge evaluation uses a small manual dataset.",
+        "Semantic similarity does not prove answerability.",
+        "Two development OOD queries remained accepted.",
+        "Similar ticket examples are not policy evidence.",
+        "Evidence sufficiency validation is not implemented.",
+        "Automatic customer responses remain disabled."
+    ],
+    "status": "stage5_completed"
+}

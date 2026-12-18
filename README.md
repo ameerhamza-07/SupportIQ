@@ -384,3 +384,37 @@ The knowledge base is ready for extended retrieval evaluation and subsequent RAG
 - Evaluated unsupported queries and documented the limitations of similarity-based evidence detection.
 - Preserved all existing ticket and knowledge collection data.
 - Passed all automated tests.
+
+### Stage 5 — Vector Databases and Knowledge Base
+
+Implemented a production-oriented semantic retrieval infrastructure for SupportIQ.
+
+**Key capabilities**
+
+- Qdrant Cloud integration with 384-dimensional normalized embeddings.
+- Migration and integrity verification of 16,879 ticket vectors.
+- Versioned ShopEase knowledge base containing 11 policy documents and 51 knowledge chunks.
+- Structure-aware document chunking and deterministic point identifiers.
+- Exact and approximate retrieval benchmarking across 185 queries.
+- Dense, lexical and hybrid knowledge retrieval evaluation.
+- Metadata filtering and evidence exclusion analysis.
+- Centralized retrieval configuration and shared query embeddings.
+- Structured policy evidence and source references.
+- Retry handling and graceful service degradation.
+- Integrated ticket intelligence and knowledge retrieval pipeline.
+
+**Evaluation results**
+
+| Metric | Result |
+|---|---:|
+| Cloud exact Recall@10 | 100% |
+| HNSW ef=256 Recall@10 | 98.76% |
+| Local exact retrieval mean latency | 6.90 ms |
+| Knowledge Recall@3 | 92.22% |
+| Knowledge MRR@3 | 86.30% |
+| Knowledge NDCG@3 | 86.91% |
+| Complete evidence@3 | 91.11% |
+
+Local exact retrieval remains the classification reliability backend. Dense exact retrieval with document-version filtering is the provisional knowledge retrieval strategy.
+
+Automatic customer responses remain disabled until evidence validation and grounded RAG generation are implemented.

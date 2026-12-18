@@ -1,0 +1,11 @@
+query,intent,priority,sentiment,retrieval_status,context_count,top1_section,maximum_similarity,requires_human_review,automatic_response_allowed,latency_ms
+I forgot my login password.,recover_password,Medium,Negative,ok,3,Password Recovery,0.5769129,False,False,837.4265
+Can I cancel my order before dispatch?,cancel_order,Medium,Neutral,ok,3,Order Cancellation,0.7682819,False,False,311.7842
+Where is my parcel right now?,delivery_period,High,Neutral,ok,3,Tracking an Order,0.367092,True,False,344.9273
+My payment failed but money was deducted.,payment_issue,Critical,Negative,ok,3,Money Deducted Without Order Confirmation,0.5741489,True,False,401.2231
+When will my approved refund arrive?,track_refund,Medium,Neutral,ok,3,Refund Processing Time,0.649473,True,False,368.7294
+Please connect me with a real person.,contact_human_agent,Medium,Neutral,ok,3,Requesting a Human Agent,0.1559793,True,False,347.9664
+Someone has hacked my account.,recover_password,Critical,Negative,ok,3,Account Security,0.4619352,True,False,395.4883
+The product arrived damaged.,complaint,Medium,Negative,ok,3,Damaged or Incorrect Products,0.5091266,True,False,459.4139
+Does ShopEase provide international shipping?,delivery_options,Low,Neutral,ok,3,Shipping Charges,0.60586184,False,False,426.7753
+How do I install Python on Windows?,get_invoice,Medium,Neutral,ok,3,Contacting Customer Support,0.043261155,True,False,447.9291
