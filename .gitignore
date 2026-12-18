@@ -74,3 +74,5 @@ notebooks/*_backup.ipynb
 
 # Environment credentials
 .env
+# Generated knowledge embeddings and index
+models/knowledge_index/

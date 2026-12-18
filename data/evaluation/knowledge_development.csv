@@ -1,0 +1,16 @@
+query,expected_document_id,expected_section
+I forgot my login password.,KB-ACCOUNT-001,Password Recovery
+Can I stop an order before it is shipped?,KB-CANCEL-001,Cancellation Eligibility
+Please connect me with a real person.,KB-CONTACT-001,Requesting a Human Agent
+How quickly does normal shipping arrive?,KB-DELIVERY-001,Standard Delivery
+How can I leave feedback about my purchase?,KB-FEEDBACK-001,Submitting Product Reviews
+Where can I download the bill for my purchase?,KB-INVOICE-001,Downloading Invoices
+Where is my parcel right now?,KB-ORDER-001,Tracking an Order
+What forms of payment do you accept?,KB-PAYMENT-001,Accepted Payment Methods
+When will my approved refund arrive?,KB-REFUND-001,Refund Processing Time
+Can I modify the address of an existing order?,KB-SHIPPING-001,Changing an Existing Order Address
+How can I stop receiving promotional emails?,KB-SUBSCRIPTION-001,Unsubscribing from the Newsletter
+The item arrived broken. What should I do?,KB-REFUND-001,Damaged or Incorrect Products
+My money was deducted but there is no order.,KB-PAYMENT-001,Money Deducted Without Order Confirmation
+Will I be charged for cancelling before dispatch?,KB-CANCEL-001,Cancellation Fees
+I think somebody has hacked my account.,KB-ACCOUNT-001,Account Security

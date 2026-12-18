@@ -1,0 +1,157 @@
+{
+    "knowledge_base": "ShopEase",
+    "fictional": true,
+    "version": "1.0.0",
+    "document_count": 11,
+    "documents": [
+        {
+            "document_id": "KB-ACCOUNT-001",
+            "filename": "account_management.md",
+            "title": "ShopEase Account Management",
+            "category": "ACCOUNT",
+            "document_version": "1.0.0",
+            "intents": [
+                "create_account",
+                "delete_account",
+                "edit_account",
+                "recover_password",
+                "registration_problems",
+                "switch_account"
+            ],
+            "sections": 7,
+            "sha256": "4a27b372df22a6cdfa4698af4815ee012fca5b95fc612bddc4bdae4ba4ae18a4"
+        },
+        {
+            "document_id": "KB-CANCEL-001",
+            "filename": "cancellation_policy.md",
+            "title": "ShopEase Cancellation Policy",
+            "category": "CANCEL",
+            "document_version": "1.0.0",
+            "intents": [
+                "cancel_order",
+                "check_cancellation_fee"
+            ],
+            "sections": 4,
+            "sha256": "6ea1877bb2b78ef2c8c488953a670c0eabd6c5ea04b9978e8ed5a635a37037cf"
+        },
+        {
+            "document_id": "KB-CONTACT-001",
+            "filename": "customer_support.md",
+            "title": "ShopEase Customer Support",
+            "category": "CONTACT",
+            "document_version": "1.0.0",
+            "intents": [
+                "contact_customer_service",
+                "contact_human_agent"
+            ],
+            "sections": 4,
+            "sha256": "605cfed17bc0ec68d754c3833722b40a3eb361df3f2de379f5d0f909760e3642"
+        },
+        {
+            "document_id": "KB-DELIVERY-001",
+            "filename": "delivery_policy.md",
+            "title": "ShopEase Delivery Policy",
+            "category": "DELIVERY",
+            "document_version": "1.0.0",
+            "intents": [
+                "delivery_options",
+                "delivery_period"
+            ],
+            "sections": 5,
+            "sha256": "8a1f59f4b49d6906800ede913b6f70a0786a71e46a021144e8c402c092dd5bb8"
+        },
+        {
+            "document_id": "KB-FEEDBACK-001",
+            "filename": "feedback_policy.md",
+            "title": "ShopEase Feedback and Complaints",
+            "category": "FEEDBACK",
+            "document_version": "1.0.0",
+            "intents": [
+                "review",
+                "complaint"
+            ],
+            "sections": 4,
+            "sha256": "86ce7a195bacd196445bce7b75d9bd82e2bfcc4573b79e23994b69fe42325fa2"
+        },
+        {
+            "document_id": "KB-INVOICE-001",
+            "filename": "invoice_policy.md",
+            "title": "ShopEase Invoice Policy",
+            "category": "INVOICE",
+            "document_version": "1.0.0",
+            "intents": [
+                "check_invoice",
+                "get_invoice"
+            ],
+            "sections": 4,
+            "sha256": "35909c58f8ba0c7083f7b58629d30e254b355dce775c9568d8b11d8d0c507e4a"
+        },
+        {
+            "document_id": "KB-ORDER-001",
+            "filename": "order_management.md",
+            "title": "ShopEase Order Management",
+            "category": "ORDER",
+            "document_version": "1.0.0",
+            "intents": [
+                "place_order",
+                "track_order",
+                "change_order",
+                "cancel_order"
+            ],
+            "sections": 5,
+            "sha256": "acaeabf6468584730d72bf917e656b96555e7590dc2a8cc6f88933ae40149d8c"
+        },
+        {
+            "document_id": "KB-PAYMENT-001",
+            "filename": "payment_policy.md",
+            "title": "ShopEase Payment Policy",
+            "category": "PAYMENT",
+            "document_version": "1.0.0",
+            "intents": [
+                "check_payment_methods",
+                "payment_issue"
+            ],
+            "sections": 5,
+            "sha256": "dc78382ff2f7aa164397895f82d8906a8b8f3bf7d3c9f931fc1754599e149cc4"
+        },
+        {
+            "document_id": "KB-REFUND-001",
+            "filename": "refund_policy.md",
+            "title": "ShopEase Refund and Return Policy",
+            "category": "REFUND",
+            "document_version": "1.0.0",
+            "intents": [
+                "get_refund",
+                "track_refund",
+                "check_refund_policy"
+            ],
+            "sections": 7,
+            "sha256": "3538d39da5e80de8e6042986d6bb8a8503d955816205fb16707cb09287ab24cb"
+        },
+        {
+            "document_id": "KB-SHIPPING-001",
+            "filename": "shipping_address.md",
+            "title": "ShopEase Shipping Address Policy",
+            "category": "SHIPPING",
+            "document_version": "1.0.0",
+            "intents": [
+                "set_up_shipping_address",
+                "change_shipping_address"
+            ],
+            "sections": 3,
+            "sha256": "e88fad94c4e288033ce735c21f32a2ebef43fc4ded1f39c2706200477f0d303a"
+        },
+        {
+            "document_id": "KB-SUBSCRIPTION-001",
+            "filename": "subscription_policy.md",
+            "title": "ShopEase Newsletter Subscription",
+            "category": "SUBSCRIPTION",
+            "document_version": "1.0.0",
+            "intents": [
+                "newsletter_subscription"
+            ],
+            "sections": 3,
+            "sha256": "67c42db99ee29dd5d0a143b07dbc73acab0fbc219659717026b9ae93dfa7f53f"
+        }
+    ]
+}

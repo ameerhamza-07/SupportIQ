@@ -238,3 +238,134 @@ python -m pytest tests/test_qdrant_client.py -v
 Automated tests use mocked clients and embedded in-memory Qdrant instances to avoid requiring cloud credentials.
 
 The existing exact semantic search and classification reliability policy remain unchanged until cloud retrieval has been evaluated.
+### Stage 5.5 — Full Semantic Index Migration
+
+Successfully migrated the complete SupportIQ semantic ticket index to Qdrant Cloud using a reliable, resumable batch ingestion pipeline.
+
+#### Migration results
+
+| Metric | Result |
+|---|---:|
+| Total ticket embeddings | 16,879 |
+| Embedding dimensions | 384 |
+| Batch size | 128 |
+| Completed batches | 132 |
+| Migration duration | 300.55 seconds |
+| Ingestion throughput | 56.16 points/sec |
+| Raw vector storage | 24.73 MiB |
+| Estimated JSON volume | 132.31 MiB |
+| Verified vectors and payloads | 16,879 |
+| Maximum vector error | 1.27 × 10⁻⁸ |
+| Minimum cosine similarity | Approximately 1.0 |
+| Intent distribution validation | 27/27 |
+| Category distribution validation | 11/11 |
+| Sample exact retrieval Recall@10 | 100% |
+| HNSW indexed vectors | 13,440 |
+| Collection status | Green |
+| Automated tests | All passed |
+
+#### Engineering features
+
+- Batch vector ingestion
+- Idempotent upsert operations
+- Transient error detection
+- Exponential backoff with jitter
+- Resumable migration checkpoints
+- SHA-256 dataset fingerprinting
+- Atomic checkpoint replacement
+- Complete remote vector and payload verification
+- Metadata distribution validation
+- HNSW indexing inspection
+- Local and cloud exact retrieval comparison
+
+#### Run migration
+
+```bash
+python -m scripts.migrate_ticket_index
+```
+
+#### Run automated tests
+
+```bash
+python -m pytest -v
+```
+
+The complete ticket collection has been migrated and verified. Approximate nearest-neighbor benchmarking and production retrieval integration remain pending. The local semantic classification pipeline is retained until these evaluations are completed.
+
+
+### Stage 5.6 — Knowledge Base Creation and Document Chunking
+
+Implemented a complete fictional ShopEase policy knowledge base to support grounded response generation through Retrieval-Augmented Generation (RAG).
+
+#### Knowledge base statistics
+
+| Metric | Result |
+|---|---:|
+| Policy documents | 11 |
+| Knowledge categories | 11 |
+| Supported customer intents | 27 |
+| Knowledge chunks | 51 |
+| Embedding dimensions | 384 |
+| Minimum chunk tokens | 37 |
+| Maximum chunk tokens | 72 |
+| Average chunk tokens | 47.49 |
+| Total embedding input tokens | 2,422 |
+| Chunking duration | 0.0452 seconds |
+| Embedding generation time | 0.6236 seconds |
+| Raw vector storage | 76.5 KiB |
+| Cloud ingestion time | 2.206 seconds |
+| Verified knowledge points | 51 |
+| Maximum vector error | 7.32 × 10⁻⁹ |
+
+#### Knowledge retrieval evaluation
+
+| Metric | Result |
+|---|---:|
+| Development queries | 15 |
+| Section Hit@1 | 80% |
+| Section Hit@3 | 100% |
+| Section Hit@5 | 100% |
+| Document Hit@5 | 100% |
+| MRR@5 | 88.89% |
+| Mean retrieval latency | 291.45 ms |
+| Median retrieval latency | 254.68 ms |
+| P95 retrieval latency | 434.76 ms |
+
+#### Engineering features
+
+- Authoritative fictional e-commerce policy documents
+- Complete coverage of supported customer intents
+- SHA-256 document fingerprint validation
+- Structure-aware document chunking
+- Sentence-aware packing and token-window fallback
+- Token-limit validation using the MiniLM tokenizer
+- Deterministic UUIDv5 point identifiers
+- Document versioning and source metadata
+- Normalized semantic embeddings
+- Idempotent Qdrant ingestion
+- Complete remote vector and payload verification
+- Metadata-filtered retrieval
+- Retrieval relevance and latency evaluation
+- Automated unit testing
+
+#### Generate the knowledge base
+
+```bash
+python -m scripts.create_knowledge_base
+```
+
+#### Ingest the knowledge base
+
+```bash
+python -m scripts.ingest_knowledge_base
+```
+
+#### Run tests
+
+```bash
+python -m pytest -v
+```
+
+All knowledge base integrity checks and automated tests passed. The initial retrieval evaluation uses 15 manually authored development queries and does not establish production-level retrieval reliability.
+
+The knowledge base is ready for extended retrieval evaluation and subsequent RAG integration.

@@ -1,0 +1,42 @@
+{
+    "report_version": "1.0.0",
+    "created_at": "2026-12-18T15:03:34.609886+00:00",
+    "knowledge_base": "ShopEase",
+    "fictional": true,
+    "document_count": 11,
+    "category_count": 11,
+    "covered_intents": 27,
+    "chunk_count": 51,
+    "embedding_dimension": 384,
+    "maximum_chunk_tokens": 72,
+    "chunking_duration_seconds": 0.04516000000148779,
+    "embedding_duration_seconds": 0.6236253999995824,
+    "upload_duration_seconds": 2.205978599999071,
+    "verified_points": 51,
+    "maximum_vector_error": 7.324790968210593e-09,
+    "ticket_points": 16879,
+    "knowledge_points": 51,
+    "collection_status": "green",
+    "indexed_vectors": 0,
+    "evaluation_type": "development_smoke_test",
+    "retrieval_metrics": {
+        "Queries": 15,
+        "Section Hit@1": 0.8,
+        "Section Hit@3": 1.0,
+        "Section Hit@5": 1.0,
+        "Document Hit@5": 1.0,
+        "MRR@5": 0.8888888888888888
+    },
+    "latency_metrics": {
+        "requests": 15,
+        "mean_ms": 291.4516533332062,
+        "minimum_ms": 241.76209999859566,
+        "p50_ms": 254.68410000030417,
+        "p95_ms": 434.7595899980655,
+        "p99_ms": 741.2152779976165,
+        "maximum_ms": 817.8291999975045,
+        "sequential_throughput": 3.4311007968677947
+    },
+    "knowledge_manifest_sha256": "e2ee28be657bd8d86e60b472070084c9ea112d7eb132e6044017367f91cf6a78",
+    "status": "integrity_verified"
+}

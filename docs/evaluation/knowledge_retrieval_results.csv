@@ -1,0 +1,16 @@
+query,expected_section,retrieved_top1_section,relevant_rank,hit_at_1,hit_at_3,hit_at_5,document_hit_at_5,reciprocal_rank,latency_ms
+I forgot my login password.,Password Recovery,Password Recovery,1,True,True,True,True,1.0,817.8291999975045
+Can I stop an order before it is shipped?,Cancellation Eligibility,Order Cancellation,3,False,True,True,True,0.3333333333333333,243.41020000065328
+Please connect me with a real person.,Requesting a Human Agent,Requesting a Human Agent,1,True,True,True,True,1.0,251.88170000183163
+How quickly does normal shipping arrive?,Standard Delivery,Standard Delivery,1,True,True,True,True,1.0,254.68410000030417
+How can I leave feedback about my purchase?,Submitting Product Reviews,Submitting Product Reviews,1,True,True,True,True,1.0,270.58689999830676
+Where can I download the bill for my purchase?,Downloading Invoices,Downloading Invoices,1,True,True,True,True,1.0,268.70079999935115
+Where is my parcel right now?,Tracking an Order,Tracking an Order,1,True,True,True,True,1.0,255.0063999988197
+What forms of payment do you accept?,Accepted Payment Methods,Accepted Payment Methods,1,True,True,True,True,1.0,261.3805999972101
+When will my approved refund arrive?,Refund Processing Time,Refund Processing Time,1,True,True,True,True,1.0,242.93060000127298
+Can I modify the address of an existing order?,Changing an Existing Order Address,Changing an Existing Order Address,1,True,True,True,True,1.0,257.6614999998128
+How can I stop receiving promotional emails?,Unsubscribing from the Newsletter,Transactional Notifications,2,False,True,True,True,0.5,242.86260000008042
+The item arrived broken. What should I do?,Damaged or Incorrect Products,Damaged or Incorrect Products,1,True,True,True,True,1.0,266.063099999883
+My money was deducted but there is no order.,Money Deducted Without Order Confirmation,Money Deducted Without Order Confirmation,1,True,True,True,True,1.0,248.89040000198293
+Will I be charged for cancelling before dispatch?,Cancellation Fees,Order Cancellation,2,False,True,True,True,0.5,241.76209999859566
+I think somebody has hacked my account.,Account Security,Account Security,1,True,True,True,True,1.0,248.12460000248393
