@@ -1,0 +1,39 @@
+{
+    "stage": 6,
+    "stage_name": "LLM and Prompt Engineering",
+    "created_at": "2026-12-21T07:58:55.113798+00:00",
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "prompt_version": "1.0.0",
+    "production_smoke_test": {
+        "status": "ok",
+        "attempts": 1,
+        "latency_ms": 5764.1668,
+        "usage": {
+            "input_tokens": 630,
+            "output_tokens": 87,
+            "thinking_tokens": null,
+            "total_tokens": 717
+        },
+        "requires_human_review": true,
+        "automatic_response_allowed": false
+    },
+    "service_configuration": {
+        "max_input_tokens": 4096,
+        "max_output_tokens": 512,
+        "max_evidence_chunks": 3,
+        "max_attempts": 3,
+        "base_retry_delay": 1.0,
+        "max_retry_delay": 4.0,
+        "jitter_seconds": 0.25,
+        "schema_token_reserve": 512
+    },
+    "fallback_validation": "passed",
+    "known_limitations": [
+        "Token estimates are approximate.",
+        "Citation membership does not prove grounding.",
+        "Model evidence sufficiency is not independently verified.",
+        "Automatic responses remain disabled.",
+        "End-to-end factual validation is pending Stage 7."
+    ]
+}

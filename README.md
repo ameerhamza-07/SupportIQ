@@ -418,3 +418,29 @@ Implemented a production-oriented semantic retrieval infrastructure for SupportI
 Local exact retrieval remains the classification reliability backend. Dense exact retrieval with document-version filtering is the provisional knowledge retrieval strategy.
 
 Automatic customer responses remain disabled until evidence validation and grounded RAG generation are implemented.
+
+## LLM and Prompt Engineering
+
+SupportIQ integrates Google Gemini with retrieved
+ShopEase policy evidence to generate structured
+customer support drafts.
+
+### Features
+
+- Gemini API integration.
+- Pydantic-based structured response validation.
+- Policy-aware prompt construction.
+- Citation ID validation.
+- Application-level token budgeting.
+- Bounded retries with exponential backoff.
+- Safe fallback and human escalation.
+- Sanitized operational logging.
+- Token usage and latency monitoring.
+
+### Safety
+
+Generated responses are drafts.
+
+Automatic customer responses remain disabled
+until independent evidence and grounding
+validation is implemented.
