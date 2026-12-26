@@ -1,0 +1,91 @@
+{
+    "stage": 7,
+    "lesson": "7.2",
+    "created_at": "2026-12-22T15:49:10.507588+00:00",
+    "model": "cross-encoder/nli-deberta-v3-small",
+    "device": "cpu",
+    "configuration": {
+        "min_entailment": 0.8,
+        "contradiction_threshold": 0.7,
+        "max_supported_contradiction": 0.1,
+        "max_claims": 12,
+        "max_cited_chunks": 10
+    },
+    "refund_grounding_result": {
+        "grounding_version": "1.0.0",
+        "grounding_status": "not_grounded",
+        "citation_integrity": "passed",
+        "total_claims": 2,
+        "supported_claims": 0,
+        "contradicted_claims": 0,
+        "unsupported_claims": 2,
+        "conflicting_claims": 0,
+        "grounding_score": 0.0,
+        "claim_results": [
+            {
+                "claim_id": "C1",
+                "claim": "Approved refunds are normally processed within 5 to 7 business days after approval.",
+                "status": "unsupported",
+                "supporting_citations": [],
+                "pair_results": [
+                    {
+                        "citation_id": "S1",
+                        "entailment": 0.000895497971214354,
+                        "neutral": 0.995293915271759,
+                        "contradiction": 0.0038105277344584465
+                    }
+                ]
+            },
+            {
+                "claim_id": "C2",
+                "claim": "Your payment provider may introduce additional settlement delays.",
+                "status": "unsupported",
+                "supporting_citations": [],
+                "pair_results": [
+                    {
+                        "citation_id": "S1",
+                        "entailment": 0.00967373140156269,
+                        "neutral": 0.9838809967041016,
+                        "contradiction": 0.006445243954658508
+                    }
+                ]
+            }
+        ],
+        "evidence_sufficiency": "not_established",
+        "question_coverage": "not_evaluated",
+        "requires_human_review": true,
+        "review_reasons": [
+            "unsupported_claim_detected",
+            "question_coverage_not_evaluated"
+        ],
+        "automatic_response_allowed": false,
+        "latency_ms": 130.7592
+    },
+    "negative_smoke_checks": [
+        {
+            "claim": "Approved refunds are normally processed within 15 to 20 business days after approval.",
+            "prediction": {
+                "label": "contradiction",
+                "entailment": 0.00021043024025857449,
+                "neutral": 0.015665000304579735,
+                "contradiction": 0.9841246008872986
+            }
+        },
+        {
+            "claim": "Every customer receives a cashback reward of 100 rupees when a refund is approved.",
+            "prediction": {
+                "label": "neutral",
+                "entailment": 0.00011318687029415742,
+                "neutral": 0.9989498257637024,
+                "contradiction": 0.0009369736653752625
+            }
+        }
+    ],
+    "known_limitations": [
+        "NLI thresholds are not calibrated.",
+        "Sentence segmentation is heuristic.",
+        "NLI predictions may be incorrect.",
+        "Question coverage is not evaluated.",
+        "Automatic customer responses are disabled."
+    ]
+}

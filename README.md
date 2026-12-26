@@ -444,3 +444,51 @@ Generated responses are drafts.
 Automatic customer responses remain disabled
 until independent evidence and grounding
 validation is implemented.
+
+## Retrieval-Augmented Generation
+
+SupportIQ implements a policy-grounded customer
+support response generation pipeline.
+
+### Features
+
+- Semantic knowledge retrieval using Qdrant.
+- Structured Gemini response generation.
+- Policy citation resolution.
+- Independent NLI-based claim validation.
+- Hybrid exact-match and semantic grounding.
+- Numerical and policy consistency checks.
+- Prompt injection screening.
+- Sensitive information protection.
+- Human review and safe customer response projection.
+
+### Evaluation
+
+The system includes development evaluation for:
+
+- Grounding precision, recall and F1-score.
+- Response faithfulness.
+- Semantic answer relevance.
+- Reference-based question coverage.
+- Security screening.
+- Warm inference latency.
+
+Evaluation reports are available in docs/evaluation/.
+
+### Safety
+
+Generated responses are internal drafts and
+require human approval before customer release.
+
+Automatic customer responses are disabled.
+
+### Current Limitations
+
+The NLI model may incorrectly reject valid
+paraphrases. Evaluation datasets are limited,
+and security screening does not guarantee
+protection against every prompt injection.
+
+### Main Pipeline
+
+backend.services.rag_pipeline.run_safe_rag_pipeline

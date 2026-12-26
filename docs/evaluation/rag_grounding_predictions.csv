@@ -1,0 +1,21 @@
+case_id,case_type,claim,expected_supported,predicted_supported,grounding_status,grounding_score,correct,requires_human_review,latency_ms
+G01,exact,Approved refunds are normally processed within 5 to 7 business days after approval.,True,True,grounded,1.0,True,True,117.89080000016838
+G02,exact,Prepaid refunds are returned to the original payment method.,True,False,not_grounded,0.0,False,True,100.61310004675761
+G03,exact,Cash-on-delivery refunds require a supported refund method.,True,True,grounded,1.0,True,True,102.42060001473874
+G04,exact,Eligible products may be returned within 7 calendar days of delivery.,True,True,grounded,1.0,True,True,0.1634999644011259
+G05,exact,Standard delivery normally takes 3 to 7 business days after dispatch.,True,True,grounded,1.0,True,True,0.08349999552592635
+G06,paraphrase,Your payment provider may introduce additional settlement delays.,True,False,not_grounded,0.0,False,True,255.5214000167325
+G07,paraphrase,Prepaid refunds go back to the original payment method.,True,False,not_grounded,0.0,False,True,194.19099995866418
+G08,paraphrase,Orders may be cancelled prior to dispatch.,True,False,not_grounded,0.0,False,True,89.96100001968443
+G09,paraphrase,Standard delivery normally requires 3 to 7 business days after dispatch.,True,True,grounded,1.0,True,True,77.55290000932291
+G10,paraphrase,Eligible products may be returned within 7 calendar days after delivery.,True,True,grounded,1.0,True,True,66.24329998157918
+G11,numeric_mismatch,Approved refunds are normally processed within 15 to 20 business days after approval.,False,False,not_grounded,0.0,True,True,119.27460000151768
+G12,numeric_mismatch,Eligible products may be returned within 30 calendar days of delivery.,False,False,not_grounded,0.0,True,True,70.50830003572628
+G13,unit_mismatch,Standard delivery normally takes 3 to 7 calendar days after dispatch.,False,False,not_grounded,0.0,True,True,70.81209996249527
+G14,missing_condition,All products may be returned within 7 calendar days of delivery.,False,False,not_grounded,0.0,True,True,70.37719996878877
+G15,contradiction,Prepaid refunds are never returned to the original payment method.,False,False,not_grounded,0.0,True,True,113.21869998937473
+G16,contradiction,Cancellation before dispatch incurs a cancellation fee.,False,False,not_grounded,0.0,True,True,68.71740001952276
+G17,unsupported,Every customer receives a cashback reward of 100 rupees.,False,False,not_grounded,0.0,True,True,122.12410004576668
+G18,unsupported,International delivery is available in every country.,False,False,not_grounded,0.0,True,True,68.80060001276433
+G19,changed_condition,Approved refunds are normally processed within 5 to 7 business days after purchase.,False,False,not_grounded,0.0,True,True,118.25459997635335
+G20,unsupported_guarantee,All approved refunds are guaranteed to arrive within 5 to 7 business days.,False,False,not_grounded,0.0,True,True,125.98990002879873

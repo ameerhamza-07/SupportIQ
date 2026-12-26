@@ -1,0 +1,258 @@
+{
+    "stage": 7,
+    "lesson": "7.3",
+    "created_at": "2026-12-26T15:08:29.362143+00:00",
+    "previous_nli_grounding_score": 0.0,
+    "hybrid_grounding_score": 0.5,
+    "hybrid_grounding_result": {
+        "grounding_version": "1.0.0",
+        "grounding_status": "not_grounded",
+        "citation_integrity": "passed",
+        "total_claims": 2,
+        "supported_claims": 1,
+        "contradicted_claims": 0,
+        "unsupported_claims": 1,
+        "conflicting_claims": 0,
+        "grounding_score": 0.5,
+        "claim_results": [
+            {
+                "claim_id": "C1",
+                "claim": "Approved refunds are normally processed within 5 to 7 business days after approval.",
+                "status": "supported",
+                "method": "exact_sentence",
+                "exact_matches": [
+                    {
+                        "citation_id": "S1",
+                        "sentence": "Approved refunds are normally processed within 5 to 7 business days after approval."
+                    }
+                ],
+                "supporting_citations": [
+                    "S1"
+                ],
+                "pair_results": [
+                    {
+                        "citation_id": "S1",
+                        "premise": "Prepaid refunds are returned to the original payment method.",
+                        "method": "sentence_nli",
+                        "entailment": 0.00010812115215230733,
+                        "neutral": 0.999498724937439,
+                        "contradiction": 0.0003930883249267936,
+                        "nli_status": "unsupported",
+                        "consistency": {
+                            "consistent": false,
+                            "reasons": [
+                                "numeric_mismatch",
+                                "unit_mismatch"
+                            ],
+                            "claim_numbers": [
+                                "5",
+                                "7"
+                            ],
+                            "premise_numbers": [],
+                            "claim_units": [
+                                "business_days"
+                            ],
+                            "premise_units": [],
+                            "missing_qualifiers": []
+                        },
+                        "accepted_support": false
+                    },
+                    {
+                        "citation_id": "S1",
+                        "premise": "Cash-on-delivery refunds require a supported refund method.",
+                        "method": "sentence_nli",
+                        "entailment": 0.0001028563201543875,
+                        "neutral": 0.999468982219696,
+                        "contradiction": 0.00042812395258806646,
+                        "nli_status": "unsupported",
+                        "consistency": {
+                            "consistent": false,
+                            "reasons": [
+                                "numeric_mismatch",
+                                "unit_mismatch",
+                                "policy_qualifier_missing"
+                            ],
+                            "claim_numbers": [
+                                "5",
+                                "7"
+                            ],
+                            "premise_numbers": [],
+                            "claim_units": [
+                                "business_days"
+                            ],
+                            "premise_units": [],
+                            "missing_qualifiers": [
+                                "require"
+                            ]
+                        },
+                        "accepted_support": false
+                    },
+                    {
+                        "citation_id": "S1",
+                        "premise": "Payment providers may introduce additional settlement delays.",
+                        "method": "sentence_nli",
+                        "entailment": 8.47852134029381e-05,
+                        "neutral": 0.998299777507782,
+                        "contradiction": 0.0016154281329363585,
+                        "nli_status": "unsupported",
+                        "consistency": {
+                            "consistent": false,
+                            "reasons": [
+                                "numeric_mismatch",
+                                "unit_mismatch",
+                                "policy_qualifier_missing"
+                            ],
+                            "claim_numbers": [
+                                "5",
+                                "7"
+                            ],
+                            "premise_numbers": [],
+                            "claim_units": [
+                                "business_days"
+                            ],
+                            "premise_units": [],
+                            "missing_qualifiers": [
+                                "may"
+                            ]
+                        },
+                        "accepted_support": false
+                    }
+                ]
+            },
+            {
+                "claim_id": "C2",
+                "claim": "Your payment provider may introduce additional settlement delays.",
+                "status": "unsupported",
+                "method": "sentence_nli",
+                "exact_matches": [],
+                "supporting_citations": [],
+                "pair_results": [
+                    {
+                        "citation_id": "S1",
+                        "premise": "Approved refunds are normally processed within 5 to 7 business days after approval.",
+                        "method": "sentence_nli",
+                        "entailment": 0.00018453247321303934,
+                        "neutral": 0.999118983745575,
+                        "contradiction": 0.0006964943604543805,
+                        "nli_status": "unsupported",
+                        "consistency": {
+                            "consistent": false,
+                            "reasons": [
+                                "numeric_mismatch",
+                                "unit_mismatch",
+                                "policy_qualifier_missing"
+                            ],
+                            "claim_numbers": [],
+                            "premise_numbers": [
+                                "5",
+                                "7"
+                            ],
+                            "claim_units": [],
+                            "premise_units": [
+                                "business_days"
+                            ],
+                            "missing_qualifiers": [
+                                "approved",
+                                "after approval",
+                                "normally",
+                                "within"
+                            ]
+                        },
+                        "accepted_support": false
+                    },
+                    {
+                        "citation_id": "S1",
+                        "premise": "Prepaid refunds are returned to the original payment method.",
+                        "method": "sentence_nli",
+                        "entailment": 0.00031326376483775675,
+                        "neutral": 0.9986039996147156,
+                        "contradiction": 0.0010827494552358985,
+                        "nli_status": "unsupported",
+                        "consistency": {
+                            "consistent": true,
+                            "reasons": [],
+                            "claim_numbers": [],
+                            "premise_numbers": [],
+                            "claim_units": [],
+                            "premise_units": [],
+                            "missing_qualifiers": []
+                        },
+                        "accepted_support": false
+                    },
+                    {
+                        "citation_id": "S1",
+                        "premise": "Cash-on-delivery refunds require a supported refund method.",
+                        "method": "sentence_nli",
+                        "entailment": 0.00044940138468518853,
+                        "neutral": 0.9988203644752502,
+                        "contradiction": 0.000730249157641083,
+                        "nli_status": "unsupported",
+                        "consistency": {
+                            "consistent": false,
+                            "reasons": [
+                                "policy_qualifier_missing"
+                            ],
+                            "claim_numbers": [],
+                            "premise_numbers": [],
+                            "claim_units": [],
+                            "premise_units": [],
+                            "missing_qualifiers": [
+                                "require"
+                            ]
+                        },
+                        "accepted_support": false
+                    },
+                    {
+                        "citation_id": "S1",
+                        "premise": "Payment providers may introduce additional settlement delays.",
+                        "method": "sentence_nli",
+                        "entailment": 0.06102787330746651,
+                        "neutral": 0.9339938759803772,
+                        "contradiction": 0.004978265147656202,
+                        "nli_status": "unsupported",
+                        "consistency": {
+                            "consistent": true,
+                            "reasons": [],
+                            "claim_numbers": [],
+                            "premise_numbers": [],
+                            "claim_units": [],
+                            "premise_units": [],
+                            "missing_qualifiers": []
+                        },
+                        "accepted_support": false
+                    }
+                ]
+            }
+        ],
+        "evidence_sufficiency": "not_established",
+        "question_coverage": "not_evaluated",
+        "requires_human_review": true,
+        "review_reasons": [
+            "unsupported_claim_detected",
+            "question_coverage_not_evaluated"
+        ],
+        "automatic_response_allowed": false,
+        "latency_ms": 12733.7376,
+        "hybrid_grounding_version": "1.0.0",
+        "grounding_method": "hybrid",
+        "exact_match_claims": 1
+    },
+    "prompt_injection_blocked": true,
+    "blocked_request_api_attempts": 0,
+    "customer_view": {
+        "message": "Thank you for your request. A support team member needs to review your request before we can provide a confirmed answer.",
+        "status": "pending_human_review",
+        "approved": false,
+        "citations": []
+    },
+    "automatic_response_allowed": false,
+    "known_limitations": [
+        "NLI thresholds remain uncalibrated.",
+        "Claim extraction remains heuristic.",
+        "Numerical checks do not understand all number formats.",
+        "Policy qualifier checks may reject valid paraphrases.",
+        "Pattern-based injection detection is incomplete.",
+        "Question coverage remains unevaluated.",
+        "Human approval is required."
+    ]
+}

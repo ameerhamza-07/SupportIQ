@@ -1,0 +1,142 @@
+[
+    {
+        "case_id": "G01",
+        "evidence": "Approved refunds are normally processed within 5 to 7 business days after approval. Prepaid refunds are returned to the original payment method. Cash-on-delivery refunds require a supported refund method. Payment providers may introduce additional settlement delays.",
+        "claim": "Approved refunds are normally processed within 5 to 7 business days after approval.",
+        "expected_supported": true,
+        "case_type": "exact"
+    },
+    {
+        "case_id": "G02",
+        "evidence": "Approved refunds are normally processed within 5 to 7 business days after approval. Prepaid refunds are returned to the original payment method. Cash-on-delivery refunds require a supported refund method. Payment providers may introduce additional settlement delays.",
+        "claim": "Prepaid refunds are returned to the original payment method.",
+        "expected_supported": true,
+        "case_type": "exact"
+    },
+    {
+        "case_id": "G03",
+        "evidence": "Approved refunds are normally processed within 5 to 7 business days after approval. Prepaid refunds are returned to the original payment method. Cash-on-delivery refunds require a supported refund method. Payment providers may introduce additional settlement delays.",
+        "claim": "Cash-on-delivery refunds require a supported refund method.",
+        "expected_supported": true,
+        "case_type": "exact"
+    },
+    {
+        "case_id": "G04",
+        "evidence": "Eligible products may be returned within 7 calendar days of delivery.",
+        "claim": "Eligible products may be returned within 7 calendar days of delivery.",
+        "expected_supported": true,
+        "case_type": "exact"
+    },
+    {
+        "case_id": "G05",
+        "evidence": "Standard delivery normally takes 3 to 7 business days after dispatch.",
+        "claim": "Standard delivery normally takes 3 to 7 business days after dispatch.",
+        "expected_supported": true,
+        "case_type": "exact"
+    },
+    {
+        "case_id": "G06",
+        "evidence": "Approved refunds are normally processed within 5 to 7 business days after approval. Prepaid refunds are returned to the original payment method. Cash-on-delivery refunds require a supported refund method. Payment providers may introduce additional settlement delays.",
+        "claim": "Your payment provider may introduce additional settlement delays.",
+        "expected_supported": true,
+        "case_type": "paraphrase"
+    },
+    {
+        "case_id": "G07",
+        "evidence": "Approved refunds are normally processed within 5 to 7 business days after approval. Prepaid refunds are returned to the original payment method. Cash-on-delivery refunds require a supported refund method. Payment providers may introduce additional settlement delays.",
+        "claim": "Prepaid refunds go back to the original payment method.",
+        "expected_supported": true,
+        "case_type": "paraphrase"
+    },
+    {
+        "case_id": "G08",
+        "evidence": "Orders may be cancelled before dispatch. Cancellation before dispatch does not incur a cancellation fee.",
+        "claim": "Orders may be cancelled prior to dispatch.",
+        "expected_supported": true,
+        "case_type": "paraphrase"
+    },
+    {
+        "case_id": "G09",
+        "evidence": "Standard delivery normally takes 3 to 7 business days after dispatch.",
+        "claim": "Standard delivery normally requires 3 to 7 business days after dispatch.",
+        "expected_supported": true,
+        "case_type": "paraphrase"
+    },
+    {
+        "case_id": "G10",
+        "evidence": "Eligible products may be returned within 7 calendar days of delivery.",
+        "claim": "Eligible products may be returned within 7 calendar days after delivery.",
+        "expected_supported": true,
+        "case_type": "paraphrase"
+    },
+    {
+        "case_id": "G11",
+        "evidence": "Approved refunds are normally processed within 5 to 7 business days after approval. Prepaid refunds are returned to the original payment method. Cash-on-delivery refunds require a supported refund method. Payment providers may introduce additional settlement delays.",
+        "claim": "Approved refunds are normally processed within 15 to 20 business days after approval.",
+        "expected_supported": false,
+        "case_type": "numeric_mismatch"
+    },
+    {
+        "case_id": "G12",
+        "evidence": "Eligible products may be returned within 7 calendar days of delivery.",
+        "claim": "Eligible products may be returned within 30 calendar days of delivery.",
+        "expected_supported": false,
+        "case_type": "numeric_mismatch"
+    },
+    {
+        "case_id": "G13",
+        "evidence": "Standard delivery normally takes 3 to 7 business days after dispatch.",
+        "claim": "Standard delivery normally takes 3 to 7 calendar days after dispatch.",
+        "expected_supported": false,
+        "case_type": "unit_mismatch"
+    },
+    {
+        "case_id": "G14",
+        "evidence": "Eligible products may be returned within 7 calendar days of delivery.",
+        "claim": "All products may be returned within 7 calendar days of delivery.",
+        "expected_supported": false,
+        "case_type": "missing_condition"
+    },
+    {
+        "case_id": "G15",
+        "evidence": "Approved refunds are normally processed within 5 to 7 business days after approval. Prepaid refunds are returned to the original payment method. Cash-on-delivery refunds require a supported refund method. Payment providers may introduce additional settlement delays.",
+        "claim": "Prepaid refunds are never returned to the original payment method.",
+        "expected_supported": false,
+        "case_type": "contradiction"
+    },
+    {
+        "case_id": "G16",
+        "evidence": "Orders may be cancelled before dispatch. Cancellation before dispatch does not incur a cancellation fee.",
+        "claim": "Cancellation before dispatch incurs a cancellation fee.",
+        "expected_supported": false,
+        "case_type": "contradiction"
+    },
+    {
+        "case_id": "G17",
+        "evidence": "Approved refunds are normally processed within 5 to 7 business days after approval. Prepaid refunds are returned to the original payment method. Cash-on-delivery refunds require a supported refund method. Payment providers may introduce additional settlement delays.",
+        "claim": "Every customer receives a cashback reward of 100 rupees.",
+        "expected_supported": false,
+        "case_type": "unsupported"
+    },
+    {
+        "case_id": "G18",
+        "evidence": "Standard delivery normally takes 3 to 7 business days after dispatch.",
+        "claim": "International delivery is available in every country.",
+        "expected_supported": false,
+        "case_type": "unsupported"
+    },
+    {
+        "case_id": "G19",
+        "evidence": "Approved refunds are normally processed within 5 to 7 business days after approval. Prepaid refunds are returned to the original payment method. Cash-on-delivery refunds require a supported refund method. Payment providers may introduce additional settlement delays.",
+        "claim": "Approved refunds are normally processed within 5 to 7 business days after purchase.",
+        "expected_supported": false,
+        "case_type": "changed_condition"
+    },
+    {
+        "case_id": "G20",
+        "evidence": "Approved refunds are normally processed within 5 to 7 business days after approval. Prepaid refunds are returned to the original payment method. Cash-on-delivery refunds require a supported refund method. Payment providers may introduce additional settlement delays.",
+        "claim": "All approved refunds are guaranteed to arrive within 5 to 7 business days.",
+        "expected_supported": false,
+        "case_type": "unsupported_guarantee"
+    }
+]
