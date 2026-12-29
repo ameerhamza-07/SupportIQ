@@ -497,3 +497,7 @@ backend.services.rag_pipeline.run_safe_rag_pipeline
 ## Stage 8: FastAPI backend and security
 
 Local single-worker HTTP API with agent/customer integration keys, bounded requests and mandatory human approval. See [API setup, security and limitations](docs/api_security.md).
+
+## Stage 9 — Database and human review
+
+See [database workflow and manual review](docs/database_workflow.md).

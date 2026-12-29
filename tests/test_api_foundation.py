@@ -43,6 +43,13 @@ class APIFoundationTests(unittest.TestCase):
         self.assertEqual(set(response.json()["paths"]), {
             "/", "/health", "/api/v1/info",
             "/api/v1/tickets/analyze", "/api/v1/support/respond",
+            "/api/v1/tickets", "/api/v1/tickets/{ticket_id}",
+            "/api/v1/tickets/{ticket_id}/messages",
+            "/api/v1/tickets/{ticket_id}/status",
+            "/api/v1/tickets/{ticket_id}/messages/{message_id}/drafts",
+            "/api/v1/reviews", "/api/v1/reviews/{draft_id}",
+            "/api/v1/reviews/{draft_id}/decision",
+            "/api/v1/reviews/{draft_id}/approved-response",
         })
 
     def test_query_normalization(self):

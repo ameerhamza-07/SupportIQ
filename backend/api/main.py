@@ -63,7 +63,13 @@ def create_app(settings: APISettings | None = None) -> FastAPI:
 
     from backend.api.service_routes import router
 
+    from backend.api.ticket_routes import router as ticket_router
+
     app.include_router(router)
+    from backend.api.review_routes import router as review_router
+
+    app.include_router(ticket_router)
+    app.include_router(review_router)
     return app
 
 
