@@ -501,3 +501,12 @@ Local single-worker HTTP API with agent/customer integration keys, bounded reque
 ## Stage 9 — Database and human review
 
 See [database workflow and manual review](docs/database_workflow.md).
+
+<!-- supportiq-stage10-start -->
+## Stage 10 — Agent frontend
+
+React, Vite and Tailwind provide an authenticated ticket workspace, message history,
+explicit AI drafts, manual approval/rejection and approved-only response retrieval.
+See [frontend workflow and local verification](docs/frontend_workflow.md).
+The shared agent-key interface is localhost-only. No automatic responses are sent.
+<!-- supportiq-stage10-end -->
