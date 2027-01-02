@@ -3,7 +3,7 @@
 Local topology is in compose.yaml. Cloud VM topology is in compose.cloud.yaml.
 The cloud demo has a fresh isolated PostgreSQL 17 database (not the Windows DB),
 read-only reviewed artifacts, a separate cache volume, existing app images, and
-private HTTPS via Tailscale Serve. No automatic responses. No credentials in Git.
+HTTPS initially via Tailscale Serve, with public demonstration access via Funnel. No automatic responses. No credentials in Git.
 
 ## Local
 Start Docker Desktop and the Windows PostgreSQL service; use the original Compose
@@ -40,8 +40,98 @@ Database role is non-superuser. Repeat startup without regenerating secrets.
 Use the notebook's HTTPS checks, then manually validate one synthetic ticket
 analysis; optional one deliberately requested draft only if quota permits.
 Keep backups of the cloud demo DB if valuable; no local data was imported.
-This is a single-VM private portfolio deployment, not HA or a public SaaS.
+This is a single-VM demonstration deployment, not HA or a production SaaS.
 Dedicated managed database, per-user identity, production secret manager,
 backups tested by restore, public exposure review and monitoring are future work.
 A stopped VM may still incur charges; check billing and remove only deliberate
 disposable cloud resources after preserving desired data.
+
+## Final Azure deployment
+
+SupportIQ is an on-demand, agent-facing AI customer support
+copilot deployed for educational and interview demonstrations.
+
+### Infrastructure
+
+| Component | Configuration |
+|---|---|
+| Cloud provider | Microsoft Azure for Students |
+| Region | Central India |
+| VM | Standard B2as v2 |
+| CPU | 2 vCPUs |
+| Memory | 8 GiB |
+| Storage | 64 GiB Standard SSD |
+| OS | Ubuntu 24.04 LTS |
+| Backend | FastAPI |
+| Frontend | React and nginx |
+| Database | PostgreSQL 17 |
+| Vector database | Qdrant Cloud |
+| LLM | Gemini |
+| Orchestration | Docker Compose |
+| HTTPS | Tailscale Funnel |
+
+### Deployment validation
+
+- CPU-only Docker builds passed.
+- Backend image: 2244.5 MiB.
+- Frontend image: 86.3 MiB.
+- PostgreSQL schema initialization passed.
+- All three cloud containers reported healthy.
+- HTTPS and authenticated database access passed.
+- Nine unauthorized API endpoint checks returned HTTP 401.
+- A live synthetic refund ticket produced a grounded AI draft.
+- Mandatory human review was enforced.
+- Tailscale Funnel reported active public HTTPS.
+- External access and ingress validation were reported completed.
+- Prior automated regression baseline: 632 passing tests
+  and 11 Python subtests.
+
+### Resource measurements
+
+- Local sampled inference container peak: 2987.2 MiB.
+- Azure backend post-inference memory: 804.5 MiB.
+- Azure frontend memory: 3.65 MiB.
+- Azure PostgreSQL memory: 30.2 MiB.
+- Available Azure RAM: 6.3 GiB.
+- Available disk space: approximately 54 GiB.
+
+The Azure memory measurements are snapshots, not peak-load
+benchmarks or concurrent-user capacity guarantees.
+
+### Security
+
+- Separate cloud-only runtime credentials.
+- API-key authentication.
+- Authenticated rate limit of 10 requests/minute per role.
+- Maximum concurrent protected requests: 1.
+- Request body limit: 128 KiB.
+- nginx ingress throttling.
+- Mandatory human approval.
+- Automatic replies disabled.
+- Internal backend and PostgreSQL ports.
+
+### Live demonstration workflow
+
+1. Start supportiq-vm in Azure Portal.
+2. Wait for Docker containers and Tailscale Funnel to start.
+3. Open SupportIQ in a browser.
+4. Enter the cloud Agent API key privately.
+5. Demonstrate classification, RAG and human review.
+6. Stop and deallocate the Azure VM after the demonstration.
+
+Visitors do not require Tailscale when Funnel is active.
+Tailscale must remain running on the Azure VM.
+
+Public-mode Compose operations must include both
+compose.cloud.yaml and compose.public.yaml.
+
+### Limitations
+
+- Single-VM deployment.
+- No guaranteed continuous availability.
+- No production-scale load testing.
+- No restore-tested production backup system.
+- No customer-facing frontend.
+- No autonomous customer replies.
+- Storage and applicable networking charges may continue
+  while the VM is deallocated.
