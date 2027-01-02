@@ -1,0 +1,26 @@
+.demo-shell {display:grid;grid-template-columns:240px minmax(0,1fr);min-height:100vh}
+.demo-shell main {min-width:0}
+.demo-shell nav {display:grid;gap:6px}
+.demo-shell .nav-link {width:100%;text-align:left;border:0}
+.demo-content {display:grid;gap:18px;max-width:1450px;margin:auto}
+.demo-content h1 {font-size:clamp(25px,3vw,36px);font-weight:700;letter-spacing:-.035em;line-height:1.2;margin:0}
+.demo-content h2 {font-size:19px;font-weight:700;margin:0 0 10px}
+.demo-content h3 {font-size:13px;font-weight:700;margin:8px 0 0}
+.demo-banner {border:1px solid #bfe5dc;background:#e9f5f2;border-radius:10px;padding:15px;color:#155e54;font-size:13px}
+.demo-banner p {margin-top:4px;line-height:1.5}
+.demo-stats {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.demo-workspace {display:grid;grid-template-columns:minmax(205px, .7fr) minmax(0,2fr);gap:16px;align-items:start}
+.demo-list {padding:18px}
+.ticket-select {display:grid;gap:5px;width:100%;text-align:left;border:1px solid #e3e9ef;border-radius:8px;padding:12px;margin-top:10px;background:white;overflow-wrap:anywhere}
+.ticket-select span,.ticket-select small {font-size:11px;color:#62728a}
+.ticket-select strong {font-size:13px}
+.ticket-select.chosen {border-color:#199487;background:#e9f5f4}
+.demo-content .workflow-panel {display:grid;gap:12px}
+.demo-content .workflow-panel p {line-height:1.6}
+.demo-heading {display:flex;justify-content:space-between;align-items:start;gap:10px;flex-wrap:wrap}
+.demo-heading h2 {margin:0}
+.demo-actions {display:flex;gap:8px;flex-wrap:wrap}
+.demo-metric-grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.demo-metric-grid .metric strong {font-size:27px}
+@media(max-width:900px){.demo-shell{grid-template-columns:1fr}.demo-shell .sidebar{gap:12px}.demo-shell nav{display:flex;flex-wrap:wrap}.demo-shell .nav-link{width:auto}.demo-workspace{grid-template-columns:1fr}.demo-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:10px}.demo-list h2{grid-column:1/-1}.ticket-select{margin:0}}
+@media(max-width:520px){.demo-stats{grid-template-columns:1fr}.demo-content{padding:16px}.demo-shell .topbar{padding:12px}.demo-list{grid-template-columns:1fr}}

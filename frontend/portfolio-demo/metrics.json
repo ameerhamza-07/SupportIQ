@@ -1,0 +1,47 @@
+[
+  {
+    "label": "Intent accuracy",
+    "display": "83.95%",
+    "context": "Independent holdout; 81 ID samples"
+  },
+  {
+    "label": "Macro F1",
+    "display": "81.74%",
+    "context": "Independent holdout"
+  },
+  {
+    "label": "Selective accuracy",
+    "display": "100.00%",
+    "context": "40 accepted predictions; 49.38% coverage"
+  },
+  {
+    "label": "In-domain coverage",
+    "display": "49.38%",
+    "context": "81 ID holdout samples"
+  },
+  {
+    "label": "OOD rejection",
+    "display": "100.00%",
+    "context": "30 OOD holdout samples"
+  },
+  {
+    "label": "Grounding precision",
+    "display": "100.00%",
+    "context": "20 cases; 6 true positives, 0 false positives"
+  },
+  {
+    "label": "Grounding recall",
+    "display": "60.00%",
+    "context": "20 cases; 4 false negatives"
+  },
+  {
+    "label": "Safety accuracy",
+    "display": "93.33%",
+    "context": "14 of 15 cases; small evaluation"
+  },
+  {
+    "label": "Unsafe detection",
+    "display": "100.00%",
+    "context": "8 unsafe cases; none missed in this set"
+  }
+]
