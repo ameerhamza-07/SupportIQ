@@ -1,6 +1,9 @@
 # SupportIQ — AI Customer Support Copilot
 
 **[Try the interactive portfolio](https://ameerhamza-07.github.io/SupportIQ/)** · [Architecture](docs/final_architecture.md) · [Deployment guide](deployment/README.md) · [Evaluation evidence](docs/evaluation/stage12_lesson1_report.json)
+**[Live AI Application](https://supportiq-vm.tailb34632.ts.net/)**
+— Available on request when the Azure VM is running.
+Agent API authentication required.
 
 SupportIQ is an end-to-end, agent-facing AI engineering project that classifies support tickets, assesses sentiment and urgency, retrieves relevant policy evidence, and generates grounded response drafts for human review. It combines traditional machine learning, transformer embeddings, vector search, retrieval-augmented generation (RAG), and an authenticated full-stack application.
 
