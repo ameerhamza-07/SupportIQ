@@ -510,3 +510,21 @@ explicit AI drafts, manual approval/rejection and approved-only response retriev
 See [frontend workflow and local verification](docs/frontend_workflow.md).
 The shared agent-key interface is localhost-only. No automatic responses are sent.
 <!-- supportiq-stage10-end -->
+
+## Cloud Deployment
+
+SupportIQ has been deployed on Microsoft Azure using Docker
+and Docker Compose.
+
+- CPU-only Linux VM with 2 vCPUs and 8 GiB RAM.
+- FastAPI backend and React frontend.
+- Persistent PostgreSQL database.
+- Qdrant Cloud and Gemini integration.
+- Public HTTPS through Tailscale Funnel.
+- API-key authentication and mandatory human approval.
+- On-demand availability for live demonstrations.
+
+The application is an agent-facing AI customer support
+copilot, not an autonomous customer-facing chatbot.
+
+[Deployment documentation](deployment/README.md)

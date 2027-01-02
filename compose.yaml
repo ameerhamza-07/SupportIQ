@@ -1,0 +1,89 @@
+name: supportiq-local
+
+services:
+  backend:
+    image: supportiq-backend:stage11.1
+    build:
+      context: .
+      dockerfile: Dockerfile
+    pull_policy: never
+    init: true
+    restart: unless-stopped
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    environment:
+      SUPPORTIQ_DB_HOST: host.docker.internal
+      SUPPORTIQ_CORS_ORIGINS: "http://127.0.0.1:8080,http://localhost:8080"
+    volumes:
+      - type: bind
+        source: ./.env
+        target: /app/.env
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./models
+        target: /app/models
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./data
+        target: /app/data
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./knowledge_base
+        target: /app/knowledge_base
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: bind
+        source: ./docs
+        target: /app/docs
+        read_only: true
+        bind:
+          create_host_path: false
+      - type: volume
+        source: hf_cache
+        target: /home/supportiq/.cache/huggingface
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3).close()"]
+      interval: 15s
+      timeout: 5s
+      start_period: 30s
+      retries: 4
+    networks: [app]
+
+  frontend:
+    image: supportiq-frontend:stage11.1
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    pull_policy: never
+    init: true
+    restart: unless-stopped
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8080:8080"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/health"]
+      interval: 15s
+      timeout: 5s
+      start_period: 15s
+      retries: 4
+    networks: [app]
+
+networks:
+  app:
+    driver: bridge
+
+volumes:
+  hf_cache:
+    external: true
+    name: supportiq-hf-cache

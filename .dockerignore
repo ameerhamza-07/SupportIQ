@@ -1,0 +1,21 @@
+# Allow-list source and generated dependency specifications only.
+**
+!requirements.docker.txt
+!requirements.docker-constraints.txt
+!requirements.docker-torch.txt
+!backend/
+!backend/**
+!scripts/
+!scripts/init_database.py
+# Defense in depth: no private configuration, keys, caches or compiled files.
+**/.env*
+**/*.pem
+**/*.key
+**/*.p12
+**/*.pfx
+**/*credentials*.json
+**/__pycache__/**
+**/*.pyc
+**/.git/**
+**/.venv/**
+**/node_modules/**

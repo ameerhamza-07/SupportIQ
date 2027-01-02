@@ -1,0 +1,98 @@
+name: supportiq-cloud
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_DB: supportiq
+      POSTGRES_PASSWORD_FILE: /run/secrets/admin_password
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./secrets/admin_password:/run/secrets/admin_password:ro
+      - ./secrets/app_password:/run/secrets/app_password:ro
+      - ./deployment/init_cloud_db.sh:/docker-entrypoint-initdb.d/10-app-role.sh:ro
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres", "-d", "supportiq"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 30s
+    networks: [dbnet]
+
+  backend:
+    image: supportiq-backend:stage11.1
+    pull_policy: never
+    init: true
+    restart: unless-stopped
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      SUPPORTIQ_DB_HOST: db
+    volumes:
+      - type: bind
+        source: ./secrets/backend.env
+        target: /app/.env
+        read_only: true
+        bind: {create_host_path: false}
+      - type: bind
+        source: ./models
+        target: /app/models
+        read_only: true
+        bind: {create_host_path: false}
+      - type: bind
+        source: ./data
+        target: /app/data
+        read_only: true
+        bind: {create_host_path: false}
+      - type: bind
+        source: ./knowledge_base
+        target: /app/knowledge_base
+        read_only: true
+        bind: {create_host_path: false}
+      - type: bind
+        source: ./docs
+        target: /app/docs
+        read_only: true
+        bind: {create_host_path: false}
+      - hf_cache:/home/supportiq/.cache/huggingface
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3).close()"]
+      interval: 15s
+      timeout: 5s
+      retries: 4
+      start_period: 30s
+    networks: [app, dbnet]
+
+  frontend:
+    image: supportiq-frontend:stage11.1
+    pull_policy: never
+    init: true
+    restart: unless-stopped
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports: ["127.0.0.1:8080:8080"]
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/health"]
+      interval: 15s
+      timeout: 5s
+      retries: 4
+      start_period: 15s
+    networks: [app]
+
+networks:
+  app:
+    driver: bridge
+  dbnet:
+    internal: true
+
+volumes:
+  pgdata:
+  hf_cache:
