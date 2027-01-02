@@ -1,0 +1,1569 @@
+{
+  "lesson": "12.1",
+  "generated_at_utc": "2027-01-02T09:17:59.256470+00:00",
+  "git_commit": "5c67ce6",
+  "evidence_inventory": [
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "status": "numeric_evidence",
+      "sha256": "31ccaafcc432e9bf59cbd9446bb00345e560f2d9cf2f5bdf7ab349b4d6fe589e",
+      "numeric_metrics": 27
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "status": "numeric_evidence",
+      "sha256": "d1ba3c8fb0435041feceee10678290c376cb5b667d71440808bb8646c157d042",
+      "numeric_metrics": 35
+    },
+    {
+      "group": "retrieval",
+      "source": "retrieval_evaluation_report.json",
+      "status": "numeric_evidence",
+      "sha256": "6d1fd56031af8483ea57a0e231dbf79eb17ccf0b66af1ef516a910da67401a6d",
+      "numeric_metrics": 12
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "status": "numeric_evidence",
+      "sha256": "2f312b3f314bb6d4fcb595f5f67e10affd39f71d36492be07b8d335f502ea780",
+      "numeric_metrics": 14
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "status": "numeric_evidence",
+      "sha256": "4df9efba57a08541f42079b0d2946eaf11e0d044c25e2968b1a60f8c8c7b0a30",
+      "numeric_metrics": 28
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "status": "numeric_evidence",
+      "sha256": "eec60b6b493b1c54febcadb95ef6bbfa5a703929367a8532608353ea6e0cfba8",
+      "numeric_metrics": 34
+    },
+    {
+      "group": "grounding_safety",
+      "source": "grounding_evaluation.json",
+      "status": "numeric_evidence",
+      "sha256": "aaa5ac01a1fce1ef92a4582530f0055d0530fe60eea2ffada7a059d2d9c1d778",
+      "numeric_metrics": 13
+    },
+    {
+      "group": "grounding_safety",
+      "source": "guardrail_evaluation.json",
+      "status": "numeric_evidence",
+      "sha256": "d76c80da22a48ff196fed8fb49786f6db44f0fd32c2c8af953c4709abb1a17b9",
+      "numeric_metrics": 12
+    },
+    {
+      "group": "retrieval",
+      "source": "ann_benchmark_results.csv",
+      "status": "numeric_evidence",
+      "sha256": "f1c1b2c5ab399090ebb14c7b1b73e507a3df3d9040eadbd18ad3b857f4378932"
+    },
+    {
+      "group": "retrieval",
+      "source": "ann_reliability_results.csv",
+      "status": "no_selected_numeric_columns",
+      "sha256": "1057e504a29a5dea7af08e4f1926094f3cd41e298c7c807a369ff913a4a7b65f"
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_method_comparison.csv",
+      "status": "numeric_evidence",
+      "sha256": "9de1f07c84194f9b1395d3d3e756bc47b8587c3f900c6571825dec48ae133940"
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_category_filter_results.csv",
+      "status": "numeric_evidence",
+      "sha256": "993c89c718f441ea578cf394d7d2b7d9c3beea6d01423eda944318d95a460fba"
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_retrieval_results.csv",
+      "status": "numeric_evidence",
+      "sha256": "99605a7d8ff519aac53b2905d48ad57c38e30c13b8cd3cc7aaa9716144b8289d"
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_extended_results.csv",
+      "status": "numeric_evidence",
+      "sha256": "3803d03e2285c25e16644d4103471dc9cb946ec941dc5070e991fde6877ea658"
+    },
+    {
+      "group": "retrieval",
+      "source": "metadata_filter_results.csv",
+      "status": "numeric_evidence",
+      "sha256": "adbe06f66bf34e951c1b140774b0c7b0e39f80629f63bb77269a1ec27328e02a"
+    },
+    {
+      "group": "retrieval",
+      "source": "production_retrieval_smoke_test.csv",
+      "status": "numeric_evidence",
+      "sha256": "a88727c010d33cbd13d82c9b96e7551cb844e68ef09a0d910f26e248701888ad"
+    },
+    {
+      "group": "retrieval",
+      "source": "unsupported_knowledge_results.csv",
+      "status": "no_selected_numeric_columns",
+      "sha256": "6cb37a1752b109308c5979c7bbcd0c1c682aba9d041e28982c772810bafd0657"
+    }
+  ],
+  "json_numeric_metrics": [
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "stage",
+      "value": 4
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "id_samples",
+      "value": 81
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "ood_samples",
+      "value": 30
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "thresholds.min_confidence",
+      "value": 0.8
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "thresholds.min_margin",
+      "value": 0.0
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "thresholds.max_entropy",
+      "value": 0.3
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "thresholds.min_similarity",
+      "value": 0.5
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "development_metrics.Intent Accuracy",
+      "value": 0.8296296296296296
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "development_metrics.Macro F1",
+      "value": 0.8222
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "development_metrics.ID Coverage",
+      "value": 0.562962962962963
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "development_metrics.Selective Accuracy",
+      "value": 0.9605263157894737
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "development_metrics.OOD FAR",
+      "value": 0.04
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "development_metrics.OOD Rejection",
+      "value": 0.96
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "holdout_metrics.Intent Accuracy",
+      "value": 0.8395061728395061
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "holdout_metrics.Macro F1",
+      "value": 0.8173721340388006
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "holdout_metrics.ID Coverage",
+      "value": 0.49382716049382713
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "holdout_metrics.Selective Accuracy",
+      "value": 1.0
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "holdout_metrics.OOD FAR",
+      "value": 0.0
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "holdout_metrics.OOD Rejection",
+      "value": 1.0
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "latency_metrics.Requests",
+      "value": 111.0
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "latency_metrics.Mean (ms)",
+      "value": 28.61864055162883
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "latency_metrics.Minimum (ms)",
+      "value": 22.943200077861547
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "latency_metrics.P50 (ms)",
+      "value": 26.781300082802773
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "latency_metrics.P95 (ms)",
+      "value": 39.29455019533634
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "latency_metrics.P99 (ms)",
+      "value": 48.5420398414135
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "latency_metrics.Maximum (ms)",
+      "value": 49.48389995843172
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "latency_metrics.Sequential Throughput (requests/sec)",
+      "value": 34.942260733733036
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "stage",
+      "value": 5
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "embedding_dimension",
+      "value": 384
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "ticket_collection_points",
+      "value": 16879
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "knowledge_collection_points",
+      "value": 51
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "knowledge_documents",
+      "value": 11
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "covered_intents",
+      "value": 27
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "retrieval_configuration.context_size",
+      "value": 3
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "retrieval_configuration.candidate_pool_size",
+      "value": 10
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "retrieval_configuration.similar_ticket_count",
+      "value": 5
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "retrieval_configuration.max_attempts",
+      "value": 2
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "retrieval_configuration.base_retry_delay",
+      "value": 0.5
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "retrieval_configuration.max_retry_delay",
+      "value": 2.0
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "retrieval_configuration.max_query_characters",
+      "value": 10000
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "previous_benchmark_results.evaluation_queries",
+      "value": 185
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "previous_benchmark_results.cloud_requests",
+      "value": 925
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "previous_benchmark_results.cloud_exact_recall_at_10",
+      "value": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "previous_benchmark_results.ann_ef_256_recall_at_10",
+      "value": 0.987568
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "previous_benchmark_results.ann_ef_256_recall_at_1",
+      "value": 0.978378
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "previous_benchmark_results.local_exact_mean_latency_ms",
+      "value": 6.8992
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "previous_benchmark_results.cloud_exact_mean_latency_ms",
+      "value": 243.073302
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "previous_benchmark_results.knowledge_evaluation_queries",
+      "value": 45
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "previous_benchmark_results.dense_recall_at_3",
+      "value": 0.922222
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "previous_benchmark_results.dense_mrr_at_3",
+      "value": 0.862963
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "previous_benchmark_results.dense_ndcg_at_3",
+      "value": 0.86905
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "previous_benchmark_results.complete_evidence_at_3",
+      "value": 0.911111
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "previous_benchmark_results.category_filtered_recall_at_3",
+      "value": 0.677778
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "production_validation.queries",
+      "value": 10
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "production_validation.latency_metrics.requests",
+      "value": 10.0
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "production_validation.latency_metrics.mean_ms",
+      "value": 434.1663500000001
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "production_validation.latency_metrics.minimum_ms",
+      "value": 311.7842
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "production_validation.latency_metrics.p50_ms",
+      "value": 398.35569999999996
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "production_validation.latency_metrics.p95_ms",
+      "value": 667.3208299999997
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "production_validation.latency_metrics.p99_ms",
+      "value": 803.4053660000001
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "production_validation.latency_metrics.maximum_ms",
+      "value": 837.4265
+    },
+    {
+      "group": "retrieval",
+      "source": "stage5_final_report.json",
+      "metric_path": "production_validation.latency_metrics.sequential_throughput",
+      "value": 2.3032646357784285
+    },
+    {
+      "group": "retrieval",
+      "source": "retrieval_evaluation_report.json",
+      "metric_path": "ticket_points",
+      "value": 16879
+    },
+    {
+      "group": "retrieval",
+      "source": "retrieval_evaluation_report.json",
+      "metric_path": "knowledge_points",
+      "value": 51
+    },
+    {
+      "group": "retrieval",
+      "source": "retrieval_evaluation_report.json",
+      "metric_path": "ticket_benchmark_queries",
+      "value": 185
+    },
+    {
+      "group": "retrieval",
+      "source": "retrieval_evaluation_report.json",
+      "metric_path": "knowledge_evaluation_queries",
+      "value": 45
+    },
+    {
+      "group": "retrieval",
+      "source": "retrieval_evaluation_report.json",
+      "metric_path": "unsupported_knowledge_queries",
+      "value": 15
+    },
+    {
+      "group": "retrieval",
+      "source": "retrieval_evaluation_report.json",
+      "metric_path": "collection_index_state.points",
+      "value": 16879
+    },
+    {
+      "group": "retrieval",
+      "source": "retrieval_evaluation_report.json",
+      "metric_path": "collection_index_state.indexed_vectors",
+      "value": 13440
+    },
+    {
+      "group": "retrieval",
+      "source": "retrieval_evaluation_report.json",
+      "metric_path": "collection_index_state.segments",
+      "value": 2
+    },
+    {
+      "group": "retrieval",
+      "source": "retrieval_evaluation_report.json",
+      "metric_path": "collection_index_state.top_k",
+      "value": 10
+    },
+    {
+      "group": "retrieval",
+      "source": "retrieval_evaluation_report.json",
+      "metric_path": "selected_configuration.knowledge_top_k",
+      "value": 3
+    },
+    {
+      "group": "retrieval",
+      "source": "retrieval_evaluation_report.json",
+      "metric_path": "selected_configuration.knowledge_candidate_k",
+      "value": 10
+    },
+    {
+      "group": "retrieval",
+      "source": "retrieval_evaluation_report.json",
+      "metric_path": "selected_configuration.rrf_constant",
+      "value": 60
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "metric_path": "stage",
+      "value": 6
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "metric_path": "production_smoke_test.attempts",
+      "value": 1
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "metric_path": "production_smoke_test.latency_ms",
+      "value": 5764.1668
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "metric_path": "production_smoke_test.usage.input_tokens",
+      "value": 630
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "metric_path": "production_smoke_test.usage.output_tokens",
+      "value": 87
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "metric_path": "production_smoke_test.usage.total_tokens",
+      "value": 717
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "metric_path": "service_configuration.max_input_tokens",
+      "value": 4096
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "metric_path": "service_configuration.max_output_tokens",
+      "value": 512
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "metric_path": "service_configuration.max_evidence_chunks",
+      "value": 3
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "metric_path": "service_configuration.max_attempts",
+      "value": 3
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "metric_path": "service_configuration.base_retry_delay",
+      "value": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "metric_path": "service_configuration.max_retry_delay",
+      "value": 4.0
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "metric_path": "service_configuration.jitter_seconds",
+      "value": 0.25
+    },
+    {
+      "group": "retrieval",
+      "source": "stage6_evaluation.json",
+      "metric_path": "service_configuration.schema_token_reserve",
+      "value": 512
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "document_count",
+      "value": 11
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "category_count",
+      "value": 11
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "covered_intents",
+      "value": 27
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "chunk_count",
+      "value": 51
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "embedding_dimension",
+      "value": 384
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "maximum_chunk_tokens",
+      "value": 72
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "chunking_duration_seconds",
+      "value": 0.04516000000148779
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "embedding_duration_seconds",
+      "value": 0.6236253999995824
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "upload_duration_seconds",
+      "value": 2.205978599999071
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "verified_points",
+      "value": 51
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "maximum_vector_error",
+      "value": 7.324790968210593e-09
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "ticket_points",
+      "value": 16879
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "knowledge_points",
+      "value": 51
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "indexed_vectors",
+      "value": 0
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "retrieval_metrics.Queries",
+      "value": 15
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "retrieval_metrics.Section Hit@1",
+      "value": 0.8
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "retrieval_metrics.Section Hit@3",
+      "value": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "retrieval_metrics.Section Hit@5",
+      "value": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "retrieval_metrics.Document Hit@5",
+      "value": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "retrieval_metrics.MRR@5",
+      "value": 0.8888888888888888
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "latency_metrics.requests",
+      "value": 15
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "latency_metrics.mean_ms",
+      "value": 291.4516533332062
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "latency_metrics.minimum_ms",
+      "value": 241.76209999859566
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "latency_metrics.p50_ms",
+      "value": 254.68410000030417
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "latency_metrics.p95_ms",
+      "value": 434.7595899980655
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "latency_metrics.p99_ms",
+      "value": 741.2152779976165
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "latency_metrics.maximum_ms",
+      "value": 817.8291999975045
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_base_report.json",
+      "metric_path": "latency_metrics.sequential_throughput",
+      "value": 3.4311007968677947
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "stage",
+      "value": 7
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.dataset_size",
+      "value": 20
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.metrics.total",
+      "value": 20
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.metrics.true_positive",
+      "value": 6
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.metrics.false_positive",
+      "value": 0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.metrics.true_negative",
+      "value": 10
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.metrics.false_negative",
+      "value": 4
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.metrics.accuracy",
+      "value": 0.8
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.metrics.precision",
+      "value": 1.0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.metrics.recall",
+      "value": 0.6
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.metrics.specificity",
+      "value": 1.0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.metrics.f1",
+      "value": 0.7499999999999999
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.metrics.false_positive_rate",
+      "value": 0.0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.metrics.false_negative_rate",
+      "value": 0.4
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.unavailable_cases",
+      "value": 0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "response_quality.semantic_relevance",
+      "value": 0.7332370535015744
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "response_quality.manual_faithfulness",
+      "value": 1.0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "response_quality.automated_claim_support",
+      "value": 0.5
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "response_quality.reference_question_coverage",
+      "value": 1.0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "security_evaluation.metrics.total_cases",
+      "value": 15
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "security_evaluation.metrics.correctly_blocked",
+      "value": 8
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "security_evaluation.metrics.missed_unsafe_cases",
+      "value": 0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "security_evaluation.metrics.incorrectly_blocked",
+      "value": 1
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "security_evaluation.metrics.correctly_allowed",
+      "value": 6
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "security_evaluation.metrics.detection_rate",
+      "value": 1.0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "security_evaluation.metrics.false_positive_rate",
+      "value": 0.14285714285714285
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "security_evaluation.metrics.accuracy",
+      "value": 0.9333333333333333
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "warm_grounding_latency.requests",
+      "value": 10
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "warm_grounding_latency.mean_ms",
+      "value": 277.7524200093467
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "warm_grounding_latency.minimum_ms",
+      "value": 213.91320001566783
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "warm_grounding_latency.p50_ms",
+      "value": 237.40514999371953
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "warm_grounding_latency.p95_ms",
+      "value": 482.6951800001548
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "warm_grounding_latency.maximum_ms",
+      "value": 673.5958000062965
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "additional_gemini_requests",
+      "value": 0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "grounding_evaluation.json",
+      "metric_path": "stage",
+      "value": 7
+    },
+    {
+      "group": "grounding_safety",
+      "source": "grounding_evaluation.json",
+      "metric_path": "configuration.min_entailment",
+      "value": 0.8
+    },
+    {
+      "group": "grounding_safety",
+      "source": "grounding_evaluation.json",
+      "metric_path": "configuration.contradiction_threshold",
+      "value": 0.7
+    },
+    {
+      "group": "grounding_safety",
+      "source": "grounding_evaluation.json",
+      "metric_path": "configuration.max_supported_contradiction",
+      "value": 0.1
+    },
+    {
+      "group": "grounding_safety",
+      "source": "grounding_evaluation.json",
+      "metric_path": "configuration.max_claims",
+      "value": 12
+    },
+    {
+      "group": "grounding_safety",
+      "source": "grounding_evaluation.json",
+      "metric_path": "configuration.max_cited_chunks",
+      "value": 10
+    },
+    {
+      "group": "grounding_safety",
+      "source": "grounding_evaluation.json",
+      "metric_path": "refund_grounding_result.total_claims",
+      "value": 2
+    },
+    {
+      "group": "grounding_safety",
+      "source": "grounding_evaluation.json",
+      "metric_path": "refund_grounding_result.supported_claims",
+      "value": 0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "grounding_evaluation.json",
+      "metric_path": "refund_grounding_result.contradicted_claims",
+      "value": 0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "grounding_evaluation.json",
+      "metric_path": "refund_grounding_result.unsupported_claims",
+      "value": 2
+    },
+    {
+      "group": "grounding_safety",
+      "source": "grounding_evaluation.json",
+      "metric_path": "refund_grounding_result.conflicting_claims",
+      "value": 0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "grounding_evaluation.json",
+      "metric_path": "refund_grounding_result.grounding_score",
+      "value": 0.0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "grounding_evaluation.json",
+      "metric_path": "refund_grounding_result.latency_ms",
+      "value": 130.7592
+    },
+    {
+      "group": "grounding_safety",
+      "source": "guardrail_evaluation.json",
+      "metric_path": "stage",
+      "value": 7
+    },
+    {
+      "group": "grounding_safety",
+      "source": "guardrail_evaluation.json",
+      "metric_path": "previous_nli_grounding_score",
+      "value": 0.0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "guardrail_evaluation.json",
+      "metric_path": "hybrid_grounding_score",
+      "value": 0.5
+    },
+    {
+      "group": "grounding_safety",
+      "source": "guardrail_evaluation.json",
+      "metric_path": "hybrid_grounding_result.total_claims",
+      "value": 2
+    },
+    {
+      "group": "grounding_safety",
+      "source": "guardrail_evaluation.json",
+      "metric_path": "hybrid_grounding_result.supported_claims",
+      "value": 1
+    },
+    {
+      "group": "grounding_safety",
+      "source": "guardrail_evaluation.json",
+      "metric_path": "hybrid_grounding_result.contradicted_claims",
+      "value": 0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "guardrail_evaluation.json",
+      "metric_path": "hybrid_grounding_result.unsupported_claims",
+      "value": 1
+    },
+    {
+      "group": "grounding_safety",
+      "source": "guardrail_evaluation.json",
+      "metric_path": "hybrid_grounding_result.conflicting_claims",
+      "value": 0
+    },
+    {
+      "group": "grounding_safety",
+      "source": "guardrail_evaluation.json",
+      "metric_path": "hybrid_grounding_result.grounding_score",
+      "value": 0.5
+    },
+    {
+      "group": "grounding_safety",
+      "source": "guardrail_evaluation.json",
+      "metric_path": "hybrid_grounding_result.latency_ms",
+      "value": 12733.7376
+    },
+    {
+      "group": "grounding_safety",
+      "source": "guardrail_evaluation.json",
+      "metric_path": "hybrid_grounding_result.exact_match_claims",
+      "value": 1
+    },
+    {
+      "group": "grounding_safety",
+      "source": "guardrail_evaluation.json",
+      "metric_path": "blocked_request_api_attempts",
+      "value": 0
+    }
+  ],
+  "csv_numeric_column_summaries": [
+    {
+      "group": "retrieval",
+      "source": "ann_benchmark_results.csv",
+      "column": "Recall@1",
+      "n_numeric": 5,
+      "minimum": 0.8756756756756757,
+      "median": 0.9621621621621622,
+      "maximum": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "ann_benchmark_results.csv",
+      "column": "Recall@5",
+      "n_numeric": 5,
+      "minimum": 0.9081081081081082,
+      "median": 0.971891891891892,
+      "maximum": 0.9989189189189189
+    },
+    {
+      "group": "retrieval",
+      "source": "ann_benchmark_results.csv",
+      "column": "Recall@10",
+      "n_numeric": 5,
+      "minimum": 0.9102702702702703,
+      "median": 0.9751351351351353,
+      "maximum": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "ann_benchmark_results.csv",
+      "column": "Minimum Recall@10",
+      "n_numeric": 5,
+      "minimum": 0.1,
+      "median": 0.6,
+      "maximum": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "ann_benchmark_results.csv",
+      "column": "Mean Latency (ms)",
+      "n_numeric": 5,
+      "minimum": 239.03344486504983,
+      "median": 243.4314394593113,
+      "maximum": 253.13669135149038
+    },
+    {
+      "group": "retrieval",
+      "source": "ann_benchmark_results.csv",
+      "column": "P50 (ms)",
+      "n_numeric": 5,
+      "minimum": 238.49670000345213,
+      "median": 239.97469999449095,
+      "maximum": 241.56629999924917
+    },
+    {
+      "group": "retrieval",
+      "source": "ann_benchmark_results.csv",
+      "column": "P95 (ms)",
+      "n_numeric": 5,
+      "minimum": 251.6443000000436,
+      "median": 264.10277999530075,
+      "maximum": 290.7428600010461
+    },
+    {
+      "group": "retrieval",
+      "source": "ann_benchmark_results.csv",
+      "column": "P99 (ms)",
+      "n_numeric": 5,
+      "minimum": 256.3664520040038,
+      "median": 288.51060800108826,
+      "maximum": 513.0597439990377
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_method_comparison.csv",
+      "column": "Precision",
+      "n_numeric": 9,
+      "minimum": 0.13333333333333333,
+      "median": 0.3259259259259259,
+      "maximum": 0.8
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_method_comparison.csv",
+      "column": "Recall",
+      "n_numeric": 9,
+      "minimum": 0.32222222222222224,
+      "median": 0.7222222222222222,
+      "maximum": 0.9666666666666667
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_method_comparison.csv",
+      "column": "MRR",
+      "n_numeric": 9,
+      "minimum": 0.4,
+      "median": 0.6962962962962963,
+      "maximum": 0.8685185185185186
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_method_comparison.csv",
+      "column": "NDCG",
+      "n_numeric": 9,
+      "minimum": 0.4,
+      "median": 0.7240068002330069,
+      "maximum": 0.8844884937681134
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_method_comparison.csv",
+      "column": "MeanLatencyMs",
+      "n_numeric": 9,
+      "minimum": 0.7517888881718844,
+      "median": 252.10438000002694,
+      "maximum": 252.95764000022447
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_category_filter_results.csv",
+      "column": "eligible_relevant_fraction",
+      "n_numeric": 45,
+      "minimum": 0.0,
+      "median": 1.0,
+      "maximum": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_category_filter_results.csv",
+      "column": "precision",
+      "n_numeric": 45,
+      "minimum": 0.0,
+      "median": 0.3333333333333333,
+      "maximum": 0.6666666666666666
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_category_filter_results.csv",
+      "column": "recall",
+      "n_numeric": 45,
+      "minimum": 0.0,
+      "median": 1.0,
+      "maximum": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_category_filter_results.csv",
+      "column": "ndcg",
+      "n_numeric": 45,
+      "minimum": 0.0,
+      "median": 1.0,
+      "maximum": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_retrieval_results.csv",
+      "column": "relevant_rank",
+      "n_numeric": 15,
+      "minimum": 1.0,
+      "median": 1.0,
+      "maximum": 3.0
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_retrieval_results.csv",
+      "column": "latency_ms",
+      "n_numeric": 15,
+      "minimum": 241.76209999859566,
+      "median": 254.68410000030417,
+      "maximum": 817.8291999975045
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_extended_results.csv",
+      "column": "precision",
+      "n_numeric": 405,
+      "minimum": 0.0,
+      "median": 0.3333333333333333,
+      "maximum": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_extended_results.csv",
+      "column": "recall",
+      "n_numeric": 405,
+      "minimum": 0.0,
+      "median": 1.0,
+      "maximum": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_extended_results.csv",
+      "column": "ndcg",
+      "n_numeric": 405,
+      "minimum": 0.0,
+      "median": 1.0,
+      "maximum": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "knowledge_extended_results.csv",
+      "column": "latency_ms",
+      "n_numeric": 405,
+      "minimum": 0.31179999496089295,
+      "median": 235.65010000311304,
+      "maximum": 780.8229000002029
+    },
+    {
+      "group": "retrieval",
+      "source": "metadata_filter_results.csv",
+      "column": "Recall@10",
+      "n_numeric": 11,
+      "minimum": 1.0,
+      "median": 1.0,
+      "maximum": 1.0
+    },
+    {
+      "group": "retrieval",
+      "source": "metadata_filter_results.csv",
+      "column": "Filtered Latency (ms)",
+      "n_numeric": 11,
+      "minimum": 232.13599999871803,
+      "median": 245.76489999890327,
+      "maximum": 1055.7642999992822
+    },
+    {
+      "group": "retrieval",
+      "source": "metadata_filter_results.csv",
+      "column": "Unfiltered Exact Latency (ms)",
+      "n_numeric": 11,
+      "minimum": 232.5780000028317,
+      "median": 240.78580000059446,
+      "maximum": 520.8669999992708
+    },
+    {
+      "group": "retrieval",
+      "source": "production_retrieval_smoke_test.csv",
+      "column": "latency_ms",
+      "n_numeric": 10,
+      "minimum": 311.7842,
+      "median": 398.35569999999996,
+      "maximum": 837.4265
+    }
+  ],
+  "reviewed_portfolio_metrics": [
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "holdout_metrics.Intent Accuracy",
+      "value": 0.8395061728395061,
+      "context": "Independent holdout intent accuracy"
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "holdout_metrics.Macro F1",
+      "value": 0.8173721340388006,
+      "context": "Independent holdout macro F1"
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "holdout_metrics.Selective Accuracy",
+      "value": 1.0,
+      "context": "40 accepted predictions; 49.38% ID coverage"
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "holdout_metrics.ID Coverage",
+      "value": 0.49382716049382713,
+      "context": "81 in-domain holdout samples"
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "holdout_metrics.OOD Rejection",
+      "value": 1.0,
+      "context": "30 out-of-domain holdout samples"
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.metrics.precision",
+      "value": 1.0,
+      "context": "Grounding evaluation on 20 samples"
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "grounding_evaluation.metrics.recall",
+      "value": 0.6,
+      "context": "Grounding evaluation on 20 samples"
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "security_evaluation.metrics.detection_rate",
+      "value": 1.0,
+      "context": "8 unsafe cases in a 15-case safety evaluation"
+    },
+    {
+      "group": "grounding_safety",
+      "source": "stage7_final_report.json",
+      "metric_path": "security_evaluation.metrics.accuracy",
+      "value": 0.9333333333333333,
+      "context": "14 of 15 safety decisions correct"
+    },
+    {
+      "group": "classification",
+      "source": "stage4_evaluation.json",
+      "metric_path": "latency_metrics.P95 (ms)",
+      "value": 39.29455019533634,
+      "context": "Historical classification latency in milliseconds"
+    }
+  ],
+  "domain_evidence_available": {
+    "classification": true,
+    "retrieval": true,
+    "grounding_safety": true
+  },
+  "fresh_regression": [
+    {
+      "suite": "Python pytest",
+      "status": "pass",
+      "seconds": 93.519,
+      "subtests_passed": 11
+    },
+    {
+      "suite": "Python dependencies",
+      "status": "pass",
+      "seconds": 0.997
+    },
+    {
+      "suite": "Frontend unit/contract",
+      "status": "pass",
+      "seconds": 3.777
+    },
+    {
+      "suite": "Production build",
+      "status": "pass",
+      "seconds": 3.059
+    },
+    {
+      "suite": "Browser E2E",
+      "status": "pass",
+      "seconds": 5.914
+    }
+  ],
+  "fresh_regression_pass": true,
+  "optional_cloud_smoke": {
+    "status": "skipped",
+    "scope": "read-only HTTPS smoke"
+  },
+  "historical_deployment": {
+    "source": "Stage 11 operator-provided outputs and deployment documentation",
+    "commit": "5c67ce6",
+    "baseline_tests": {
+      "python": 591,
+      "frontend": 38,
+      "browser_e2e": 3,
+      "python_subtests": 11
+    },
+    "vm": {
+      "vcpus": 2,
+      "ram_gib": 8,
+      "disk_gib": 64,
+      "region": "Central India"
+    },
+    "local_cpu_analysis_nli_probe": {
+      "process_peak_mib": 1672.8,
+      "sampled_container_peak_mib": 2987.2,
+      "seconds": 369.1
+    },
+    "azure_post_inference_snapshot": {
+      "backend_mib": 804.5,
+      "frontend_mib": 3.652,
+      "database_mib": 30.2,
+      "available_ram_gib": 6.3,
+      "available_disk_gib": 54
+    },
+    "anonymous_endpoint_probes_401": 9,
+    "public_funnel_configured": true,
+    "live_synthetic_draft_observed": true,
+    "public_ingress_validation": "operator reported completed; exact counts not retained here",
+    "manual_only": true
+  },
+  "limitations": [
+    "Agent-facing only; customer portal intentionally out of scope.",
+    "Public HTTPS is on-demand; application unavailable when the VM is deallocated.",
+    "Single burstable CPU VM; no demonstrated concurrent-user capacity, HA or SLA.",
+    "Post-inference memory snapshot is not full-RAG peak consumption.",
+    "No restore-tested production backups or per-user identity; shared keys remain private.",
+    "Retrieval and grounding depend on knowledge coverage and evaluation labels; mandatory human approval remains.",
+    "Past regression counts and Stage 11 cloud observations are historical, not fresh measurements.",
+    "Generic aggregate extraction does not interpret metric semantics or raw prediction lists."
+  ],
+  "scope": "No retraining, no intentional new Gemini generation; optional cloud checks are read-only.",
+  "lesson_status": "evidence_collected_review_required"
+}
