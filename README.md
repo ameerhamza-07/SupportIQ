@@ -1,92 +1,86 @@
-# SupportIQ — AI Customer Support Copilot
+# SupportIQ
 
-**[Try the interactive portfolio](https://ameerhamza-07.github.io/SupportIQ/)** · [Architecture](docs/final_architecture.md) · [Deployment guide](deployment/README.md) · [Evaluation evidence](docs/evaluation/stage12_lesson1_report.json)
-**[Live AI Application](https://supportiq-vm.tailb34632.ts.net/)**
-— Available on request when the Azure VM is running.
-Agent API authentication required.
+**An AI-powered customer support copilot for classification, retrieval-augmented generation (RAG), and human-in-the-loop review.**
 
-SupportIQ is an end-to-end, agent-facing AI engineering project that classifies support tickets, assesses sentiment and urgency, retrieves relevant policy evidence, and generates grounded response drafts for human review. It combines traditional machine learning, transformer embeddings, vector search, retrieval-augmented generation (RAG), and an authenticated full-stack application.
+[Interactive portfolio](https://ameerhamza-07.github.io/SupportIQ/) · [Live AI application](https://supportiq-vm.tailb34632.ts.net/) · [Architecture](docs/final_architecture.md) · [Evaluation report](docs/evaluation/stage12_lesson1_report.json)
 
-**Human approval is mandatory.** SupportIQ does not send automatic customer replies or execute customer operations. A customer-facing portal is intentionally out of scope.
+![Release](https://img.shields.io/badge/release-v1.0.0-16877b)
+![Backend](https://img.shields.io/badge/backend-FastAPI-009688)
+![Frontend](https://img.shields.io/badge/frontend-React-149eca)
+![Deployment](https://img.shields.io/badge/deployment-Azure-0078d4)
 
-## Demonstration
+## Overview
 
-| Mode | What it shows | Availability |
+SupportIQ helps customer support agents analyze and prioritize tickets, retrieve relevant policy evidence, and review AI-generated response drafts. It combines traditional ML, transformer-based NLP, semantic search, and LLM generation in an authenticated full-stack application.
+
+**Human approval is mandatory.** The system assists agents; it does not autonomously send replies, authorize refunds, or modify customer accounts. The knowledge base contains fictional ShopEase policies, and a customer-facing portal is intentionally out of scope.
+
+## Demonstrations
+
+| Demo | Experience | Access |
 |---|---|---|
-| [Public portfolio](https://ameerhamza-07.github.io/SupportIQ/) | Interactive fictional tickets, illustrative analysis, prewritten drafts and local review decisions | Independent of Azure uptime; no credentials required |
-| Authenticated live application | Actual ML inference, Qdrant retrieval, Gemini generation and persistent review workflow | On-demand demonstration on an Azure VM |
+| **[Public interactive portfolio](https://ameerhamza-07.github.io/SupportIQ/)** | Explore fictional tickets, illustrative analysis, prewritten responses, and approval/rejection | Hosted on GitHub Pages; independent of Azure uptime; no API key required |
+| **[Live AI application](https://supportiq-vm.tailb34632.ts.net/)** | Actual classification, Qdrant retrieval, Gemini generation, and persistent review workflow | On demand, while the Azure VM is running; agent API authentication required |
 
-The static portfolio is a simulation, not a live AI service. It contains no actual customer records or runtime API credentials. For the real application, request a supervised live demonstration.
+The public portfolio is an interactive simulation, not a live model endpoint. It does not connect to Gemini, Qdrant, or PostgreSQL. The real application is available for supervised, authenticated demonstrations.
 
-## Core capabilities
+## Key features
 
-- **Ticket intelligence:** classification across 27 intents and 11 categories, sentiment analysis, rule-based priority and SLA assignment.
-- **Uncertainty-aware classification:** confidence, predictive entropy and semantic similarity thresholds; abstention and escalation when evidence is insufficient.
-- **Semantic retrieval:** 384-dimensional MiniLM embeddings, local exact similarity search for classification reliability, and Qdrant Cloud for indexed ticket and policy retrieval.
-- **Policy-grounded RAG:** versioned fictional ShopEase knowledge base, structured Gemini drafts, source citations, independent claim validation and safety guardrails.
-- **Agent workspace:** ticket history, draft review, approval/rejection and approved-response retrieval; automatic replies disabled.
-- **Engineering:** FastAPI, persistent PostgreSQL, React/Vite/Tailwind, Docker Compose, HTTPS ingress, API authentication and bounded requests.
+| Capability | Implementation |
+|---|---|
+| Ticket intelligence | 27 intents, 11 categories, RoBERTa sentiment, rule-based priority and SLA assignment |
+| Reliability | Confidence, entropy and semantic similarity thresholds; abstention and human escalation |
+| Semantic retrieval | 384-dimensional MiniLM embeddings, local exact search and Qdrant Cloud |
+| Grounded response drafts | Versioned policy evidence, structured Gemini output, citations, hybrid NLI-based claim validation |
+| Safety | Prompt-injection screening, sensitive-information protection, bounded requests and mandatory human review |
+| Agent workspace | Ticket history, draft creation, approval/rejection and approved-response retrieval |
+| Software engineering | FastAPI, persistent PostgreSQL, React, Docker Compose, HTTPS and automated tests |
 
-## Architecture
+## System architecture
 
 ```mermaid
 flowchart TD
-    A[Agent browser] --> F[Tailscale Funnel HTTPS]
-    F --> N[nginx / React frontend]
-    N --> B[FastAPI authentication and services]
-    B --> C[ML classification and NLP]
-    C --> U[Confidence and OOD checks]
-    U --> R[Policy retrieval]
-    R <--> Q[Qdrant Cloud]
-    R --> L[Gemini draft]
-    L --> G[Grounding and safety checks]
-    U -->|Abstain| H[Human triage and review]
-    G --> H
+    A[Support agent] --> F[Tailscale Funnel / HTTPS]
+    F --> N[React and nginx]
+    N --> B[FastAPI / authentication]
     B <--> P[(PostgreSQL)]
-    H -->|Record decision through API| B
+    B --> C[Intent, sentiment and priority]
+    C --> U{Confidence and OOD checks}
+    U -->|Accepted| R[Retrieve policy evidence]
+    U -->|Abstain| H[Human triage]
+    R <--> Q[(Qdrant Cloud)]
+    R --> L[Gemini response draft]
+    L --> G[Grounding and safety checks]
+    G --> H
+    H -->|Review decision via API| B
 ```
 
-This is a conceptual flow: guardrails can also block a request before generation, and insufficient evidence may halt drafting. PostgreSQL and backend ports are internal to the deployed stack. See [architecture and limitations](docs/final_architecture.md) for details.
+This is a conceptual workflow; safety screening can also block requests before generation, and insufficient evidence can prevent drafting. Only the frontend ingress is publicly exposed; the FastAPI and database ports remain internal in the cloud stack.
 
-The separate GitHub Pages build hosts static React assets and fictional scenarios only; it does not connect to this live architecture.
+The separate static portfolio uses a dedicated Vite build containing fictional scenarios and prewritten outputs, with no live backend integration.
 
-## Technology stack
+See [Architecture and limitations](docs/final_architecture.md).
 
-| Layer | Technology |
-|---|---|
-| Language and ML | Python, scikit-learn, TF-IDF baseline, dense logistic regression |
-| NLP and embeddings | RoBERTa sentiment analysis, sentence-transformers/all-MiniLM-L6-v2 |
-| Retrieval | Local exact cosine search, Qdrant Cloud, versioned knowledge base |
-| LLM and grounding | Google Gemini, structured Pydantic responses, NLI and hybrid claim validation |
-| Backend and database | FastAPI, SQLAlchemy, PostgreSQL |
-| Frontend | React, Vite, Tailwind CSS, nginx |
-| Deployment | Docker Compose, Azure Linux VM, Tailscale Funnel |
-| Static portfolio | GitHub Pages, GitHub Actions |
-| Validation | pytest, frontend unit/contract tests, browser E2E, retrieval and grounding benchmarks |
+## Evaluation
 
-## Evaluation results
+### Classification
 
-These results are from saved project evaluations, not estimates of production performance.
-
-### Intent classification and reliability
-
-| Metric | Result | Evaluation context |
+| Metric | Result | Context |
 |---|---:|---|
-| Holdout intent accuracy | 83.95% | 81 manually authored in-domain samples |
-| Holdout macro F1 | 81.74% | Independent holdout |
-| Selective accuracy | 100% | 40 accepted predictions |
+| Intent accuracy | **83.95%** | Independent holdout, 81 in-domain examples |
+| Macro F1 | **81.74%** | Independent holdout |
+| Selective accuracy | **100%** | 40 accepted predictions |
 | In-domain coverage | 49.38% | 40 of 81 accepted |
-| Out-of-domain rejection | 100% | 30 unsupported holdout cases |
-| Mean classification latency | 28.62 ms | Historical local CPU evaluation |
-| P95 classification latency | 39.29 ms | Historical local CPU evaluation |
+| Out-of-domain rejection | 100% | 30 unsupported holdout examples |
+| Mean / P95 classification latency | 28.62 / 39.29 ms | Historical local CPU benchmark |
 
-The 100% selective accuracy is conditional on acceptance; uncertain requests are escalated. It is not 100% overall accuracy.
+Selective accuracy measures accepted predictions only; the system escalates uncertain requests rather than treating abstentions as correct classifications.
 
-### Semantic and policy retrieval
+### Retrieval
 
 | Metric | Result |
 |---|---:|
-| Ticket embeddings indexed | 16,879 |
+| Indexed ticket embeddings | 16,879 |
 | Embedding dimension | 384 |
 | Policy documents / chunks | 11 / 51 |
 | Qdrant exact Recall@10 | 100% |
@@ -95,75 +89,117 @@ The 100% selective accuracy is conditional on acceptance; uncertain requests are
 | Knowledge MRR@3 | 86.30% |
 | Complete evidence@3 | 91.11% |
 
-Ticket retrieval benchmarks used 185 evaluation queries. Extended knowledge retrieval compared dense, lexical and hybrid methods across 45 queries. Local exact retrieval was retained for classification reliability because ANN did not satisfy every predefined acceptance criterion.
+Ticket retrieval was benchmarked on 185 evaluation queries; extended knowledge retrieval compared dense, lexical and hybrid strategies across 45 queries. Local exact retrieval was retained for classification reliability after ANN evaluation.
 
 ### Grounding and safety
 
-| Metric | Result | Evaluation context |
+| Metric | Result | Context |
 |---|---:|---|
 | Grounding precision | 100% | 6 true positives, 0 false positives; 20 cases |
 | Grounding recall | 60% | 4 false negatives; 20 cases |
 | Grounding F1 | 75% | 20 cases |
-| Safety accuracy | 93.33% | 14 correct decisions out of 15 |
-| Unsafe request detection | 100% | 8 unsafe cases; none missed in this set |
+| Safety accuracy | 93.33% | 14 of 15 cases |
+| Unsafe request detection | 100% | All 8 unsafe examples blocked in this set |
 
-The small labeled sets do not establish immunity to prompt injection, universal factual correctness or production-level model performance. Conservative grounding can reject genuinely supported responses.
+These are scoped evaluation results from limited labeled datasets, not production guarantees. Conservative grounding can reject supported responses, and the safety results do not prove immunity to attacks.
 
-## Deployment and validation
+Full results: [consolidated evaluation](docs/evaluation/stage12_lesson1_report.json) and [evaluation artifacts](docs/evaluation/).
 
-The live application was deployed to Azure for Students in Central India on an Ubuntu 24.04 LTS **Standard B2as v2** VM with 2 vCPUs, 8 GiB RAM and 64 GiB Standard SSD. Docker Compose runs the frontend, FastAPI backend and persistent PostgreSQL database. Public HTTPS uses Tailscale Funnel, while protected APIs require application-level authentication.
+## Technology stack
 
-- All three cloud containers reported healthy during Stage 11; PostgreSQL schema initialization passed.
-- Nine unauthenticated protected endpoint probes returned HTTP 401.
-- A synthetic refund example demonstrated a grounded draft and mandatory human review.
-- All five Stage 12.1 regression/build checks passed: Python tests, Python dependency compatibility, frontend tests, production build and browser E2E.
-- Static desktop/mobile browser validation and content security policy checks passed.
-- GitHub Pages build and deployment succeeded in 33 seconds at commit `511a258`; subsequent public page verification returned HTTP 200.
+| Layer | Technologies |
+|---|---|
+| ML / NLP | Python, scikit-learn, TF-IDF, logistic regression, RoBERTa, Sentence Transformers |
+| Retrieval / RAG | MiniLM, local cosine search, Qdrant Cloud, Google Gemini, Pydantic, NLI |
+| API / database | FastAPI, SQLAlchemy, PostgreSQL |
+| Frontend | React, Vite, Tailwind CSS, nginx |
+| Infrastructure | Docker, Docker Compose, Azure, Tailscale Funnel |
+| Portfolio / automation | GitHub Pages, GitHub Actions |
+| Validation | pytest, frontend unit and contract tests, browser E2E, retrieval and grounding benchmarks |
 
-These are observed project checks, not penetration testing, load testing, uptime guarantees or a fresh live-inference benchmark. The final evaluation's optional cloud smoke test was skipped.
+## Getting started
 
-## Run the static portfolio locally
+### Option 1 — Try the public portfolio
 
-Prerequisites: Node.js compatible with the frontend package and its lockfile.
+Open the [interactive demo](https://ameerhamza-07.github.io/SupportIQ/) in any browser. Explore the refund, unsupported warranty, and unsafe-request scenarios, as well as the evaluation and architecture views.
 
-```powershell
-cd frontend
+### Option 2 — Run the static portfolio locally
+
+Prerequisites: Git and a Node.js version compatible with the frontend lockfile.
+
+```bash
+git clone https://github.com/ameerhamza-07/SupportIQ.git
+cd SupportIQ/frontend
 npm ci
 npx --no-install vite build --config portfolio-demo/vite.config.js
-node --test portfolio-demo/check.mjs
 npx --no-install vite preview --config portfolio-demo/vite.config.js --host 127.0.0.1 --port 4173 --strictPort
 ```
 
-Open <http://127.0.0.1:4173/>. The browser test uses Microsoft Edge by default on Windows; see the [portfolio guide](docs/portfolio_demo.md) for details.
+Open <http://127.0.0.1:4173/>. To run the existing static browser test after building:
 
-For the authenticated live system, follow the [deployment guide](deployment/README.md). Keep API keys and database credentials private. Never commit real environment files or display shared keys in recordings.
+```bash
+node --test portfolio-demo/check.mjs
+```
 
-## Repository guide
+The supplied test uses Microsoft Edge by default; see [portfolio documentation](docs/portfolio_demo.md) for configuring the test browser.
 
-| Path | Purpose |
-|---|---|
-| `backend/` | ML/NLP, retrieval, RAG, API and workflow services |
-| `frontend/` | Agent workspace |
-| `frontend/portfolio-demo/` | Isolated static demonstration |
-| `knowledge_base/` | Versioned fictional policy documents |
-| `models/` | Model artifacts and metadata (as applicable) |
-| `tests/` | Python test suite |
-| `scripts/` | Data, model and operational utilities |
-| `notebooks/` | Development and evaluation workflow |
-| `docs/evaluation/` | Evaluation reports and benchmark results |
-| `deployment/` | Cloud configuration and deployment instructions |
+### Option 3 — Run the live application
 
-Additional documentation: [API security](docs/api_security.md) · [Database and manual review](docs/database_workflow.md) · [Frontend workflow](docs/frontend_workflow.md) · [Portfolio guide](docs/portfolio_demo.md).
+The existing live deployment runs on an Azure Linux VM (Standard B2as v2, 2 vCPUs, 8 GiB RAM, 64 GiB Standard SSD, Ubuntu 24.04 LTS, Central India). Docker Compose orchestrates the frontend, backend and persistent PostgreSQL database; Qdrant Cloud and Gemini provide external services.
 
-## Limitations and future directions
+For an authorized demonstration of the existing deployment:
 
-- Limited synthetic/manually authored evaluation datasets and fictional policy coverage; real-world generalization requires additional validation.
-- Conservative uncertainty and grounding policies trade acceptance coverage for reliability.
+1. Start the Azure VM and wait for the containers and Funnel to become ready.
+2. Open the [live SupportIQ workspace](https://supportiq-vm.tailb34632.ts.net/).
+3. Authenticate privately with the cloud agent API key.
+4. Use synthetic ticket data to demonstrate analysis, evidence retrieval, draft generation, and manual review.
+5. Stop and deallocate the VM after the demonstration if it is not needed.
+
+From the **Azure Linux SSH terminal**, authorized operators can check the deployed services:
+
+```bash
+cd ~/supportiq-cloud-demo
+sudo docker compose --env-file compose.runtime.env -f compose.cloud.yaml -f compose.public.yaml ps
+sudo tailscale funnel status
+```
+
+To configure a separate deployment, follow the [deployment guide](deployment/README.md), supply the required model artifacts and configure your own database, agent keys, Qdrant and Gemini credentials. Never commit secrets or include them in screen recordings.
+
+## Validation and release
+
+- **Stage 11 cloud deployment:** all three containers reported healthy, PostgreSQL schema bootstrap passed, nine anonymous protected API probes returned HTTP 401, and a synthetic refund draft was reviewed.
+- **Stage 12.1:** Python tests, dependency compatibility, frontend tests, production build and browser E2E all passed.
+- **Static portfolio:** desktop/mobile workflow tests and CSP checks passed; GitHub Pages build and deployment succeeded in 33 seconds at commit `511a258`. Subsequent public-page verification returned HTTP 200.
+- **Release:** portfolio version [v1.0.0](https://github.com/ameerhamza-07/SupportIQ/tree/v1.0.0) was tagged after final documentation and heuristic credential checks.
+
+These checks are not penetration testing, concurrency testing or service-level guarantees. The optional Stage 12.1 cloud smoke check was skipped; live observations are from Stage 11.
+
+## Repository structure
+
+```text
+SupportIQ/
+├── backend/                  # ML/NLP, retrieval, RAG, API and database services
+├── frontend/                 # Agent workspace
+│   └── portfolio-demo/       # Independent static demonstration
+├── knowledge_base/           # Versioned fictional policies
+├── models/                   # Model artifacts and metadata, as applicable
+├── notebooks/                # Development and evaluation workflow
+├── scripts/                  # Data, model and operational utilities
+├── tests/                    # Python test suite
+├── docs/                     # Technical documentation and evaluation
+└── deployment/               # Cloud configuration and deployment guidance
+```
+
+Further reading: [API security](docs/api_security.md) · [Database and manual review](docs/database_workflow.md) · [Frontend workflow](docs/frontend_workflow.md) · [Portfolio guide](docs/portfolio_demo.md).
+
+## Limitations and future work
+
+- Limited synthetic training and manually authored evaluation data; generalization to real or multilingual customer traffic needs further validation.
+- Limited fictional policy coverage and conservative uncertainty/grounding thresholds can increase escalation.
 - No demonstrated production-scale concurrency, high availability, service SLA or restore-tested production backups.
-- A single burstable CPU VM and external services introduce resource and latency constraints.
-- Shared API keys are suitable for controlled demonstrations, not individual production identity management.
-- Future work could include broader multilingual and near-domain evaluation, per-user authentication, load testing, observability and backup recovery testing.
+- The CPU-only single VM and external services introduce resource and latency constraints.
+- Shared API keys are used for controlled demos; per-user authentication, stronger credential lifecycle management, load testing and observability are future improvements.
 
 ## Project status
 
-The 12-stage implementation roadmap is complete, including machine learning, retrieval, RAG, backend, database, agent frontend, cloud deployment and independent public portfolio. SupportIQ is an educational AI engineering portfolio project for controlled demonstrations, not a production customer-support service.
+**Implementation complete — 12-stage AI engineering roadmap.** SupportIQ is an educational portfolio project for controlled, human-supervised demonstrations, not a production customer-support service.
