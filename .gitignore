@@ -76,3 +76,4 @@ notebooks/*_backup.ipynb
 .env
 # Generated knowledge embeddings and index
 models/knowledge_index/
+docs/recruiter_and_interview.md
