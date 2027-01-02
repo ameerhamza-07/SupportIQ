@@ -77,3 +77,6 @@ notebooks/*_backup.ipynb
 # Generated knowledge embeddings and index
 models/knowledge_index/
 docs/recruiter_and_interview.md
+demo.md
+# Private learning and interview preparation
+/self_understanding/
